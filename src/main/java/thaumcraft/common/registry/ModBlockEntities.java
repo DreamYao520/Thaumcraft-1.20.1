@@ -8,6 +8,7 @@ import net.minecraftforge.registries.RegistryObject;
 import thaumcraft.common.Thaumcraft;
 import thaumcraft.common.tiles.TileNode;
 import thaumcraft.common.tiles.TileArcaneWorkbench;
+import thaumcraft.common.tiles.TileCrucible;
 
 public final class ModBlockEntities {
     public static final DeferredRegister<BlockEntityType<?>> BLOCK_ENTITIES =
@@ -26,6 +27,12 @@ public final class ModBlockEntities {
                     () -> BlockEntityType.Builder.of(
                             TileArcaneWorkbench::new,
                             ModBlocks.ARCANE_WORKBENCH.get())
+                            .build(null));
+    public static final RegistryObject<BlockEntityType<TileCrucible>> CRUCIBLE =
+            BLOCK_ENTITIES.register(
+                    "tilecrucible",
+                    () -> BlockEntityType.Builder.of(
+                            TileCrucible::new, ModBlocks.CRUCIBLE.get())
                             .build(null));
 
     private ModBlockEntities() {

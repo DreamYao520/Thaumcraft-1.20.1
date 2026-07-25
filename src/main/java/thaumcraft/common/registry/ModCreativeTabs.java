@@ -21,6 +21,10 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.THAUMOMETER.get());
                         output.accept(ModItems.WAND.get());
                         output.accept(ModBlocks.ARCANE_WORKBENCH.get());
+                        output.accept(ModBlocks.CRUCIBLE.get());
+                        output.accept(ModBlocks.RESEARCH_TABLE.get());
+                        output.accept(ModItems.ALUMENTUM.get());
+                        output.accept(ModItems.NITOR.get());
                         output.accept(ModItems.AIR_SHARD.get());
                         output.accept(ModItems.FIRE_SHARD.get());
                         output.accept(ModItems.WATER_SHARD.get());

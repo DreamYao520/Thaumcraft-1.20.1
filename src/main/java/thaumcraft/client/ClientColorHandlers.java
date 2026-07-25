@@ -8,6 +8,7 @@ import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.gui.screens.MenuScreens;
 import thaumcraft.client.gui.ArcaneWorkbenchScreen;
 import thaumcraft.common.registry.ModMenuTypes;
+import thaumcraft.client.gui.ResearchTableScreen;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import thaumcraft.common.Thaumcraft;
@@ -29,9 +30,14 @@ public final class ClientColorHandlers {
         event.enqueueWork(() -> {
             ItemBlockRenderTypes.setRenderLayer(
                     ModBlocks.AIRY_NODE.get(), RenderType.translucent());
+            ItemBlockRenderTypes.setRenderLayer(
+                    ModBlocks.NITOR.get(), RenderType.translucent());
             MenuScreens.register(
                     ModMenuTypes.ARCANE_WORKBENCH.get(),
                     ArcaneWorkbenchScreen::new);
+            MenuScreens.register(
+                    ModMenuTypes.RESEARCH_TABLE.get(),
+                    ResearchTableScreen::new);
         });
     }
 

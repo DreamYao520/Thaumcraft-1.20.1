@@ -12,6 +12,9 @@ import thaumcraft.common.Thaumcraft;
 import thaumcraft.common.blocks.InfusedOreBlock;
 import thaumcraft.common.blocks.BlockAiryNode;
 import thaumcraft.common.blocks.BlockArcaneWorkbench;
+import thaumcraft.common.blocks.BlockCrucible;
+import thaumcraft.common.blocks.BlockNitor;
+import thaumcraft.common.blocks.BlockResearchTable;
 
 public final class ModBlocks {
     public static final DeferredRegister<Block> BLOCKS =
@@ -40,6 +43,25 @@ public final class ModBlocks {
             registerWithItem("blocktable_arcane",
                     () -> new BlockArcaneWorkbench(Block.Properties.of()
                             .strength(2.5F)
+                            .requiresCorrectToolForDrops()));
+    public static final RegistryObject<BlockCrucible> CRUCIBLE =
+            registerWithItem("blockmetaldevice_crucible",
+                    () -> new BlockCrucible(Block.Properties.of()
+                            .strength(3.0F)
+                            .requiresCorrectToolForDrops()
+                            .noOcclusion()));
+    public static final RegistryObject<BlockNitor> NITOR =
+            BLOCKS.register("blockairy_nitor",
+                    () -> new BlockNitor(Block.Properties.of()
+                            .noCollission()
+                            .noOcclusion()
+                            .lightLevel(state -> 15)
+                            .strength(0.1F)));
+    public static final RegistryObject<BlockResearchTable> RESEARCH_TABLE =
+            registerWithItem("blocktable_research",
+                    () -> new BlockResearchTable(Block.Properties.of()
+                            .strength(2.5F)
+                            .noOcclusion()
                             .requiresCorrectToolForDrops()));
 
     private ModBlocks() {

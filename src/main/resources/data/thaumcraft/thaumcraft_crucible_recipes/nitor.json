@@ -1,0 +1,6 @@
+{
+  "catalyst":{"item":"minecraft:glowstone_dust"},
+  "result":{"item":"thaumcraft:itemresource_nitor","count":1},
+  "aspects":{"potentia":3,"ignis":3,"lux":3},
+  "research":"NITOR"
+}

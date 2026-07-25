@@ -1,0 +1,6 @@
+{
+  "type":"minecraft:crafting_shaped",
+  "pattern":["S S"," C "," S "],
+  "key":{"S":{"tag":"thaumcraft:primal_shards"},"C":{"item":"minecraft:cauldron"}},
+  "result":{"item":"thaumcraft:blockmetaldevice_crucible"}
+}
