@@ -1,0 +1,15 @@
+{
+  "grid": [
+    null,
+    {"tag": "thaumcraft:primal_shards"},
+    null,
+    {"item": "minecraft:iron_ingot"},
+    {"item": "minecraft:glass"},
+    {"item": "minecraft:iron_ingot"},
+    null,
+    {"tag": "thaumcraft:primal_shards"},
+    null
+  ],
+  "result": {"item": "thaumcraft:itemthaumometer"},
+  "vis": {"aer": 5, "terra": 5, "ordo": 5}
+}

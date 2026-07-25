@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:block",
+  "pools": [{
+    "rolls": 1,
+    "entries": [{
+      "type": "minecraft:item",
+      "name": "thaumcraft:blocktable_arcane"
+    }],
+    "conditions": [{"condition": "minecraft:survives_explosion"}]
+  }]
+}
