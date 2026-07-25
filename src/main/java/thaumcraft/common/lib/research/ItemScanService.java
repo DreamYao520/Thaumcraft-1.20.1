@@ -32,6 +32,10 @@ public final class ItemScanService {
         PlayerKnowledgeApi.get(player).ifPresent(knowledge ->
                 result[0] = scan(knowledge, scanKey, aspects));
         if (result[0].outcome() == ItemScanOutcome.SUCCESS) {
+            ResearchService.complete(player, "ASPECTS");
+            if (result[0].scanKey().startsWith("@thaumcraft:blockcustomore_")) {
+                ResearchService.complete(player, "INFUSED_ORES");
+            }
             PlayerKnowledgeApi.sync(player);
         }
         return result[0];

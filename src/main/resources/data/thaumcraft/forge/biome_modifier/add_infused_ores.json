@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "thaumcraft:infused_ore_air",
+    "thaumcraft:infused_ore_fire",
+    "thaumcraft:infused_ore_water",
+    "thaumcraft:infused_ore_earth",
+    "thaumcraft:infused_ore_order",
+    "thaumcraft:infused_ore_entropy"
+  ],
+  "step": "underground_ores"
+}

@@ -8,7 +8,9 @@ import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import org.slf4j.Logger;
 import thaumcraft.common.network.ThaumcraftNetwork;
 import thaumcraft.common.registry.ModCreativeTabs;
+import thaumcraft.common.registry.ModBlocks;
 import thaumcraft.common.registry.ModItems;
+import thaumcraft.common.registry.ModSounds;
 
 @Mod(Thaumcraft.MODID)
 public final class Thaumcraft {
@@ -19,7 +21,9 @@ public final class Thaumcraft {
     public Thaumcraft(FMLJavaModLoadingContext context) {
         IEventBus modEventBus = context.getModEventBus();
 
+        ModBlocks.register(modEventBus);
         ModItems.register(modEventBus);
+        ModSounds.register(modEventBus);
         ModCreativeTabs.register(modEventBus);
         modEventBus.addListener(this::commonSetup);
     }

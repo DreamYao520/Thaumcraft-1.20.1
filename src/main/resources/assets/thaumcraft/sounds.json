@@ -1,0 +1,18 @@
+{
+  "cameraticks": {
+    "subtitle": "subtitle.thaumcraft.cameraticks",
+    "sounds": ["thaumcraft:cameraticks"]
+  },
+  "cameraclack": {
+    "subtitle": "subtitle.thaumcraft.cameraclack",
+    "sounds": [
+      "thaumcraft:cameraclack1",
+      "thaumcraft:cameraclack2",
+      "thaumcraft:cameraclack3"
+    ]
+  },
+  "page": {
+    "subtitle": "subtitle.thaumcraft.page",
+    "sounds": ["thaumcraft:page1", "thaumcraft:page2"]
+  }
+}

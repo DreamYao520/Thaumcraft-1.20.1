@@ -279,6 +279,58 @@
     {
       "items": ["thaumcraft:itemthaumonomicon"],
       "aspects": {"arbor": 2, "cognitio": 4, "praecantatio": 2}
+    },
+    {
+      "items": ["thaumcraft:itemthaumometer"],
+      "aspects": {"sensus": 3, "metallum": 2, "vitreus": 1, "praecantatio": 1}
+    },
+    {
+      "items": ["thaumcraft:itemshard_air"],
+      "aspects": {"praecantatio": 1, "aer": 2, "vitreus": 1}
+    },
+    {
+      "items": ["thaumcraft:itemshard_fire"],
+      "aspects": {"praecantatio": 1, "ignis": 2, "vitreus": 1}
+    },
+    {
+      "items": ["thaumcraft:itemshard_water"],
+      "aspects": {"praecantatio": 1, "aqua": 2, "vitreus": 1}
+    },
+    {
+      "items": ["thaumcraft:itemshard_earth"],
+      "aspects": {"praecantatio": 1, "terra": 2, "vitreus": 1}
+    },
+    {
+      "items": ["thaumcraft:itemshard_order"],
+      "aspects": {"praecantatio": 1, "ordo": 2, "vitreus": 1}
+    },
+    {
+      "items": ["thaumcraft:itemshard_entropy"],
+      "aspects": {"praecantatio": 1, "perditio": 2, "vitreus": 1}
+    },
+    {
+      "items": ["thaumcraft:blockcustomore_air"],
+      "aspects": {"terra": 1, "aer": 3, "vitreus": 2}
+    },
+    {
+      "items": ["thaumcraft:blockcustomore_fire"],
+      "aspects": {"terra": 1, "ignis": 3, "vitreus": 2}
+    },
+    {
+      "items": ["thaumcraft:blockcustomore_water"],
+      "aspects": {"terra": 1, "aqua": 3, "vitreus": 2}
+    },
+    {
+      "items": ["thaumcraft:blockcustomore_earth"],
+      "aspects": {"terra": 4, "vitreus": 2}
+    },
+    {
+      "items": ["thaumcraft:blockcustomore_order"],
+      "aspects": {"terra": 1, "ordo": 3, "vitreus": 2}
+    },
+    {
+      "items": ["thaumcraft:blockcustomore_entropy"],
+      "aspects": {"terra": 1, "perditio": 3, "vitreus": 2}
     }
   ]
 }

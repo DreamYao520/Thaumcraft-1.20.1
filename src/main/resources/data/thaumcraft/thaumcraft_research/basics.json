@@ -1,0 +1,27 @@
+{
+  "entries": [
+    {
+      "key": "THAUMONOMICON",
+      "category": "BASICS",
+      "icon": "thaumcraft:itemthaumonomicon"
+    },
+    {
+      "key": "THAUMOMETER",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:itemthaumometer",
+      "parents": ["THAUMONOMICON"]
+    },
+    {
+      "key": "ASPECTS",
+      "category": "BASICS",
+      "icon": "thaumcraft:itemshard_order",
+      "parents": ["THAUMONOMICON"]
+    },
+    {
+      "key": "INFUSED_ORES",
+      "category": "BASICS",
+      "icon": "thaumcraft:blockcustomore_air",
+      "parents": ["ASPECTS"]
+    }
+  ]
+}

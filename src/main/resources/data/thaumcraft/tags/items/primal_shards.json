@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "thaumcraft:itemshard_air",
+    "thaumcraft:itemshard_fire",
+    "thaumcraft:itemshard_water",
+    "thaumcraft:itemshard_earth",
+    "thaumcraft:itemshard_order",
+    "thaumcraft:itemshard_entropy"
+  ]
+}

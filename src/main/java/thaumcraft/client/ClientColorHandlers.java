@@ -1,0 +1,59 @@
+package thaumcraft.client;
+
+import net.minecraftforge.api.distmarker.Dist;
+import net.minecraftforge.client.event.RegisterColorHandlersEvent;
+import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.fml.common.Mod;
+import thaumcraft.common.Thaumcraft;
+import thaumcraft.common.blocks.InfusedOreBlock;
+import thaumcraft.common.items.PrimalShardItem;
+import thaumcraft.common.registry.ModBlocks;
+import thaumcraft.common.registry.ModItems;
+
+@Mod.EventBusSubscriber(
+        modid = Thaumcraft.MODID,
+        bus = Mod.EventBusSubscriber.Bus.MOD,
+        value = Dist.CLIENT)
+public final class ClientColorHandlers {
+    private ClientColorHandlers() {
+    }
+
+    @SubscribeEvent
+    public static void registerBlockColors(RegisterColorHandlersEvent.Block event) {
+        event.register(
+                (state, level, pos, tintIndex) -> tintIndex == 0
+                        ? ((InfusedOreBlock) state.getBlock()).getAspectColor()
+                        : 0xFFFFFF,
+                ModBlocks.INFUSED_ORE_AIR.get(),
+                ModBlocks.INFUSED_ORE_FIRE.get(),
+                ModBlocks.INFUSED_ORE_WATER.get(),
+                ModBlocks.INFUSED_ORE_EARTH.get(),
+                ModBlocks.INFUSED_ORE_ORDER.get(),
+                ModBlocks.INFUSED_ORE_ENTROPY.get());
+    }
+
+    @SubscribeEvent
+    public static void registerItemColors(RegisterColorHandlersEvent.Item event) {
+        event.register(
+                (stack, tintIndex) -> tintIndex == 0
+                        ? ((PrimalShardItem) stack.getItem()).getAspect().getColor()
+                        : 0xFFFFFF,
+                ModItems.AIR_SHARD.get(),
+                ModItems.FIRE_SHARD.get(),
+                ModItems.WATER_SHARD.get(),
+                ModItems.EARTH_SHARD.get(),
+                ModItems.ORDER_SHARD.get(),
+                ModItems.ENTROPY_SHARD.get());
+        event.register(
+                (stack, tintIndex) -> tintIndex == 0
+                        ? ((InfusedOreBlock) ((net.minecraft.world.item.BlockItem)
+                                stack.getItem()).getBlock()).getAspectColor()
+                        : 0xFFFFFF,
+                ModBlocks.INFUSED_ORE_AIR.get(),
+                ModBlocks.INFUSED_ORE_FIRE.get(),
+                ModBlocks.INFUSED_ORE_WATER.get(),
+                ModBlocks.INFUSED_ORE_EARTH.get(),
+                ModBlocks.INFUSED_ORE_ORDER.get(),
+                ModBlocks.INFUSED_ORE_ENTROPY.get());
+    }
+}

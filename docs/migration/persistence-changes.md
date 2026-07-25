@@ -20,3 +20,26 @@ Modern item variants that became distinct registry entries naturally receive
 distinct scan identities. Future component-sensitive items must explicitly
 document and implement a stable component suffix rather than hashing arbitrary
 NBT.
+
+## Metadata-based infused ores and shards
+
+The historical `blockcustomore` and `itemshard` identities stored their six
+primal variants in numeric metadata. Since that subtype mechanism no longer
+exists, the variants are independent registry entries:
+
+```text
+thaumcraft:blockcustomore_air
+thaumcraft:itemshard_air
+```
+
+The suffix changes for the other five primal aspects. This preserves explicit,
+stable identities for recipes, loot tables, world generation, commands, and
+data packs.
+
+## Thaumonomicon bootstrap recipe
+
+The historical Thaumonomicon was created by using a wand on a bookshelf. Wand
+casting is not available yet, so the playable migration currently provides a
+temporary shapeless bootstrap recipe using a book, paper, ink sac, and any
+primal shard. Remove that recipe when the original wand-to-bookshelf
+transformation is restored.

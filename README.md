@@ -9,16 +9,30 @@ Original Thaumcraft concept and content by Azanor (2013–2015).
 
 ## Current status
 
-This is an early migration build, not a feature-complete release.
+This is an early playable migration build, not a feature-complete release.
 
-Completed:
+Available now:
 
-- Forge `1.20.1-47.4.10`, ForgeGradle 6, Gradle 8.8, and Java 17 workspace
-- Modern mod metadata and resource-pack metadata
-- Modern `@Mod` entry point and deferred registration
-- Curios integration as the Baubles replacement
-- Preserved `thaumcraft:itemthaumonomicon` registry identity
-- Thaumonomicon model, original texture, and English/Chinese names
+- Forge `1.20.1-47.4.10`, Java 17, Curios, and dedicated-server support
+- persistent player aspects, scans, research, warp, and client synchronization
+- all 48 Thaumcraft 4 aspects and their original composition graph
+- six primal shards and six color-tinted infused ores
+- infused-ore Overworld generation, mining tiers, experience, Fortune, and
+  Silk Touch loot
+- data-driven aspect assignments for 114 vanilla and Thaumcraft items
+- craftable Thaumometer with the original charge time, sounds, block/dropped
+  item targeting, parent-aspect checks, discoveries, and diminishing returns
+- interactive Thaumonomicon knowledge screen with aspect pools and basic
+  research progress
+- English and Simplified Chinese localization
+
+Gameplay loop:
+
+1. Mine infused ores to obtain primal shards.
+2. Craft a Thaumonomicon with a book, paper, ink sac, and any primal shard.
+3. Craft a Thaumometer with two iron ingots, glass, and two primal shards.
+4. Hold use with the Thaumometer while looking at a block or dropped item.
+5. Open the Thaumonomicon to review discovered aspects and research.
 
 ## Build
 
@@ -40,9 +54,9 @@ Output jars are written to `build/libs/`.
 
 See [docs/migration/1.20.1-roadmap.md](docs/migration/1.20.1-roadmap.md).
 
-Major remaining systems include items, blocks, capabilities, aspects, research,
-recipes, block entities, networking, entities, world generation, dimensions,
-menus, rendering, data generation, and addon compatibility.
+Major remaining systems include the full research tree, wand casting, aura
+nodes, crucible and infusion crafting, golems, entities, block entities, Outer
+Lands, and the original rendering and particle systems.
 
 ## License and attribution
 
