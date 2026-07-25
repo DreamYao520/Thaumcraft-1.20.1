@@ -1,0 +1,29 @@
+package thaumcraft.common;
+
+import com.mojang.logging.LogUtils;
+import net.minecraftforge.eventbus.api.IEventBus;
+import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
+import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+import org.slf4j.Logger;
+import thaumcraft.common.registry.ModCreativeTabs;
+import thaumcraft.common.registry.ModItems;
+
+@Mod(Thaumcraft.MODID)
+public final class Thaumcraft {
+    public static final String MODID = "thaumcraft";
+    public static final String NAME = "Thaumcraft";
+    public static final Logger LOGGER = LogUtils.getLogger();
+
+    public Thaumcraft(FMLJavaModLoadingContext context) {
+        IEventBus modEventBus = context.getModEventBus();
+
+        ModItems.register(modEventBus);
+        ModCreativeTabs.register(modEventBus);
+        modEventBus.addListener(this::commonSetup);
+    }
+
+    private void commonSetup(FMLCommonSetupEvent event) {
+        LOGGER.info("{} 1.20.1 migration baseline initialized", NAME);
+    }
+}
