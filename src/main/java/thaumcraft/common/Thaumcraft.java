@@ -22,6 +22,7 @@ import thaumcraft.common.registry.ModSounds;
 import thaumcraft.common.registry.ModBlockEntities;
 import thaumcraft.common.registry.ModMenuTypes;
 import thaumcraft.common.registry.ModEntities;
+import thaumcraft.common.lib.events.RunicShieldEvents;
 
 @Mod(Thaumcraft.MODID)
 public final class Thaumcraft {
@@ -45,6 +46,7 @@ public final class Thaumcraft {
     private void commonSetup(FMLCommonSetupEvent event) {
         event.enqueueWork(() -> {
             ThaumcraftNetwork.registerPackets();
+            RunicShieldEvents.registerCurios();
             DispenserBlock.registerBehavior(
                     ModItems.ALUMENTUM.get(),
                     new AbstractProjectileDispenseBehavior() {

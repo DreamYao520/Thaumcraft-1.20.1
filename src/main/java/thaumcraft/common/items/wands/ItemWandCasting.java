@@ -47,6 +47,22 @@ public final class ItemWandCasting extends Item {
                 stack.getOrCreateTag(), cost, 100, apply);
     }
 
+    public static boolean consumeVisUnits(
+            ItemStack stack,
+            Aspect first,
+            Aspect second,
+            int amount,
+            boolean apply) {
+        if (!isWand(stack) || first == null || second == null || amount < 0) {
+            return false;
+        }
+        AspectList cost = new AspectList()
+                .add(first, amount)
+                .add(second, amount);
+        return WandVisStorage.consume(
+                stack.getOrCreateTag(), cost, 1, apply);
+    }
+
     public static boolean isWand(ItemStack stack) {
         return stack.getItem() instanceof ItemWandCasting;
     }

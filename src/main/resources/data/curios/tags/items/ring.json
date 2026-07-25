@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "thaumcraft:itemringrunic_lesser",
+    "thaumcraft:itemringrunic",
+    "thaumcraft:itemringrunic_charged",
+    "thaumcraft:itemringrunic_regen"
+  ]
+}

@@ -36,6 +36,14 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.THAUMIUM_CHESTPLATE.get());
                         output.accept(ModItems.THAUMIUM_LEGGINGS.get());
                         output.accept(ModItems.THAUMIUM_BOOTS.get());
+                        output.accept(ModItems.RUNIC_RING_LESSER.get());
+                        output.accept(ModItems.RUNIC_RING.get());
+                        output.accept(ModItems.RUNIC_RING_CHARGED.get());
+                        output.accept(ModItems.RUNIC_RING_REGEN.get());
+                        output.accept(ModItems.RUNIC_AMULET.get());
+                        output.accept(ModItems.RUNIC_AMULET_EMERGENCY.get());
+                        output.accept(ModItems.RUNIC_GIRDLE.get());
+                        output.accept(ModItems.RUNIC_GIRDLE_KINETIC.get());
                         output.accept(ModItems.QUICKSILVER.get());
                         output.accept(ModItems.AMBER.get());
                         output.accept(ModItems.ENCHANTED_FABRIC.get());

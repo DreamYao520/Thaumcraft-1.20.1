@@ -19,7 +19,7 @@ Available now:
 - six primal shards and six color-tinted infused ores
 - infused-ore Overworld generation, mining tiers, experience, Fortune, and
   Silk Touch loot
-- data-driven aspect assignments for 145 items and 57 vanilla entity types
+- data-driven aspect assignments for 153 items and 57 vanilla entity types
 - iron-capped wooden wands with persistent primal Vis storage
 - regenerating aura-node block entities generated in the Overworld
 - a persistent Arcane Workbench inventory, wand slot, original GUI, and
@@ -40,6 +40,9 @@ Available now:
   amber, enchanted cloth, filters, knowledge fragments, mirror glass, tainted
   materials, Void Metal, and Void Seeds; tainted resources retain a hazardous
   inventory effect
+- eight Curios-backed runic ring, amulet, and girdle variants with persistent
+  shielding, wand-powered Vis recharge, damage absorption, a HUD readout, and
+  charged, revitalizing, kinetic, and emergency upgrade behavior
 - a craftable Research Table for spending discovered aspect points to synthesize
   all compound aspects through their original component pairs
 - craftable Thaumometer with the original charge time, sounds, block/dropped
@@ -69,6 +72,10 @@ Gameplay loop:
 8. Throw Alumentum as an explosive, and manage excess Crucible aspects before
    they escape as Flux.
 9. Open the Thaumonomicon to review discovered aspects and research.
+
+Runic baubles currently appear in the creative inventory and can be equipped
+through Curios. Their original survival recipes depend on infusion crafting, so
+they deliberately remain uncraftable until that system is restored.
 
 ## Build
 

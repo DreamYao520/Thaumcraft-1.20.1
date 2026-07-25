@@ -18,6 +18,10 @@ public final class ModSounds {
             sound("cameraclack");
     public static final RegistryObject<SoundEvent> PAGE =
             sound("page");
+    public static final RegistryObject<SoundEvent> RUNIC_SHIELD_EFFECT =
+            sound("runicshieldeffect");
+    public static final RegistryObject<SoundEvent> RUNIC_SHIELD_CHARGE =
+            sound("runicshieldcharge");
 
     private ModSounds() {
     }

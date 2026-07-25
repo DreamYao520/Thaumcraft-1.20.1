@@ -71,6 +71,10 @@ public interface IPlayerKnowledge extends INBTSerializable<CompoundTag> {
 
     void setRunicCharge(int amount);
 
+    int getRunicChargeMax();
+
+    void setRunicChargeMax(int amount);
+
     void reset();
 
     void copyFrom(IPlayerKnowledge source);

@@ -37,4 +37,20 @@ class ItemWandCastingTest {
         assertEquals(0, WandVisStorage.get(wand, Aspect.AIR));
         assertEquals(0, WandVisStorage.get(wand, Aspect.EARTH));
     }
+
+    @Test
+    void consumesHundredthVisUnitsForRunicRecharge() {
+        CompoundTag wand = new CompoundTag();
+        WandVisStorage.set(
+                wand, Aspect.AIR, 125, ItemWandCasting.CAPACITY);
+        WandVisStorage.set(
+                wand, Aspect.EARTH, 75, ItemWandCasting.CAPACITY);
+        AspectList cost = new AspectList()
+                .add(Aspect.AIR, 50)
+                .add(Aspect.EARTH, 50);
+
+        assertTrue(WandVisStorage.consume(wand, cost, 1, true));
+        assertEquals(75, WandVisStorage.get(wand, Aspect.AIR));
+        assertEquals(25, WandVisStorage.get(wand, Aspect.EARTH));
+    }
 }
