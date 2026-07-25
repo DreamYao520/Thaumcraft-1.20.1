@@ -22,6 +22,12 @@
       "category": "BASICS",
       "icon": "thaumcraft:blockcustomore_air",
       "parents": ["ASPECTS"]
+    },
+    {
+      "key": "ENTITY_SCANNING",
+      "category": "BASICS",
+      "icon": "thaumcraft:itemthaumometer",
+      "parents": ["ASPECTS"]
     }
   ]
 }

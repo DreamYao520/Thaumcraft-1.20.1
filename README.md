@@ -19,9 +19,10 @@ Available now:
 - six primal shards and six color-tinted infused ores
 - infused-ore Overworld generation, mining tiers, experience, Fortune, and
   Silk Touch loot
-- data-driven aspect assignments for 114 vanilla and Thaumcraft items
+- data-driven aspect assignments for 114 items and 57 vanilla entity types
 - craftable Thaumometer with the original charge time, sounds, block/dropped
-  item targeting, parent-aspect checks, discoveries, and diminishing returns
+  item/living-entity targeting, parent-aspect checks, discoveries, and
+  diminishing returns
 - interactive Thaumonomicon knowledge screen with aspect pools and basic
   research progress
 - English and Simplified Chinese localization
@@ -31,7 +32,8 @@ Gameplay loop:
 1. Mine infused ores to obtain primal shards.
 2. Craft a Thaumonomicon with a book, paper, ink sac, and any primal shard.
 3. Craft a Thaumometer with two iron ingots, glass, and two primal shards.
-4. Hold use with the Thaumometer while looking at a block or dropped item.
+4. Hold use with the Thaumometer while looking at a block, dropped item,
+   creature, or supported vehicle.
 5. Open the Thaumonomicon to review discovered aspects and research.
 
 ## Build
