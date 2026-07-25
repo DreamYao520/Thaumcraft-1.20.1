@@ -21,6 +21,22 @@ distinct scan identities. Future component-sensitive items must explicitly
 document and implement a stable component suffix rather than hashing arbitrary
 NBT.
 
+## Scanned entity identities
+
+Entity scans use the modern entity-type registry name with the same legacy scan
+prefix:
+
+```text
+@minecraft:cow
+@minecraft:zombified_piglin
+```
+
+They remain in the separate `scannedEntities` NBT list. Historical entity names
+that were renamed by Minecraft cannot be translated without a migration table;
+the initial 1.20.1 port therefore records modern names. Conditional variants
+such as charged creepers will need an explicit stable suffix before their
+variant-specific aspects are restored.
+
 ## Metadata-based infused ores and shards
 
 The historical `blockcustomore` and `itemshard` identities stored their six

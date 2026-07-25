@@ -26,6 +26,8 @@ import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.Vec3;
 import thaumcraft.common.lib.research.ItemScanService;
 import thaumcraft.common.lib.research.ItemScanService.ItemScanResult;
+import thaumcraft.common.lib.research.EntityScanService;
+import thaumcraft.common.lib.research.EntityScanService.EntityScanResult;
 import thaumcraft.common.lib.research.ResearchService;
 import thaumcraft.common.lib.capabilities.PlayerKnowledgeApi;
 import thaumcraft.common.registry.ModSounds;
@@ -104,22 +106,33 @@ public final class ItemThaumometer extends Item {
     }
 
     private static void scanTarget(ServerPlayer player) {
-        ItemStack targetStack = findTargetStack(player);
-        ItemScanResult result = ItemScanService.scan(player, targetStack);
+        ScanTarget target = findTarget(player);
+        ScanFeedback feedback;
+        if (target.entity() != null) {
+            EntityScanResult result = EntityScanService.scan(player, target.entity());
+            feedback = new ScanFeedback(
+                    result.outcome().name(),
+                    result.outcome() == EntityScanService.EntityScanOutcome.SUCCESS);
+        } else {
+            ItemScanResult result = ItemScanService.scan(player, target.stack());
+            feedback = new ScanFeedback(
+                    result.outcome().name(),
+                    result.outcome() == ItemScanService.ItemScanOutcome.SUCCESS);
+        }
         player.level().playSound(
                 null,
                 player.blockPosition(),
                 ModSounds.CAMERA_CLACK.get(),
                 SoundSource.PLAYERS,
                 0.8F,
-                result.outcome() == ItemScanService.ItemScanOutcome.SUCCESS ? 1.0F : 0.7F);
+                feedback.success() ? 1.0F : 0.7F);
         player.displayClientMessage(
                 Component.translatable("message.thaumcraft.scan." +
-                        result.outcome().name().toLowerCase(java.util.Locale.ROOT)),
+                        feedback.outcomeName().toLowerCase(java.util.Locale.ROOT)),
                 true);
     }
 
-    private static ItemStack findTargetStack(ServerPlayer player) {
+    private static ScanTarget findTarget(ServerPlayer player) {
         Vec3 eyes = player.getEyePosition();
         Vec3 end = eyes.add(player.getViewVector(1.0F).scale(RANGE));
         HitResult blockHit = player.pick(RANGE, 1.0F, true);
@@ -141,29 +154,47 @@ public final class ItemThaumometer extends Item {
             if (entity instanceof ItemEntity itemEntity) {
                 ItemStack stack = itemEntity.getItem().copy();
                 stack.setCount(1);
-                return stack;
+                return ScanTarget.item(stack);
             }
-            return ItemStack.EMPTY;
+            return ScanTarget.entity(entity);
         }
 
         if (!(blockHit instanceof BlockHitResult blockResult)
                 || blockHit.getType() != HitResult.Type.BLOCK) {
-            return ItemStack.EMPTY;
+            return ScanTarget.item(ItemStack.EMPTY);
         }
         BlockPos pos = blockResult.getBlockPos();
         BlockState state = player.level().getBlockState(pos);
         if (state.getFluidState().is(Fluids.WATER)) {
-            return new ItemStack(Items.WATER_BUCKET);
+            return ScanTarget.item(new ItemStack(Items.WATER_BUCKET));
         }
         if (state.getFluidState().is(Fluids.LAVA)) {
-            return new ItemStack(Items.LAVA_BUCKET);
+            return ScanTarget.item(new ItemStack(Items.LAVA_BUCKET));
         }
         ItemStack clone = state.getBlock().getCloneItemStack(player.level(), pos, state);
         if (!clone.isEmpty()) {
             clone.setCount(1);
-            return clone;
+            return ScanTarget.item(clone);
         }
         Item item = state.getBlock().asItem();
-        return item == Items.AIR ? ItemStack.EMPTY : new ItemStack(item);
+        return ScanTarget.item(
+                item == Items.AIR ? ItemStack.EMPTY : new ItemStack(item));
+    }
+
+    private record ScanTarget(ItemStack stack, Entity entity) {
+        private ScanTarget {
+            stack = stack == null ? ItemStack.EMPTY : stack;
+        }
+
+        private static ScanTarget item(ItemStack stack) {
+            return new ScanTarget(stack, null);
+        }
+
+        private static ScanTarget entity(Entity entity) {
+            return new ScanTarget(ItemStack.EMPTY, entity);
+        }
+    }
+
+    private record ScanFeedback(String outcomeName, boolean success) {
     }
 }
