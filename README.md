@@ -43,6 +43,10 @@ Available now:
 - eight Curios-backed runic ring, amulet, and girdle variants with persistent
   shielding, wand-powered Vis recharge, damage absorption, a HUD readout, and
   charged, revitalizing, kinetic, and emergency upgrade behavior
+- a playable infusion system with the Runic Matrix multiblock, item-rendering
+  Arcane Pedestals, 64-unit warded essentia jars, colored phials, staged
+  server-side crafting, symmetry stability, accidents, save/restart recovery,
+  and seven data-driven runic-bauble recipes
 - a craftable Research Table for spending discovered aspect points to synthesize
   all compound aspects through their original component pairs
 - craftable Thaumometer with the original charge time, sounds, block/dropped
@@ -71,11 +75,13 @@ Gameplay loop:
 7. Use the Research Table to combine known aspect points into compound aspects.
 8. Throw Alumentum as an explosive, and manage excess Crucible aspects before
    they escape as Flux.
-9. Open the Thaumonomicon to review discovered aspects and research.
-
-Runic baubles currently appear in the creative inventory and can be equipped
-through Curios. Their original survival recipes depend on infusion crafting, so
-they deliberately remain uncraftable until that system is restored.
+9. Complete Infusion and Runic Shielding research, then build a Runic Matrix
+   two blocks above a central Arcane Pedestal with four infusion pillars on
+   the diagonal corners at pedestal height.
+10. Bottle eight-unit essentia batches from a heated Crucible, fill nearby
+    warded jars, arrange exact recipe components symmetrically on outer
+    pedestals, and use a wand on the matrix twice to activate and begin.
+11. Open the Thaumonomicon to review discovered aspects and research.
 
 ## Build
 
@@ -98,7 +104,7 @@ Output jars are written to `build/libs/`.
 See [docs/migration/1.20.1-roadmap.md](docs/migration/1.20.1-roadmap.md).
 
 Major remaining systems include wand foci and upgrades, the full research tree,
-infusion crafting, golems, Thaumcraft creatures, advanced block
+the remaining historical infusion recipe catalog, golems, Thaumcraft creatures, advanced block
 entities, Outer Lands, and the original rendering and particle systems.
 
 ## License and attribution

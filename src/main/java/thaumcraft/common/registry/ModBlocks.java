@@ -17,6 +17,9 @@ import thaumcraft.common.blocks.BlockNitor;
 import thaumcraft.common.blocks.BlockResearchTable;
 import thaumcraft.common.blocks.BlockFluxGoo;
 import thaumcraft.common.blocks.BlockFluxGas;
+import thaumcraft.common.blocks.BlockPedestal;
+import thaumcraft.common.blocks.BlockInfusionMatrix;
+import thaumcraft.common.blocks.BlockEssentiaJar;
 
 public final class ModBlocks {
     public static final DeferredRegister<Block> BLOCKS =
@@ -81,6 +84,26 @@ public final class ModBlocks {
                             .noOcclusion()
                             .randomTicks()
                             .strength(0.0F)));
+    public static final RegistryObject<BlockPedestal> ARCANE_PEDESTAL =
+            registerWithItem("blockstone_device_pedestal",
+                    () -> new BlockPedestal(Block.Properties.of()
+                            .strength(2.0F).noOcclusion()
+                            .requiresCorrectToolForDrops()));
+    public static final RegistryObject<BlockInfusionMatrix> INFUSION_MATRIX =
+            registerWithItem("blockstone_device_matrix",
+                    () -> new BlockInfusionMatrix(Block.Properties.of()
+                            .strength(3.0F).noOcclusion()
+                            .lightLevel(state -> state.getValue(
+                                    BlockInfusionMatrix.ACTIVE) ? 7 : 0)
+                            .requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> INFUSION_PILLAR =
+            registerWithItem("blockstone_device_pillar",
+                    () -> new Block(Block.Properties.of()
+                            .strength(2.5F).requiresCorrectToolForDrops()));
+    public static final RegistryObject<BlockEssentiaJar> ESSENTIA_JAR =
+            registerWithItem("blockjar",
+                    () -> new BlockEssentiaJar(Block.Properties.of()
+                            .strength(1.0F).noOcclusion()));
 
     private ModBlocks() {
     }

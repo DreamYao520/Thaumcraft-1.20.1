@@ -15,6 +15,7 @@ import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.phys.BlockHitResult;
 import thaumcraft.common.registry.ModBlockEntities;
 import thaumcraft.common.tiles.TileCrucible;
+import thaumcraft.common.items.ItemEssence;
 
 public final class BlockCrucible extends BaseEntityBlock {
     public static final IntegerProperty LEVEL = IntegerProperty.create("level", 0, 3);
@@ -56,6 +57,15 @@ public final class BlockCrucible extends BaseEntityBlock {
             return InteractionResult.PASS;
         }
         ItemStack held = player.getItemInHand(hand);
+        if (ItemEssence.isEmpty(held)) {
+            if (level.isClientSide) return InteractionResult.SUCCESS;
+            ItemStack filled = crucible.extractEssentiaPhial();
+            if (filled.isEmpty()) return InteractionResult.PASS;
+            held.shrink(1);
+            if (held.isEmpty()) player.setItemInHand(hand, filled);
+            else if (!player.getInventory().add(filled)) player.drop(filled, false);
+            return InteractionResult.CONSUME;
+        }
         if (held.is(Items.WATER_BUCKET) && crucible.fillWater()) {
             if (!player.getAbilities().instabuild) {
                 player.setItemInHand(hand, new ItemStack(Items.BUCKET));

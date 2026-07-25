@@ -154,3 +154,29 @@ authoritative current charge. A modern `runicChargeMax` key is synchronized to
 clients for the HUD but is recalculated from equipped items and is not trusted
 as gameplay input. Recharge and upgrade cooldown timestamps use namespaced
 player persistent-data keys.
+
+## Infusion devices and essentia
+
+The historical `blockStoneDevice` metadata values are explicit modern blocks:
+
+```text
+thaumcraft:blockstone_device_pedestal
+thaumcraft:blockstone_device_matrix
+thaumcraft:blockstone_device_pillar
+```
+
+Their block entities retain the recognizable `tilepedestal` and
+`tileinfusionmatrix` identities. A matrix saves its recipe resource location,
+remaining aspect list, selected pedestal positions, component index,
+instability, progress, and initiating player UUID. This allows an active craft
+to resume after a save/restart without duplicating already consumed inputs.
+
+The warded jar is `thaumcraft:blockjar` with block entity
+`thaumcraft:tilejarfillable`. It preserves the legacy single-aspect
+`Aspect`/`Amount` NBT shape and 64-unit capacity. Essentia phials preserve the
+same `Aspect` and `Amount` item keys.
+
+Alembics and essentia transport have not yet been migrated. As a documented
+playability bridge, an empty phial can draw eight units of the most abundant
+aspect directly from a heated Crucible. This bridge must be retired when the
+original alchemical furnace, alembic, and tube path is restored.

@@ -9,6 +9,9 @@ import thaumcraft.common.Thaumcraft;
 import thaumcraft.common.tiles.TileNode;
 import thaumcraft.common.tiles.TileArcaneWorkbench;
 import thaumcraft.common.tiles.TileCrucible;
+import thaumcraft.common.tiles.TilePedestal;
+import thaumcraft.common.tiles.TileInfusionMatrix;
+import thaumcraft.common.tiles.TileEssentiaJar;
 
 public final class ModBlockEntities {
     public static final DeferredRegister<BlockEntityType<?>> BLOCK_ENTITIES =
@@ -33,6 +36,21 @@ public final class ModBlockEntities {
                     "tilecrucible",
                     () -> BlockEntityType.Builder.of(
                             TileCrucible::new, ModBlocks.CRUCIBLE.get())
+                            .build(null));
+    public static final RegistryObject<BlockEntityType<TilePedestal>> PEDESTAL =
+            BLOCK_ENTITIES.register("tilepedestal",
+                    () -> BlockEntityType.Builder.of(
+                            TilePedestal::new, ModBlocks.ARCANE_PEDESTAL.get())
+                            .build(null));
+    public static final RegistryObject<BlockEntityType<TileInfusionMatrix>>
+            INFUSION_MATRIX = BLOCK_ENTITIES.register("tileinfusionmatrix",
+                    () -> BlockEntityType.Builder.of(
+                            TileInfusionMatrix::new, ModBlocks.INFUSION_MATRIX.get())
+                            .build(null));
+    public static final RegistryObject<BlockEntityType<TileEssentiaJar>>
+            ESSENTIA_JAR = BLOCK_ENTITIES.register("tilejarfillable",
+                    () -> BlockEntityType.Builder.of(
+                            TileEssentiaJar::new, ModBlocks.ESSENTIA_JAR.get())
                             .build(null));
 
     private ModBlockEntities() {

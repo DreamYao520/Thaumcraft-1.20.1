@@ -26,6 +26,7 @@ import thaumcraft.common.items.ThaumiumArmorMaterial;
 import thaumcraft.common.items.TaintedResourceItem;
 import thaumcraft.common.items.baubles.RunicBaubleItem;
 import thaumcraft.common.items.baubles.RunicBaubleItem.Upgrade;
+import thaumcraft.common.items.ItemEssence;
 
 public final class ModItems {
     public static final DeferredRegister<Item> ITEMS =
@@ -160,6 +161,21 @@ public final class ModItems {
             resource("itemresource_voidseed");
     public static final RegistryObject<Item> GOLD_COIN =
             resource("itemresource_coin");
+    public static final RegistryObject<Item> PRIMORDIAL_PEARL =
+            ITEMS.register("itemresource_primordialpearl",
+                    () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    public static final RegistryObject<Item> INKWELL =
+            ITEMS.register("iteminkwell",
+                    () -> new Item(new Item.Properties().stacksTo(1).durability(100)));
+    public static final RegistryObject<Item> BLANK_RING =
+            resource("itembaubleblanks_ring");
+    public static final RegistryObject<Item> BLANK_AMULET =
+            resource("itembaubleblanks_amulet");
+    public static final RegistryObject<Item> BLANK_GIRDLE =
+            resource("itembaubleblanks_girdle");
+    public static final RegistryObject<ItemEssence> ESSENTIA_PHIAL =
+            ITEMS.register("itemessence",
+                    () -> new ItemEssence(new Item.Properties()));
 
     public static final RegistryObject<PrimalShardItem> AIR_SHARD =
             shard("itemshard_air", Aspect.AIR);
