@@ -10,6 +10,7 @@ import net.minecraftforge.event.entity.player.PlayerEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import thaumcraft.common.Thaumcraft;
+import thaumcraft.common.lib.research.PlayerKnowledgeInitializer;
 
 public final class PlayerKnowledgeEvents {
     public static final ResourceLocation KEY =
@@ -54,6 +55,11 @@ public final class PlayerKnowledgeEvents {
 
         @SubscribeEvent
         public static void playerLoggedIn(PlayerEvent.PlayerLoggedInEvent event) {
+            if (event.getEntity() instanceof ServerPlayer serverPlayer) {
+                PlayerKnowledgeApi.get(serverPlayer).ifPresent(knowledge ->
+                        PlayerKnowledgeInitializer.initializePrimalAspects(
+                                knowledge, serverPlayer.getRandom()));
+            }
             sync(event.getEntity());
         }
 
