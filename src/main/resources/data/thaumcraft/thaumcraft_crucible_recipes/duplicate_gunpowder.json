@@ -1,0 +1,6 @@
+{
+  "catalyst": {"item": "minecraft:gunpowder"},
+  "result": {"item": "minecraft:gunpowder", "count": 2},
+  "aspects": {"ignis": 4, "perditio": 4},
+  "research": "ALCHEMICALDUPLICATION"
+}

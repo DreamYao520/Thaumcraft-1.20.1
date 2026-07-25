@@ -1,1 +1,33 @@
-{"variants":{"level=0":{"model":"thaumcraft:block/crucible"},"level=1":{"model":"thaumcraft:block/crucible"},"level=2":{"model":"thaumcraft:block/crucible"},"level=3":{"model":"thaumcraft:block/crucible"}}}
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "thaumcraft:block/crucible"
+      }
+    },
+    {
+      "when": {
+        "level": "1"
+      },
+      "apply": {
+        "model": "thaumcraft:block/crucible_water_1"
+      }
+    },
+    {
+      "when": {
+        "level": "2"
+      },
+      "apply": {
+        "model": "thaumcraft:block/crucible_water_2"
+      }
+    },
+    {
+      "when": {
+        "level": "3"
+      },
+      "apply": {
+        "model": "thaumcraft:block/crucible_water_3"
+      }
+    }
+  ]
+}

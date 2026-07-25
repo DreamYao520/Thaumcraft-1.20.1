@@ -1,0 +1,6 @@
+{
+  "catalyst": {"item": "minecraft:cobblestone"},
+  "result": {"item": "minecraft:mossy_cobblestone", "count": 1},
+  "aspects": {"herba": 2, "praecantatio": 1},
+  "research": "ALCHEMICALMANUFACTURE"
+}

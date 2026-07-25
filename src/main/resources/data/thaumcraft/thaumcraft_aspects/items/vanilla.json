@@ -355,6 +355,24 @@
     {
       "items": ["thaumcraft:blocktable_research"],
       "aspects": {"cognitio": 6, "fabrico": 4, "arbor": 4}
+    },
+    {
+      "items": ["thaumcraft:itemresource_thaumiumingot"],
+      "aspects": {"metallum": 4, "praecantatio": 4}
+    },
+    {
+      "items": ["thaumcraft:itemresource_tallow"],
+      "aspects": {"corpus": 3, "praecantatio": 1}
+    },
+    {
+      "items": [
+        "thaumcraft:itemswordthaumium",
+        "thaumcraft:itempickthaumium",
+        "thaumcraft:itemaxethaumium",
+        "thaumcraft:itemshovelthaumium",
+        "thaumcraft:itemhoethaumium"
+      ],
+      "aspects": {"metallum": 8, "praecantatio": 4, "instrumentum": 6}
     }
   ]
 }

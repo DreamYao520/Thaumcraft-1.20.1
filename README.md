@@ -19,14 +19,21 @@ Available now:
 - six primal shards and six color-tinted infused ores
 - infused-ore Overworld generation, mining tiers, experience, Fortune, and
   Silk Touch loot
-- data-driven aspect assignments for 120 items and 57 vanilla entity types
+- data-driven aspect assignments for 127 items and 57 vanilla entity types
 - iron-capped wooden wands with persistent primal Vis storage
 - regenerating aura-node block entities generated in the Overworld
 - a persistent Arcane Workbench inventory, wand slot, original GUI, and
   server-authoritative data-driven Vis recipes
 - a persistent heated Crucible with water handling, item dissolution,
   data-driven catalyst recipes, overflow pollution, and dropped-item input
-- functional Alumentum furnace fuel and placeable Nitor light/heat sources
+- throwable and dispenser-compatible Alumentum explosives that also work as
+  furnace fuel, plus placeable Nitor light/heat sources
+- animated Flux Goo and Flux Gas produced by Crucible overflow, with
+  concentration, decay, movement, and living-entity effects
+- Thaumium, Magic Tallow, alchemical duplication/manufacture, and entropic
+  processing across 14 data-driven Crucible recipes
+- a complete Thaumium tool set with legacy durability, mining level, speed,
+  damage, enchantability, rarity, and Thaumium repair material
 - a craftable Research Table for spending discovered aspect points to synthesize
   all compound aspects through their original component pairs
 - craftable Thaumometer with the original charge time, sounds, block/dropped
@@ -45,9 +52,12 @@ Gameplay loop:
 5. Hold use with the Thaumometer while looking at a block, dropped item,
    creature, or supported vehicle.
 6. Heat a water-filled Crucible, dissolve items into aspects, and add a
-   catalyst to create Alumentum or Nitor.
+   catalyst to create Alumentum, Nitor, Thaumium, Magic Tallow, or other
+   alchemical products.
 7. Use the Research Table to combine known aspect points into compound aspects.
-8. Open the Thaumonomicon to review discovered aspects and research.
+8. Throw Alumentum as an explosive, and manage excess Crucible aspects before
+   they escape as Flux.
+9. Open the Thaumonomicon to review discovered aspects and research.
 
 ## Build
 

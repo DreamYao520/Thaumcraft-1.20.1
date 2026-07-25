@@ -4,8 +4,6 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.*;
-import net.minecraft.world.effect.MobEffects;
-import net.minecraft.world.entity.AreaEffectCloud;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
@@ -16,6 +14,7 @@ import net.minecraft.world.phys.AABB;
 import thaumcraft.api.aspects.*;
 import thaumcraft.api.crafting.CrucibleRecipeDefinition;
 import thaumcraft.common.blocks.BlockCrucible;
+import thaumcraft.common.blocks.AbstractFluxBlock;
 import thaumcraft.common.lib.capabilities.PlayerKnowledgeApi;
 import thaumcraft.common.lib.crafting.*;
 import thaumcraft.common.lib.research.*;
@@ -47,6 +46,12 @@ public final class TileCrucible extends BlockEntity {
     }
 
     public void empty() {
+        int remnants = aspects.visSize() / 2;
+        for (int index = 0; index < remnants; index++) {
+            if (level != null && level.random.nextInt(4) == 0) {
+                placeFluxPollution();
+            }
+        }
         water = 0;
         aspects = new AspectList();
         heat = 0;
@@ -136,18 +141,40 @@ public final class TileCrucible extends BlockEntity {
         Aspect[] present = aspects.getAspects();
         if (present.length == 0) return;
         aspects.remove(present[level.random.nextInt(present.length)], 1);
-        if (level.random.nextInt(4) == 0) {
-            AreaEffectCloud cloud = new AreaEffectCloud(level,
-                    worldPosition.getX() + 0.5D,
-                    worldPosition.getY() + 1.0D,
-                    worldPosition.getZ() + 0.5D);
-            cloud.setRadius(1.5F);
-            cloud.setDuration(100);
-            cloud.addEffect(new net.minecraft.world.effect.MobEffectInstance(
-                    MobEffects.CONFUSION, 100));
-            level.addFreshEntity(cloud);
-        }
+        if (level.random.nextInt(4) == 0) placeFluxPollution();
         setChanged();
+    }
+
+    private void placeFluxPollution() {
+        BlockPos target = worldPosition.above();
+        if (!canReceiveFlux(target)) {
+            target = worldPosition.offset(
+                    level.random.nextInt(3) - 1,
+                    level.random.nextInt(3) - 1,
+                    level.random.nextInt(3) - 1);
+        }
+        if (!canReceiveFlux(target)) return;
+        BlockState existing = level.getBlockState(target);
+        if (existing.getBlock() instanceof AbstractFluxBlock) {
+            int concentration = existing.getValue(
+                    AbstractFluxBlock.LEVEL);
+            if (concentration < 7) {
+                level.setBlock(target, existing.setValue(
+                        AbstractFluxBlock.LEVEL, concentration + 1), 3);
+            }
+        } else if (level.isEmptyBlock(target)) {
+            BlockState flux = (level.random.nextBoolean()
+                    ? thaumcraft.common.registry.ModBlocks.FLUX_GAS
+                    : thaumcraft.common.registry.ModBlocks.FLUX_GOO)
+                    .get().defaultBlockState();
+            level.setBlock(target, flux, 3);
+        }
+    }
+
+    private boolean canReceiveFlux(BlockPos pos) {
+        BlockState state = level.getBlockState(pos);
+        return level.isEmptyBlock(pos)
+                || state.getBlock() instanceof AbstractFluxBlock;
     }
 
     private void syncLevel() {

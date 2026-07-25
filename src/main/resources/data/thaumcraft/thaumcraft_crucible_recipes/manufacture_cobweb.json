@@ -1,0 +1,6 @@
+{
+  "catalyst": {"item": "minecraft:string"},
+  "result": {"item": "minecraft:cobweb", "count": 1},
+  "aspects": {"vinculum": 2, "pannus": 2},
+  "research": "ALCHEMICALMANUFACTURE"
+}
