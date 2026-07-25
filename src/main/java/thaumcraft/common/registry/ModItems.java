@@ -7,6 +7,7 @@ import net.minecraft.world.item.AxeItem;
 import net.minecraft.world.item.ShovelItem;
 import net.minecraft.world.item.HoeItem;
 import net.minecraft.world.item.Rarity;
+import net.minecraft.world.item.ArmorItem;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
@@ -20,6 +21,8 @@ import thaumcraft.common.items.AlumentumItem;
 import net.minecraft.world.item.BlockItem;
 import thaumcraft.api.aspects.Aspect;
 import thaumcraft.common.items.ModTiers;
+import thaumcraft.common.items.ThaumiumArmorMaterial;
+import thaumcraft.common.items.TaintedResourceItem;
 
 public final class ModItems {
     public static final DeferredRegister<Item> ITEMS =
@@ -68,6 +71,59 @@ public final class ModItems {
             ITEMS.register("itemhoethaumium",
                     () -> new HoeItem(ModTiers.THAUMIUM, -3, 0.0F,
                             new Item.Properties().rarity(Rarity.UNCOMMON)));
+    public static final RegistryObject<ArmorItem> THAUMIUM_HELMET =
+            ITEMS.register("itemhelmthaumium",
+                    () -> new ArmorItem(
+                            ThaumiumArmorMaterial.INSTANCE,
+                            ArmorItem.Type.HELMET,
+                            new Item.Properties().rarity(Rarity.UNCOMMON)));
+    public static final RegistryObject<ArmorItem> THAUMIUM_CHESTPLATE =
+            ITEMS.register("itemchestthaumium",
+                    () -> new ArmorItem(
+                            ThaumiumArmorMaterial.INSTANCE,
+                            ArmorItem.Type.CHESTPLATE,
+                            new Item.Properties().rarity(Rarity.UNCOMMON)));
+    public static final RegistryObject<ArmorItem> THAUMIUM_LEGGINGS =
+            ITEMS.register("itemlegsthaumium",
+                    () -> new ArmorItem(
+                            ThaumiumArmorMaterial.INSTANCE,
+                            ArmorItem.Type.LEGGINGS,
+                            new Item.Properties().rarity(Rarity.UNCOMMON)));
+    public static final RegistryObject<ArmorItem> THAUMIUM_BOOTS =
+            ITEMS.register("itembootsthaumium",
+                    () -> new ArmorItem(
+                            ThaumiumArmorMaterial.INSTANCE,
+                            ArmorItem.Type.BOOTS,
+                            new Item.Properties().rarity(Rarity.UNCOMMON)));
+
+    public static final RegistryObject<Item> QUICKSILVER =
+            resource("itemresource_quicksilver");
+    public static final RegistryObject<Item> AMBER =
+            resource("itemresource_amber");
+    public static final RegistryObject<Item> ENCHANTED_FABRIC =
+            resource("itemresource_cloth");
+    public static final RegistryObject<Item> FILTER =
+            resource("itemresource_filter");
+    public static final RegistryObject<Item> KNOWLEDGE_FRAGMENT =
+            resource("itemresource_knowledgefragment");
+    public static final RegistryObject<Item> MIRRORED_GLASS =
+            resource("itemresource_mirrorglass");
+    public static final RegistryObject<Item> TAINT_SLIME =
+            taintedResource("itemresource_taint_slime");
+    public static final RegistryObject<Item> TAINT_TENDRIL =
+            taintedResource("itemresource_taint_tendril");
+    public static final RegistryObject<Item> JAR_LABEL =
+            resource("itemresource_label");
+    public static final RegistryObject<Item> SALIS_MUNDUS =
+            resource("itemresource_dust");
+    public static final RegistryObject<Item> PRIMAL_CHARM =
+            resource("itemresource_charm");
+    public static final RegistryObject<Item> VOID_INGOT =
+            resource("itemresource_voidingot");
+    public static final RegistryObject<Item> VOID_SEED =
+            resource("itemresource_voidseed");
+    public static final RegistryObject<Item> GOLD_COIN =
+            resource("itemresource_coin");
 
     public static final RegistryObject<PrimalShardItem> AIR_SHARD =
             shard("itemshard_air", Aspect.AIR);
@@ -92,5 +148,14 @@ public final class ModItems {
     private static RegistryObject<PrimalShardItem> shard(String name, Aspect aspect) {
         return ITEMS.register(name,
                 () -> new PrimalShardItem(aspect, new Item.Properties()));
+    }
+
+    private static RegistryObject<Item> resource(String name) {
+        return ITEMS.register(name, () -> new Item(new Item.Properties()));
+    }
+
+    private static RegistryObject<Item> taintedResource(String name) {
+        return ITEMS.register(
+                name, () -> new TaintedResourceItem(new Item.Properties()));
     }
 }

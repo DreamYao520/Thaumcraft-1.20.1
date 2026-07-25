@@ -100,6 +100,31 @@ The next migrated `itemResource` variants are likewise split into
 `thaumcraft:itemresource_tallow`. Thrown Alumentum uses the explicit entity
 identity `thaumcraft:alumentum`.
 
+Fourteen further metadata variants now use stable registry identities:
+
+```text
+thaumcraft:itemresource_quicksilver
+thaumcraft:itemresource_amber
+thaumcraft:itemresource_cloth
+thaumcraft:itemresource_filter
+thaumcraft:itemresource_knowledgefragment
+thaumcraft:itemresource_mirrorglass
+thaumcraft:itemresource_taint_slime
+thaumcraft:itemresource_taint_tendril
+thaumcraft:itemresource_label
+thaumcraft:itemresource_dust
+thaumcraft:itemresource_charm
+thaumcraft:itemresource_voidingot
+thaumcraft:itemresource_voidseed
+thaumcraft:itemresource_coin
+```
+
+The historical Thaumium armor variants also have explicit identities:
+`thaumcraft:itemhelmthaumium`, `thaumcraft:itemchestthaumium`,
+`thaumcraft:itemlegsthaumium`, and `thaumcraft:itembootsthaumium`.
+Their durability is ordinary modern item damage state and requires no custom
+NBT migration.
+
 Historical finite Forge fluids `fluxgoo` and `fluxgas` depended on a removed
 fluid-block implementation. Their world identities are now the explicit
 concentration blocks `thaumcraft:blockfluxgoo` and
