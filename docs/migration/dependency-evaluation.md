@@ -7,7 +7,7 @@ infrastructure, without outsourcing Thaumcraft's defining gameplay.
 
 ### Curios API 5.14.1
 
-Status: required dependency.
+Status: required dependency and active integration.
 
 Curios is the direct 1.20.1 replacement for Baubles. It supplies expandable
 equipment slots, inventory integration, item-to-slot tags, equip/unequip hooks,
@@ -23,6 +23,16 @@ Migration boundary:
 - keep Thaumcraft's runic shielding, discounts, vis behavior, and item logic in
   Thaumcraft;
 - document mappings from the original amulet, belt, ring, and head slots.
+
+Implemented mapping:
+
+- Baubles `RING` -> Curios `ring`
+- Baubles `AMULET` -> Curios `necklace`
+- Baubles `BELT` -> Curios `belt`
+
+The runic ring, amulet, and girdle families now use these slots. Shield
+capacity, Vis consumption, damage absorption, cooldowns, and upgrade effects
+remain owned by Thaumcraft code rather than Curios.
 
 ## Planned as optional integrations
 

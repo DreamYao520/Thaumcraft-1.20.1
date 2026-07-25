@@ -131,3 +131,26 @@ concentration blocks `thaumcraft:blockfluxgoo` and
 `thaumcraft:blockfluxgas`, each storing concentration in the modern
 `level=0..7` block-state property. They intentionally have no obtainable block
 items or persistent block entities.
+
+## Runic baubles and shielding
+
+The historical runic ring, amulet, and girdle stored variants as item metadata.
+They are now explicit registry entries:
+
+```text
+thaumcraft:itemringrunic_lesser
+thaumcraft:itemringrunic
+thaumcraft:itemringrunic_charged
+thaumcraft:itemringrunic_regen
+thaumcraft:itemamuletrunic
+thaumcraft:itemamuletrunic_emergency
+thaumcraft:itemgirdlerunic
+thaumcraft:itemgirdlerunic_kinetic
+```
+
+Baubles `RING`, `AMULET`, and `BELT` slots map to Curios `ring`, `necklace`,
+and `belt`. The existing `runicCharge` player-knowledge key remains the
+authoritative current charge. A modern `runicChargeMax` key is synchronized to
+clients for the HUD but is recalculated from equipped items and is not trusted
+as gameplay input. Recharge and upgrade cooldown timestamps use namespaced
+player persistent-data keys.

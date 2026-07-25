@@ -1,5 +1,6 @@
 package thaumcraft.common.registry;
 
+import java.util.List;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.SwordItem;
 import net.minecraft.world.item.PickaxeItem;
@@ -23,6 +24,8 @@ import thaumcraft.api.aspects.Aspect;
 import thaumcraft.common.items.ModTiers;
 import thaumcraft.common.items.ThaumiumArmorMaterial;
 import thaumcraft.common.items.TaintedResourceItem;
+import thaumcraft.common.items.baubles.RunicBaubleItem;
+import thaumcraft.common.items.baubles.RunicBaubleItem.Upgrade;
 
 public final class ModItems {
     public static final DeferredRegister<Item> ITEMS =
@@ -96,6 +99,39 @@ public final class ModItems {
                             ArmorItem.Type.BOOTS,
                             new Item.Properties().rarity(Rarity.UNCOMMON)));
 
+    public static final RegistryObject<RunicBaubleItem> RUNIC_RING_LESSER =
+            runicBauble(
+                    "itemringrunic_lesser", "ring", 1,
+                    Upgrade.NONE, Rarity.UNCOMMON);
+    public static final RegistryObject<RunicBaubleItem> RUNIC_RING =
+            runicBauble(
+                    "itemringrunic", "ring", 5,
+                    Upgrade.NONE, Rarity.RARE);
+    public static final RegistryObject<RunicBaubleItem> RUNIC_RING_CHARGED =
+            runicBauble(
+                    "itemringrunic_charged", "ring", 4,
+                    Upgrade.CHARGED, Rarity.RARE);
+    public static final RegistryObject<RunicBaubleItem> RUNIC_RING_REGEN =
+            runicBauble(
+                    "itemringrunic_regen", "ring", 4,
+                    Upgrade.REVITALIZING, Rarity.RARE);
+    public static final RegistryObject<RunicBaubleItem> RUNIC_AMULET =
+            runicBauble(
+                    "itemamuletrunic", "necklace", 8,
+                    Upgrade.NONE, Rarity.RARE);
+    public static final RegistryObject<RunicBaubleItem> RUNIC_AMULET_EMERGENCY =
+            runicBauble(
+                    "itemamuletrunic_emergency", "necklace", 7,
+                    Upgrade.EMERGENCY, Rarity.RARE);
+    public static final RegistryObject<RunicBaubleItem> RUNIC_GIRDLE =
+            runicBauble(
+                    "itemgirdlerunic", "belt", 10,
+                    Upgrade.NONE, Rarity.RARE);
+    public static final RegistryObject<RunicBaubleItem> RUNIC_GIRDLE_KINETIC =
+            runicBauble(
+                    "itemgirdlerunic_kinetic", "belt", 9,
+                    Upgrade.KINETIC, Rarity.RARE);
+
     public static final RegistryObject<Item> QUICKSILVER =
             resource("itemresource_quicksilver");
     public static final RegistryObject<Item> AMBER =
@@ -145,6 +181,18 @@ public final class ModItems {
         ITEMS.register(modEventBus);
     }
 
+    public static List<RunicBaubleItem> getRunicBaubles() {
+        return List.of(
+                RUNIC_RING_LESSER.get(),
+                RUNIC_RING.get(),
+                RUNIC_RING_CHARGED.get(),
+                RUNIC_RING_REGEN.get(),
+                RUNIC_AMULET.get(),
+                RUNIC_AMULET_EMERGENCY.get(),
+                RUNIC_GIRDLE.get(),
+                RUNIC_GIRDLE_KINETIC.get());
+    }
+
     private static RegistryObject<PrimalShardItem> shard(String name, Aspect aspect) {
         return ITEMS.register(name,
                 () -> new PrimalShardItem(aspect, new Item.Properties()));
@@ -157,5 +205,17 @@ public final class ModItems {
     private static RegistryObject<Item> taintedResource(String name) {
         return ITEMS.register(
                 name, () -> new TaintedResourceItem(new Item.Properties()));
+    }
+
+    private static RegistryObject<RunicBaubleItem> runicBauble(
+            String name,
+            String slot,
+            int charge,
+            Upgrade upgrade,
+            Rarity rarity) {
+        return ITEMS.register(
+                name,
+                () -> new RunicBaubleItem(
+                        slot, charge, upgrade, rarity));
     }
 }

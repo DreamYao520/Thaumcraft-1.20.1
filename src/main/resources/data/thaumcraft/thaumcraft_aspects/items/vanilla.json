@@ -438,6 +438,29 @@
     {
       "items": ["thaumcraft:itemresource_coin"],
       "aspects": {"lucrum": 1}
+    },
+    {
+      "items": [
+        "thaumcraft:itemringrunic_lesser",
+        "thaumcraft:itemringrunic",
+        "thaumcraft:itemringrunic_charged",
+        "thaumcraft:itemringrunic_regen"
+      ],
+      "aspects": {"tutamen": 6, "praecantatio": 6, "potentia": 4}
+    },
+    {
+      "items": [
+        "thaumcraft:itemamuletrunic",
+        "thaumcraft:itemamuletrunic_emergency"
+      ],
+      "aspects": {"tutamen": 10, "praecantatio": 8, "potentia": 6}
+    },
+    {
+      "items": [
+        "thaumcraft:itemgirdlerunic",
+        "thaumcraft:itemgirdlerunic_kinetic"
+      ],
+      "aspects": {"tutamen": 12, "praecantatio": 10, "potentia": 8}
     }
   ]
 }

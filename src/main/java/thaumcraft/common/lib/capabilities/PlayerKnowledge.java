@@ -25,12 +25,14 @@ public final class PlayerKnowledge implements IPlayerKnowledge {
     private static final String TAG_SCANNED_PHENOMENA = "scannedPhenomena";
     private static final String TAG_RESEARCH_COMPLETE = "researchComplete";
     private static final String TAG_RUNIC_CHARGE = "runicCharge";
+    private static final String TAG_RUNIC_CHARGE_MAX = "runicChargeMax";
 
     private int warpPermanent;
     private int warpSticky;
     private int warpTemporary;
     private int warpCounter;
     private int runicCharge;
+    private int runicChargeMax;
     private boolean initializedAspects;
 
     // Presence means discovered; the value is the current research pool.
@@ -216,12 +218,23 @@ public final class PlayerKnowledge implements IPlayerKnowledge {
     }
 
     @Override
+    public int getRunicChargeMax() {
+        return runicChargeMax;
+    }
+
+    @Override
+    public void setRunicChargeMax(int amount) {
+        runicChargeMax = nonNegative(amount);
+    }
+
+    @Override
     public void reset() {
         warpPermanent = 0;
         warpSticky = 0;
         warpTemporary = 0;
         warpCounter = 0;
         runicCharge = 0;
+        runicChargeMax = 0;
         initializedAspects = false;
         aspectPools.clear();
         scannedEntities.clear();
@@ -247,6 +260,7 @@ public final class PlayerKnowledge implements IPlayerKnowledge {
         tag.putInt(TAG_WARP_TEMP, warpTemporary);
         tag.putInt(TAG_WARP_COUNTER, warpCounter);
         tag.putInt(TAG_RUNIC_CHARGE, runicCharge);
+        tag.putInt(TAG_RUNIC_CHARGE_MAX, runicChargeMax);
         tag.putBoolean(TAG_INITIALIZED_ASPECTS, initializedAspects);
         tag.put(TAG_DISCOVERED_ASPECTS, writeAspectPools());
         tag.put(TAG_SCANNED_ENTITIES, writeStringSet(scannedEntities));
@@ -267,6 +281,7 @@ public final class PlayerKnowledge implements IPlayerKnowledge {
         warpTemporary = nonNegative(tag.getInt(TAG_WARP_TEMP));
         warpCounter = nonNegative(tag.getInt(TAG_WARP_COUNTER));
         runicCharge = nonNegative(tag.getInt(TAG_RUNIC_CHARGE));
+        runicChargeMax = nonNegative(tag.getInt(TAG_RUNIC_CHARGE_MAX));
         initializedAspects = tag.getBoolean(TAG_INITIALIZED_ASPECTS);
         readAspectPools(tag.getList(TAG_DISCOVERED_ASPECTS, Tag.TAG_COMPOUND));
         readStringSet(tag.getList(TAG_SCANNED_ENTITIES, Tag.TAG_STRING), scannedEntities);

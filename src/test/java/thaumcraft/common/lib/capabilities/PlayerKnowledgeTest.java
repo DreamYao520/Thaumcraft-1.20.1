@@ -16,6 +16,7 @@ class PlayerKnowledgeTest {
         original.setWarpTemporary(3);
         original.setWarpCounter(11);
         original.setRunicCharge(7);
+        original.setRunicChargeMax(12);
         original.setInitializedAspects(true);
         original.discoverAspect("aer");
         original.setAspectPool("aer", 14);
@@ -31,6 +32,7 @@ class PlayerKnowledgeTest {
         assertEquals(16, restored.getTotalWarp());
         assertEquals(11, restored.getWarpCounter());
         assertEquals(7, restored.getRunicCharge());
+        assertEquals(12, restored.getRunicChargeMax());
         assertTrue(restored.hasInitializedAspects());
         assertTrue(restored.hasDiscoveredAspect("aer"));
         assertEquals(14, restored.getAspectPool("aer"));
@@ -47,12 +49,14 @@ class PlayerKnowledgeTest {
         knowledge.addWarpPermanent(4);
         knowledge.addWarpPermanent(-20);
         knowledge.setRunicCharge(-1);
+        knowledge.setRunicChargeMax(-2);
         knowledge.setAspectPool("terra", -5);
         knowledge.scanItem("@oreIron");
         knowledge.scanItem("#oreIron");
 
         assertEquals(0, knowledge.getWarpPermanent());
         assertEquals(0, knowledge.getRunicCharge());
+        assertEquals(0, knowledge.getRunicChargeMax());
         assertEquals(0, knowledge.getAspectPool("terra"));
         assertFalse(knowledge.getScannedItems().contains("@oreIron"));
         assertTrue(knowledge.getScannedItems().contains("#oreIron"));
