@@ -9,6 +9,7 @@ import thaumcraft.common.Thaumcraft;
 import thaumcraft.common.items.ItemThaumonomicon;
 import thaumcraft.common.items.ItemThaumometer;
 import thaumcraft.common.items.PrimalShardItem;
+import thaumcraft.common.items.wands.ItemWandCasting;
 import thaumcraft.api.aspects.Aspect;
 
 public final class ModItems {
@@ -22,6 +23,9 @@ public final class ModItems {
     public static final RegistryObject<ItemThaumometer> THAUMOMETER =
             ITEMS.register("itemthaumometer",
                     () -> new ItemThaumometer(new Item.Properties().stacksTo(1)));
+    public static final RegistryObject<ItemWandCasting> WAND =
+            ITEMS.register("itemwandcasting",
+                    () -> new ItemWandCasting(new Item.Properties()));
 
     public static final RegistryObject<PrimalShardItem> AIR_SHARD =
             shard("itemshard_air", Aspect.AIR);

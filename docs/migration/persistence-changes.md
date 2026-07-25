@@ -59,3 +59,19 @@ casting is not available yet, so the playable migration currently provides a
 temporary shapeless bootstrap recipe using a book, paper, ink sac, and any
 primal shard. Remove that recipe when the original wand-to-bookshelf
 transformation is restored.
+
+## Aura node and Arcane Workbench identities
+
+The historical `blockAiry` stored aura nodes as one metadata/block-entity
+variant. The modern node has the explicit registry identity
+`thaumcraft:blockairy_node`, while retaining the `tilenode` block-entity
+identity. Its six primal Vis values keep their legacy aspect-tag NBT keys.
+
+The historical arcane table was metadata 15 of `blockTable`. It is now
+`thaumcraft:blocktable_arcane`, with block entity identity
+`thaumcraft:tilearcaneworkbench`. This split is required because modern block
+states cannot safely carry unrelated block-entity variants under numeric
+metadata.
+
+Wands retain `thaumcraft:itemwandcasting`, `rod`, `cap`, and the primal aspect
+tags as NBT keys. Vis continues to be stored in hundredths of a point.

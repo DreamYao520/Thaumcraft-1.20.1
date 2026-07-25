@@ -10,6 +10,8 @@ import net.minecraftforge.registries.RegistryObject;
 import thaumcraft.api.aspects.Aspect;
 import thaumcraft.common.Thaumcraft;
 import thaumcraft.common.blocks.InfusedOreBlock;
+import thaumcraft.common.blocks.BlockAiryNode;
+import thaumcraft.common.blocks.BlockArcaneWorkbench;
 
 public final class ModBlocks {
     public static final DeferredRegister<Block> BLOCKS =
@@ -27,6 +29,18 @@ public final class ModBlocks {
             infusedOre("blockcustomore_order", Aspect.ORDER);
     public static final RegistryObject<InfusedOreBlock> INFUSED_ORE_ENTROPY =
             infusedOre("blockcustomore_entropy", Aspect.ENTROPY);
+    public static final RegistryObject<BlockAiryNode> AIRY_NODE =
+            BLOCKS.register("blockairy_node",
+                    () -> new BlockAiryNode(Block.Properties.of()
+                            .noCollission()
+                            .noOcclusion()
+                            .lightLevel(state -> 7)
+                            .strength(-1.0F, 3600000.0F)));
+    public static final RegistryObject<BlockArcaneWorkbench> ARCANE_WORKBENCH =
+            registerWithItem("blocktable_arcane",
+                    () -> new BlockArcaneWorkbench(Block.Properties.of()
+                            .strength(2.5F)
+                            .requiresCorrectToolForDrops()));
 
     private ModBlocks() {
     }
@@ -40,6 +54,15 @@ public final class ModBlocks {
             Aspect aspect) {
         RegistryObject<InfusedOreBlock> block = BLOCKS.register(
                 name, () -> new InfusedOreBlock(aspect.getColor()));
+        ModItems.ITEMS.register(
+                name, () -> new BlockItem(block.get(), new Item.Properties()));
+        return block;
+    }
+
+    private static <T extends Block> RegistryObject<T> registerWithItem(
+            String name,
+            java.util.function.Supplier<T> supplier) {
+        RegistryObject<T> block = BLOCKS.register(name, supplier);
         ModItems.ITEMS.register(
                 name, () -> new BlockItem(block.get(), new Item.Properties()));
         return block;

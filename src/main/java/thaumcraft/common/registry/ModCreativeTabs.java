@@ -19,6 +19,8 @@ public final class ModCreativeTabs {
                     .displayItems((parameters, output) -> {
                         output.accept(ModItems.THAUMONOMICON.get());
                         output.accept(ModItems.THAUMOMETER.get());
+                        output.accept(ModItems.WAND.get());
+                        output.accept(ModBlocks.ARCANE_WORKBENCH.get());
                         output.accept(ModItems.AIR_SHARD.get());
                         output.accept(ModItems.FIRE_SHARD.get());
                         output.accept(ModItems.WATER_SHARD.get());

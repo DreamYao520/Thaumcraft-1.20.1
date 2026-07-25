@@ -2,6 +2,12 @@ package thaumcraft.client;
 
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.RegisterColorHandlersEvent;
+import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
+import net.minecraft.client.renderer.ItemBlockRenderTypes;
+import net.minecraft.client.renderer.RenderType;
+import net.minecraft.client.gui.screens.MenuScreens;
+import thaumcraft.client.gui.ArcaneWorkbenchScreen;
+import thaumcraft.common.registry.ModMenuTypes;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import thaumcraft.common.Thaumcraft;
@@ -16,6 +22,17 @@ import thaumcraft.common.registry.ModItems;
         value = Dist.CLIENT)
 public final class ClientColorHandlers {
     private ClientColorHandlers() {
+    }
+
+    @SubscribeEvent
+    public static void clientSetup(FMLClientSetupEvent event) {
+        event.enqueueWork(() -> {
+            ItemBlockRenderTypes.setRenderLayer(
+                    ModBlocks.AIRY_NODE.get(), RenderType.translucent());
+            MenuScreens.register(
+                    ModMenuTypes.ARCANE_WORKBENCH.get(),
+                    ArcaneWorkbenchScreen::new);
+        });
     }
 
     @SubscribeEvent

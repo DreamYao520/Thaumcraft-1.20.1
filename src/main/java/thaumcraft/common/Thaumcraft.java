@@ -11,6 +11,8 @@ import thaumcraft.common.registry.ModCreativeTabs;
 import thaumcraft.common.registry.ModBlocks;
 import thaumcraft.common.registry.ModItems;
 import thaumcraft.common.registry.ModSounds;
+import thaumcraft.common.registry.ModBlockEntities;
+import thaumcraft.common.registry.ModMenuTypes;
 
 @Mod(Thaumcraft.MODID)
 public final class Thaumcraft {
@@ -23,6 +25,8 @@ public final class Thaumcraft {
 
         ModBlocks.register(modEventBus);
         ModItems.register(modEventBus);
+        ModBlockEntities.register(modEventBus);
+        ModMenuTypes.register(modEventBus);
         ModSounds.register(modEventBus);
         ModCreativeTabs.register(modEventBus);
         modEventBus.addListener(this::commonSetup);

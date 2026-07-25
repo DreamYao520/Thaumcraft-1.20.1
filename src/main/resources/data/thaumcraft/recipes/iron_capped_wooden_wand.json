@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  N",
+    " S ",
+    "N  "
+  ],
+  "key": {
+    "N": {"item": "minecraft:iron_nugget"},
+    "S": {"item": "minecraft:stick"}
+  },
+  "result": {
+    "item": "thaumcraft:itemwandcasting"
+  }
+}

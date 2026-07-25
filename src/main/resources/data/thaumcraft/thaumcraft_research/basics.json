@@ -28,6 +28,24 @@
       "category": "BASICS",
       "icon": "thaumcraft:itemthaumometer",
       "parents": ["ASPECTS"]
+    },
+    {
+      "key": "WAND",
+      "category": "THAUMATURGY",
+      "icon": "thaumcraft:itemwandcasting",
+      "parents": ["THAUMONOMICON"]
+    },
+    {
+      "key": "AURA_NODES",
+      "category": "THAUMATURGY",
+      "icon": "thaumcraft:itemwandcasting",
+      "parents": ["WAND"]
+    },
+    {
+      "key": "ARCANE_WORKBENCH",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:blocktable_arcane",
+      "parents": ["WAND"]
     }
   ]
 }

@@ -331,6 +331,14 @@
     {
       "items": ["thaumcraft:blockcustomore_entropy"],
       "aspects": {"terra": 1, "perditio": 3, "vitreus": 2}
+    },
+    {
+      "items": ["thaumcraft:itemwandcasting"],
+      "aspects": {"praecantatio": 6, "instrumentum": 4, "arbor": 3}
+    },
+    {
+      "items": ["thaumcraft:blocktable_arcane"],
+      "aspects": {"fabrico": 6, "praecantatio": 4, "arbor": 4}
     }
   ]
 }
