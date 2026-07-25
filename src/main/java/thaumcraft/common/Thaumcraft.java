@@ -5,7 +5,15 @@ import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+import net.minecraft.core.Position;
+import net.minecraft.core.BlockSource;
+import net.minecraft.core.dispenser.AbstractProjectileDispenseBehavior;
+import net.minecraft.world.entity.projectile.Projectile;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.DispenserBlock;
 import org.slf4j.Logger;
+import thaumcraft.common.entities.projectile.EntityAlumentum;
 import thaumcraft.common.network.ThaumcraftNetwork;
 import thaumcraft.common.registry.ModCreativeTabs;
 import thaumcraft.common.registry.ModBlocks;
@@ -13,6 +21,7 @@ import thaumcraft.common.registry.ModItems;
 import thaumcraft.common.registry.ModSounds;
 import thaumcraft.common.registry.ModBlockEntities;
 import thaumcraft.common.registry.ModMenuTypes;
+import thaumcraft.common.registry.ModEntities;
 
 @Mod(Thaumcraft.MODID)
 public final class Thaumcraft {
@@ -27,13 +36,42 @@ public final class Thaumcraft {
         ModItems.register(modEventBus);
         ModBlockEntities.register(modEventBus);
         ModMenuTypes.register(modEventBus);
+        ModEntities.register(modEventBus);
         ModSounds.register(modEventBus);
         ModCreativeTabs.register(modEventBus);
         modEventBus.addListener(this::commonSetup);
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
-        event.enqueueWork(ThaumcraftNetwork::registerPackets);
+        event.enqueueWork(() -> {
+            ThaumcraftNetwork.registerPackets();
+            DispenserBlock.registerBehavior(
+                    ModItems.ALUMENTUM.get(),
+                    new AbstractProjectileDispenseBehavior() {
+                        @Override
+                        protected Projectile getProjectile(
+                                Level level, Position position,
+                                ItemStack stack) {
+                            EntityAlumentum projectile =
+                                    new EntityAlumentum(
+                                            level, position.x(),
+                                            position.y(), position.z());
+                            projectile.setItem(stack);
+                            return projectile;
+                        }
+
+                        @Override
+                        protected float getPower() {
+                            return 0.75F;
+                        }
+
+                        @Override
+                        protected void playSound(BlockSource source) {
+                            source.getLevel().levelEvent(
+                                    1009, source.getPos(), 0);
+                        }
+                    });
+        });
         LOGGER.info("{} 1.20.1 migration baseline initialized", NAME);
     }
 }

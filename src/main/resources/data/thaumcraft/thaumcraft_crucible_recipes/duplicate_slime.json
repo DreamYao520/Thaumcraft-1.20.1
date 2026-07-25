@@ -1,0 +1,6 @@
+{
+  "catalyst": {"item": "minecraft:slime_ball"},
+  "result": {"item": "minecraft:slime_ball", "count": 2},
+  "aspects": {"aqua": 2, "victus": 2},
+  "research": "ALCHEMICALDUPLICATION"
+}

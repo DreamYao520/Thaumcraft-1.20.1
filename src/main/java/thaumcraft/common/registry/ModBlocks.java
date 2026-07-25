@@ -15,6 +15,8 @@ import thaumcraft.common.blocks.BlockArcaneWorkbench;
 import thaumcraft.common.blocks.BlockCrucible;
 import thaumcraft.common.blocks.BlockNitor;
 import thaumcraft.common.blocks.BlockResearchTable;
+import thaumcraft.common.blocks.BlockFluxGoo;
+import thaumcraft.common.blocks.BlockFluxGas;
 
 public final class ModBlocks {
     public static final DeferredRegister<Block> BLOCKS =
@@ -63,6 +65,22 @@ public final class ModBlocks {
                             .strength(2.5F)
                             .noOcclusion()
                             .requiresCorrectToolForDrops()));
+    public static final RegistryObject<BlockFluxGoo> FLUX_GOO =
+            BLOCKS.register("blockfluxgoo",
+                    () -> new BlockFluxGoo(Block.Properties.of()
+                            .replaceable()
+                            .noCollission()
+                            .noOcclusion()
+                            .randomTicks()
+                            .strength(0.0F)));
+    public static final RegistryObject<BlockFluxGas> FLUX_GAS =
+            BLOCKS.register("blockfluxgas",
+                    () -> new BlockFluxGas(Block.Properties.of()
+                            .replaceable()
+                            .noCollission()
+                            .noOcclusion()
+                            .randomTicks()
+                            .strength(0.0F)));
 
     private ModBlocks() {
     }

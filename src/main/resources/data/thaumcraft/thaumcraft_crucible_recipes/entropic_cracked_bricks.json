@@ -1,0 +1,6 @@
+{
+  "catalyst": {"item": "minecraft:stone_bricks"},
+  "result": {"item": "minecraft:cracked_stone_bricks", "count": 1},
+  "aspects": {"perditio": 2},
+  "research": "ENTROPICPROCESSING"
+}

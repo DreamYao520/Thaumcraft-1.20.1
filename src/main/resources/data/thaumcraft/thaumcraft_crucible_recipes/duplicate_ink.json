@@ -1,0 +1,6 @@
+{
+  "catalyst": {"item": "minecraft:ink_sac"},
+  "result": {"item": "minecraft:ink_sac", "count": 2},
+  "aspects": {"aqua": 2, "sensus": 2},
+  "research": "ALCHEMICALDUPLICATION"
+}

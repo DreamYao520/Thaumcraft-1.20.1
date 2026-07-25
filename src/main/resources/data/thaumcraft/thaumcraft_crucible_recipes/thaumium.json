@@ -1,0 +1,6 @@
+{
+  "catalyst": {"item": "minecraft:iron_ingot"},
+  "result": {"item": "thaumcraft:itemresource_thaumiumingot", "count": 1},
+  "aspects": {"praecantatio": 4},
+  "research": "THAUMIUM"
+}

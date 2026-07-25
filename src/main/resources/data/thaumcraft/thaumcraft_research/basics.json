@@ -76,6 +76,36 @@
       "category": "BASICS",
       "icon": "thaumcraft:itemshard_order",
       "parents": ["RESEARCH_TABLE"]
+    },
+    {
+      "key": "THAUMIUM",
+      "category": "ALCHEMY",
+      "icon": "thaumcraft:itemresource_thaumiumingot",
+      "parents": ["CRUCIBLE"]
+    },
+    {
+      "key": "TALLOW",
+      "category": "ALCHEMY",
+      "icon": "thaumcraft:itemresource_tallow",
+      "parents": ["CRUCIBLE"]
+    },
+    {
+      "key": "ALCHEMICALDUPLICATION",
+      "category": "ALCHEMY",
+      "icon": "minecraft:gunpowder",
+      "parents": ["TALLOW"]
+    },
+    {
+      "key": "ALCHEMICALMANUFACTURE",
+      "category": "ALCHEMY",
+      "icon": "minecraft:cobweb",
+      "parents": ["ALCHEMICALDUPLICATION"]
+    },
+    {
+      "key": "ENTROPICPROCESSING",
+      "category": "ALCHEMY",
+      "icon": "minecraft:cracked_stone_bricks",
+      "parents": ["ALCHEMICALDUPLICATION"]
     }
   ]
 }

@@ -25,6 +25,13 @@ public final class ModCreativeTabs {
                         output.accept(ModBlocks.RESEARCH_TABLE.get());
                         output.accept(ModItems.ALUMENTUM.get());
                         output.accept(ModItems.NITOR.get());
+                        output.accept(ModItems.THAUMIUM_INGOT.get());
+                        output.accept(ModItems.TALLOW.get());
+                        output.accept(ModItems.THAUMIUM_SWORD.get());
+                        output.accept(ModItems.THAUMIUM_PICKAXE.get());
+                        output.accept(ModItems.THAUMIUM_AXE.get());
+                        output.accept(ModItems.THAUMIUM_SHOVEL.get());
+                        output.accept(ModItems.THAUMIUM_HOE.get());
                         output.accept(ModItems.AIR_SHARD.get());
                         output.accept(ModItems.FIRE_SHARD.get());
                         output.accept(ModItems.WATER_SHARD.get());

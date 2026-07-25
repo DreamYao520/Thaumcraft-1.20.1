@@ -2,10 +2,13 @@ package thaumcraft.client;
 
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.RegisterColorHandlersEvent;
+import net.minecraftforge.client.event.EntityRenderersEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraft.client.renderer.ItemBlockRenderTypes;
 import net.minecraft.client.renderer.RenderType;
+import net.minecraft.client.renderer.BiomeColors;
 import net.minecraft.client.gui.screens.MenuScreens;
+import net.minecraft.client.renderer.entity.ThrownItemRenderer;
 import thaumcraft.client.gui.ArcaneWorkbenchScreen;
 import thaumcraft.common.registry.ModMenuTypes;
 import thaumcraft.client.gui.ResearchTableScreen;
@@ -16,6 +19,7 @@ import thaumcraft.common.blocks.InfusedOreBlock;
 import thaumcraft.common.items.PrimalShardItem;
 import thaumcraft.common.registry.ModBlocks;
 import thaumcraft.common.registry.ModItems;
+import thaumcraft.common.registry.ModEntities;
 
 @Mod.EventBusSubscriber(
         modid = Thaumcraft.MODID,
@@ -32,6 +36,10 @@ public final class ClientColorHandlers {
                     ModBlocks.AIRY_NODE.get(), RenderType.translucent());
             ItemBlockRenderTypes.setRenderLayer(
                     ModBlocks.NITOR.get(), RenderType.translucent());
+            ItemBlockRenderTypes.setRenderLayer(
+                    ModBlocks.FLUX_GOO.get(), RenderType.translucent());
+            ItemBlockRenderTypes.setRenderLayer(
+                    ModBlocks.FLUX_GAS.get(), RenderType.translucent());
             MenuScreens.register(
                     ModMenuTypes.ARCANE_WORKBENCH.get(),
                     ArcaneWorkbenchScreen::new);
@@ -39,6 +47,13 @@ public final class ClientColorHandlers {
                     ModMenuTypes.RESEARCH_TABLE.get(),
                     ResearchTableScreen::new);
         });
+    }
+
+    @SubscribeEvent
+    public static void registerEntityRenderers(
+            EntityRenderersEvent.RegisterRenderers event) {
+        event.registerEntityRenderer(
+                ModEntities.ALUMENTUM.get(), ThrownItemRenderer::new);
     }
 
     @SubscribeEvent
@@ -53,6 +68,12 @@ public final class ClientColorHandlers {
                 ModBlocks.INFUSED_ORE_EARTH.get(),
                 ModBlocks.INFUSED_ORE_ORDER.get(),
                 ModBlocks.INFUSED_ORE_ENTROPY.get());
+        event.register(
+                (state, level, pos, tintIndex) ->
+                        tintIndex == 0 && level != null && pos != null
+                                ? BiomeColors.getAverageWaterColor(level, pos)
+                                : 0x3F76E4,
+                ModBlocks.CRUCIBLE.get());
     }
 
     @SubscribeEvent

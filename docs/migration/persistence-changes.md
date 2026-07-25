@@ -94,3 +94,15 @@ The old `itemResource` metadata values are split into
 `thaumcraft:itemresource_alumentum` and `thaumcraft:itemresource_nitor`.
 Placed Nitor uses `thaumcraft:blockairy_nitor`, split from the historical
 `blockAiry` metadata family.
+
+The next migrated `itemResource` variants are likewise split into
+`thaumcraft:itemresource_thaumiumingot` and
+`thaumcraft:itemresource_tallow`. Thrown Alumentum uses the explicit entity
+identity `thaumcraft:alumentum`.
+
+Historical finite Forge fluids `fluxgoo` and `fluxgas` depended on a removed
+fluid-block implementation. Their world identities are now the explicit
+concentration blocks `thaumcraft:blockfluxgoo` and
+`thaumcraft:blockfluxgas`, each storing concentration in the modern
+`level=0..7` block-state property. They intentionally have no obtainable block
+items or persistent block entities.
