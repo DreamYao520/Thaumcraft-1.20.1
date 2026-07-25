@@ -16,7 +16,22 @@ public final class ModCreativeTabs {
             TABS.register("thaumcraft", () -> CreativeModeTab.builder()
                     .title(Component.translatable("itemGroup.thaumcraft"))
                     .icon(() -> ModItems.THAUMONOMICON.get().getDefaultInstance())
-                    .displayItems((parameters, output) -> output.accept(ModItems.THAUMONOMICON.get()))
+                    .displayItems((parameters, output) -> {
+                        output.accept(ModItems.THAUMONOMICON.get());
+                        output.accept(ModItems.THAUMOMETER.get());
+                        output.accept(ModItems.AIR_SHARD.get());
+                        output.accept(ModItems.FIRE_SHARD.get());
+                        output.accept(ModItems.WATER_SHARD.get());
+                        output.accept(ModItems.EARTH_SHARD.get());
+                        output.accept(ModItems.ORDER_SHARD.get());
+                        output.accept(ModItems.ENTROPY_SHARD.get());
+                        output.accept(ModBlocks.INFUSED_ORE_AIR.get());
+                        output.accept(ModBlocks.INFUSED_ORE_FIRE.get());
+                        output.accept(ModBlocks.INFUSED_ORE_WATER.get());
+                        output.accept(ModBlocks.INFUSED_ORE_EARTH.get());
+                        output.accept(ModBlocks.INFUSED_ORE_ORDER.get());
+                        output.accept(ModBlocks.INFUSED_ORE_ENTROPY.get());
+                    })
                     .build());
 
     private ModCreativeTabs() {

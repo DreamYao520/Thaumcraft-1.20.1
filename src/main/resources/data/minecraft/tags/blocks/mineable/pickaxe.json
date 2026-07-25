@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "thaumcraft:blockcustomore_air",
+    "thaumcraft:blockcustomore_fire",
+    "thaumcraft:blockcustomore_water",
+    "thaumcraft:blockcustomore_earth",
+    "thaumcraft:blockcustomore_order",
+    "thaumcraft:blockcustomore_entropy"
+  ]
+}
