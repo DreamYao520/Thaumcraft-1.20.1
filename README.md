@@ -19,7 +19,7 @@ Available now:
 - six primal shards and six color-tinted infused ores
 - infused-ore Overworld generation, mining tiers, experience, Fortune, and
   Silk Touch loot
-- data-driven aspect assignments for 127 items and 57 vanilla entity types
+- data-driven aspect assignments for 145 items and 57 vanilla entity types
 - iron-capped wooden wands with persistent primal Vis storage
 - regenerating aura-node block entities generated in the Overworld
 - a persistent Arcane Workbench inventory, wand slot, original GUI, and
@@ -34,6 +34,12 @@ Available now:
   processing across 14 data-driven Crucible recipes
 - a complete Thaumium tool set with legacy durability, mining level, speed,
   damage, enchantability, rarity, and Thaumium repair material
+- a complete craftable Thaumium armor set with legacy durability, protection,
+  enchantability, equip sound, repair material, and original armor layers
+- fourteen additional legacy `itemResource` variants, including quicksilver,
+  amber, enchanted cloth, filters, knowledge fragments, mirror glass, tainted
+  materials, Void Metal, and Void Seeds; tainted resources retain a hazardous
+  inventory effect
 - a craftable Research Table for spending discovered aspect points to synthesize
   all compound aspects through their original component pairs
 - craftable Thaumometer with the original charge time, sounds, block/dropped
@@ -41,7 +47,12 @@ Available now:
   diminishing returns
 - interactive Thaumonomicon knowledge screen with aspect pools and basic
   research progress
-- English and Simplified Chinese localization
+- the authorized legacy visual/audio baseline: 990 textures, 111 sound files,
+  66 sound events, and 22 converted language packs
+
+The migrated asset bank preserves original art and audio needed by later
+systems. An asset being present does not mean its associated block, creature,
+GUI, focus, or research mechanic is implemented yet.
 
 Gameplay loop:
 

@@ -373,6 +373,71 @@
         "thaumcraft:itemhoethaumium"
       ],
       "aspects": {"metallum": 8, "praecantatio": 4, "instrumentum": 6}
+    },
+    {
+      "items": [
+        "thaumcraft:itemhelmthaumium",
+        "thaumcraft:itemchestthaumium",
+        "thaumcraft:itemlegsthaumium",
+        "thaumcraft:itembootsthaumium"
+      ],
+      "aspects": {"metallum": 12, "praecantatio": 6, "tutamen": 8}
+    },
+    {
+      "items": ["thaumcraft:itemresource_quicksilver"],
+      "aspects": {"metallum": 3, "venenum": 1, "permutatio": 2}
+    },
+    {
+      "items": ["thaumcraft:itemresource_amber"],
+      "aspects": {"vinculum": 2, "vitreus": 2}
+    },
+    {
+      "items": ["thaumcraft:itemresource_cloth"],
+      "aspects": {"pannus": 4, "praecantatio": 2}
+    },
+    {
+      "items": ["thaumcraft:itemresource_filter"],
+      "aspects": {"pannus": 2, "vacuos": 2, "praecantatio": 2}
+    },
+    {
+      "items": ["thaumcraft:itemresource_knowledgefragment"],
+      "aspects": {"cognitio": 8}
+    },
+    {
+      "items": ["thaumcraft:itemresource_mirrorglass"],
+      "aspects": {"vitreus": 4, "iter": 2}
+    },
+    {
+      "items": ["thaumcraft:itemresource_taint_slime"],
+      "aspects": {"vitium": 3, "limus": 1}
+    },
+    {
+      "items": ["thaumcraft:itemresource_taint_tendril"],
+      "aspects": {"vitium": 2, "lucrum": 1, "fames": 1}
+    },
+    {
+      "items": ["thaumcraft:itemresource_label"],
+      "aspects": {"pannus": 1, "vinculum": 1}
+    },
+    {
+      "items": ["thaumcraft:itemresource_dust"],
+      "aspects": {"praecantatio": 3, "permutatio": 2}
+    },
+    {
+      "items": ["thaumcraft:itemresource_charm"],
+      "aspects": {"praecantatio": 8, "auram": 4}
+    },
+    {
+      "items": ["thaumcraft:itemresource_voidingot"],
+      "aspects": {"metallum": 4, "vacuos": 4, "praecantatio": 4}
+    },
+    {
+      "items": ["thaumcraft:itemresource_voidseed"],
+      "aspects": {"vacuos": 4, "alienis": 2}
+    },
+    {
+      "items": ["thaumcraft:itemresource_coin"],
+      "aspects": {"lucrum": 1}
     }
   ]
 }
