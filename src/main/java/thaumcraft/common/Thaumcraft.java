@@ -6,6 +6,7 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import org.slf4j.Logger;
+import thaumcraft.common.network.ThaumcraftNetwork;
 import thaumcraft.common.registry.ModCreativeTabs;
 import thaumcraft.common.registry.ModItems;
 
@@ -24,6 +25,7 @@ public final class Thaumcraft {
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
+        event.enqueueWork(ThaumcraftNetwork::registerPackets);
         LOGGER.info("{} 1.20.1 migration baseline initialized", NAME);
     }
 }

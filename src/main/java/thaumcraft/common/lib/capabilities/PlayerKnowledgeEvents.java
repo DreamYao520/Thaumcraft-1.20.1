@@ -3,6 +3,7 @@ package thaumcraft.common.lib.capabilities;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraftforge.common.capabilities.RegisterCapabilitiesEvent;
 import net.minecraftforge.event.AttachCapabilitiesEvent;
 import net.minecraftforge.event.entity.player.PlayerEvent;
@@ -49,6 +50,27 @@ public final class PlayerKnowledgeEvents {
                     PlayerKnowledgeApi.get(event.getEntity()).ifPresent(current ->
                             current.copyFrom(previous)));
             event.getOriginal().invalidateCaps();
+        }
+
+        @SubscribeEvent
+        public static void playerLoggedIn(PlayerEvent.PlayerLoggedInEvent event) {
+            sync(event.getEntity());
+        }
+
+        @SubscribeEvent
+        public static void playerRespawned(PlayerEvent.PlayerRespawnEvent event) {
+            sync(event.getEntity());
+        }
+
+        @SubscribeEvent
+        public static void playerChangedDimension(PlayerEvent.PlayerChangedDimensionEvent event) {
+            sync(event.getEntity());
+        }
+
+        private static void sync(Player player) {
+            if (player instanceof ServerPlayer serverPlayer) {
+                PlayerKnowledgeApi.sync(serverPlayer);
+            }
         }
     }
 }
