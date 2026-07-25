@@ -1,0 +1,284 @@
+{
+  "entries": [
+    {
+      "items": ["minecraft:stone"],
+      "aspects": {"terra": 3}
+    },
+    {
+      "items": ["minecraft:cobblestone", "minecraft:gravel"],
+      "aspects": {"terra": 2}
+    },
+    {
+      "items": ["minecraft:grass_block"],
+      "aspects": {"terra": 1, "herba": 1}
+    },
+    {
+      "items": ["minecraft:dirt"],
+      "aspects": {"terra": 2}
+    },
+    {
+      "items": ["minecraft:sand"],
+      "aspects": {"terra": 1, "aer": 1}
+    },
+    {
+      "items": [
+        "minecraft:oak_log",
+        "minecraft:spruce_log",
+        "minecraft:birch_log",
+        "minecraft:jungle_log",
+        "minecraft:acacia_log",
+        "minecraft:dark_oak_log",
+        "minecraft:mangrove_log",
+        "minecraft:cherry_log"
+      ],
+      "aspects": {"arbor": 4}
+    },
+    {
+      "items": [
+        "minecraft:oak_planks",
+        "minecraft:spruce_planks",
+        "minecraft:birch_planks",
+        "minecraft:jungle_planks",
+        "minecraft:acacia_planks",
+        "minecraft:dark_oak_planks",
+        "minecraft:mangrove_planks",
+        "minecraft:cherry_planks"
+      ],
+      "aspects": {"arbor": 2}
+    },
+    {
+      "items": [
+        "minecraft:oak_leaves",
+        "minecraft:spruce_leaves",
+        "minecraft:birch_leaves",
+        "minecraft:jungle_leaves",
+        "minecraft:acacia_leaves",
+        "minecraft:dark_oak_leaves",
+        "minecraft:mangrove_leaves",
+        "minecraft:cherry_leaves"
+      ],
+      "aspects": {"herba": 2, "aer": 1}
+    },
+    {
+      "items": [
+        "minecraft:oak_sapling",
+        "minecraft:spruce_sapling",
+        "minecraft:birch_sapling",
+        "minecraft:jungle_sapling",
+        "minecraft:acacia_sapling",
+        "minecraft:dark_oak_sapling",
+        "minecraft:cherry_sapling",
+        "minecraft:mangrove_propagule"
+      ],
+      "aspects": {"herba": 2, "arbor": 1}
+    },
+    {
+      "items": ["minecraft:iron_ore", "minecraft:deepslate_iron_ore"],
+      "aspects": {"terra": 2, "metallum": 3}
+    },
+    {
+      "items": ["minecraft:gold_ore", "minecraft:deepslate_gold_ore", "minecraft:nether_gold_ore"],
+      "aspects": {"terra": 2, "metallum": 5}
+    },
+    {
+      "items": ["minecraft:diamond_ore", "minecraft:deepslate_diamond_ore"],
+      "aspects": {"terra": 2, "vitreus": 6}
+    },
+    {
+      "items": ["minecraft:redstone_ore", "minecraft:deepslate_redstone_ore"],
+      "aspects": {"terra": 2, "potentia": 3}
+    },
+    {
+      "items": ["minecraft:coal_ore", "minecraft:deepslate_coal_ore"],
+      "aspects": {"terra": 2, "potentia": 2}
+    },
+    {
+      "items": ["minecraft:lapis_ore", "minecraft:deepslate_lapis_ore"],
+      "aspects": {"terra": 2, "vitreus": 3}
+    },
+    {
+      "items": ["minecraft:emerald_ore", "minecraft:deepslate_emerald_ore"],
+      "aspects": {"terra": 2, "vitreus": 5}
+    },
+    {
+      "items": ["minecraft:nether_quartz_ore"],
+      "aspects": {"terra": 2, "vitreus": 3}
+    },
+    {
+      "items": ["minecraft:obsidian"],
+      "aspects": {"terra": 4, "ignis": 2, "tenebrae": 2}
+    },
+    {
+      "items": ["minecraft:glowstone"],
+      "aspects": {"lux": 4, "vitreus": 2}
+    },
+    {
+      "items": ["minecraft:ice"],
+      "aspects": {"aqua": 2, "gelum": 3}
+    },
+    {
+      "items": ["minecraft:snow_block"],
+      "aspects": {"aqua": 1, "gelum": 2}
+    },
+    {
+      "items": ["minecraft:clay"],
+      "aspects": {"terra": 1, "aqua": 1}
+    },
+    {
+      "items": ["minecraft:netherrack"],
+      "aspects": {"terra": 1, "ignis": 2}
+    },
+    {
+      "items": ["minecraft:soul_sand"],
+      "aspects": {"terra": 1, "spiritus": 2, "mortuus": 1}
+    },
+    {
+      "items": ["minecraft:crafting_table"],
+      "aspects": {"fabrico": 4}
+    },
+    {
+      "items": ["minecraft:glass"],
+      "aspects": {"vitreus": 2}
+    },
+    {
+      "items": ["minecraft:apple"],
+      "aspects": {"herba": 2, "victus": 1}
+    },
+    {
+      "items": ["minecraft:bread"],
+      "aspects": {"herba": 2, "victus": 2}
+    },
+    {
+      "items": ["minecraft:cooked_beef", "minecraft:cooked_porkchop"],
+      "aspects": {"bestia": 2, "victus": 3}
+    },
+    {
+      "items": ["minecraft:cooked_chicken"],
+      "aspects": {"bestia": 2, "victus": 2, "volatus": 1}
+    },
+    {
+      "items": ["minecraft:cooked_cod", "minecraft:cooked_salmon"],
+      "aspects": {"bestia": 2, "victus": 2, "aqua": 1}
+    },
+    {
+      "items": ["minecraft:iron_ingot"],
+      "aspects": {"metallum": 4}
+    },
+    {
+      "items": ["minecraft:gold_ingot"],
+      "aspects": {"metallum": 6}
+    },
+    {
+      "items": ["minecraft:diamond"],
+      "aspects": {"vitreus": 8}
+    },
+    {
+      "items": ["minecraft:emerald"],
+      "aspects": {"vitreus": 6, "permutatio": 2}
+    },
+    {
+      "items": ["minecraft:redstone"],
+      "aspects": {"potentia": 3}
+    },
+    {
+      "items": ["minecraft:coal", "minecraft:charcoal"],
+      "aspects": {"potentia": 2}
+    },
+    {
+      "items": ["minecraft:stick"],
+      "aspects": {"arbor": 1}
+    },
+    {
+      "items": ["minecraft:string"],
+      "aspects": {"bestia": 1, "instrumentum": 1}
+    },
+    {
+      "items": ["minecraft:feather"],
+      "aspects": {"bestia": 1, "volatus": 2}
+    },
+    {
+      "items": ["minecraft:leather"],
+      "aspects": {"bestia": 2, "corpus": 1}
+    },
+    {
+      "items": ["minecraft:bone"],
+      "aspects": {"exanimis": 2, "terra": 1}
+    },
+    {
+      "items": ["minecraft:gunpowder"],
+      "aspects": {"ignis": 2, "potentia": 2, "perditio": 1}
+    },
+    {
+      "items": ["minecraft:ender_pearl"],
+      "aspects": {"vacuos": 4, "iter": 2}
+    },
+    {
+      "items": ["minecraft:rotten_flesh"],
+      "aspects": {"exanimis": 2, "corpus": 2, "mortuus": 1}
+    },
+    {
+      "items": ["minecraft:spider_eye"],
+      "aspects": {"bestia": 2, "venenum": 3, "sensus": 1}
+    },
+    {
+      "items": ["minecraft:blaze_rod"],
+      "aspects": {"ignis": 4, "potentia": 2, "praecantatio": 1}
+    },
+    {
+      "items": ["minecraft:ghast_tear"],
+      "aspects": {"spiritus": 4, "ignis": 2, "sensus": 1}
+    },
+    {
+      "items": ["minecraft:magma_cream"],
+      "aspects": {"ignis": 3, "limus": 2}
+    },
+    {
+      "items": ["minecraft:slime_ball"],
+      "aspects": {"limus": 3, "victus": 1}
+    },
+    {
+      "items": ["minecraft:glass_bottle"],
+      "aspects": {"vitreus": 1, "vacuos": 1}
+    },
+    {
+      "items": ["minecraft:nether_wart"],
+      "aspects": {"herba": 2, "praecantatio": 2, "ignis": 1}
+    },
+    {
+      "items": ["minecraft:golden_carrot"],
+      "aspects": {"herba": 2, "metallum": 4, "sensus": 2}
+    },
+    {
+      "items": ["minecraft:glistering_melon_slice"],
+      "aspects": {"herba": 2, "metallum": 4, "sano": 2}
+    },
+    {
+      "items": ["minecraft:book"],
+      "aspects": {"arbor": 2, "cognitio": 2}
+    },
+    {
+      "items": ["minecraft:paper"],
+      "aspects": {"arbor": 1, "cognitio": 1}
+    },
+    {
+      "items": ["minecraft:flint"],
+      "aspects": {"terra": 1, "instrumentum": 1}
+    },
+    {
+      "items": ["minecraft:bucket"],
+      "aspects": {"metallum": 3, "vacuos": 1}
+    },
+    {
+      "items": ["minecraft:water_bucket"],
+      "aspects": {"aqua": 3}
+    },
+    {
+      "items": ["minecraft:lava_bucket"],
+      "aspects": {"ignis": 3, "terra": 1}
+    },
+    {
+      "items": ["thaumcraft:itemthaumonomicon"],
+      "aspects": {"arbor": 2, "cognitio": 4, "praecantatio": 2}
+    }
+  ]
+}
