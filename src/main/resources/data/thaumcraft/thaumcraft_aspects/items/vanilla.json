@@ -339,6 +339,22 @@
     {
       "items": ["thaumcraft:blocktable_arcane"],
       "aspects": {"fabrico": 6, "praecantatio": 4, "arbor": 4}
+    },
+    {
+      "items": ["thaumcraft:blockmetaldevice_crucible"],
+      "aspects": {"vacuos": 5, "ignis": 3, "metallum": 6}
+    },
+    {
+      "items": ["thaumcraft:itemresource_alumentum"],
+      "aspects": {"potentia": 6, "ignis": 6, "perditio": 6}
+    },
+    {
+      "items": ["thaumcraft:itemresource_nitor"],
+      "aspects": {"potentia": 4, "ignis": 4, "lux": 6}
+    },
+    {
+      "items": ["thaumcraft:blocktable_research"],
+      "aspects": {"cognitio": 6, "fabrico": 4, "arbor": 4}
     }
   ]
 }

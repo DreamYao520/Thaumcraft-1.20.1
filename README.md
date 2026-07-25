@@ -19,11 +19,16 @@ Available now:
 - six primal shards and six color-tinted infused ores
 - infused-ore Overworld generation, mining tiers, experience, Fortune, and
   Silk Touch loot
-- data-driven aspect assignments for 116 items and 57 vanilla entity types
+- data-driven aspect assignments for 120 items and 57 vanilla entity types
 - iron-capped wooden wands with persistent primal Vis storage
 - regenerating aura-node block entities generated in the Overworld
 - a persistent Arcane Workbench inventory, wand slot, original GUI, and
   server-authoritative data-driven Vis recipes
+- a persistent heated Crucible with water handling, item dissolution,
+  data-driven catalyst recipes, overflow pollution, and dropped-item input
+- functional Alumentum furnace fuel and placeable Nitor light/heat sources
+- a craftable Research Table for spending discovered aspect points to synthesize
+  all compound aspects through their original component pairs
 - craftable Thaumometer with the original charge time, sounds, block/dropped
   item/living-entity targeting, parent-aspect checks, discoveries, and
   diminishing returns
@@ -39,7 +44,10 @@ Gameplay loop:
 4. Build an Arcane Workbench and craft a Thaumometer with primal Vis.
 5. Hold use with the Thaumometer while looking at a block, dropped item,
    creature, or supported vehicle.
-6. Open the Thaumonomicon to review discovered aspects and research.
+6. Heat a water-filled Crucible, dissolve items into aspects, and add a
+   catalyst to create Alumentum or Nitor.
+7. Use the Research Table to combine known aspect points into compound aspects.
+8. Open the Thaumonomicon to review discovered aspects and research.
 
 ## Build
 
@@ -62,7 +70,7 @@ Output jars are written to `build/libs/`.
 See [docs/migration/1.20.1-roadmap.md](docs/migration/1.20.1-roadmap.md).
 
 Major remaining systems include wand foci and upgrades, the full research tree,
-crucible and infusion crafting, golems, Thaumcraft creatures, advanced block
+infusion crafting, golems, Thaumcraft creatures, advanced block
 entities, Outer Lands, and the original rendering and particle systems.
 
 ## License and attribution

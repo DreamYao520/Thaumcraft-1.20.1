@@ -10,6 +10,8 @@ import thaumcraft.common.items.ItemThaumonomicon;
 import thaumcraft.common.items.ItemThaumometer;
 import thaumcraft.common.items.PrimalShardItem;
 import thaumcraft.common.items.wands.ItemWandCasting;
+import thaumcraft.common.items.AlumentumItem;
+import net.minecraft.world.item.BlockItem;
 import thaumcraft.api.aspects.Aspect;
 
 public final class ModItems {
@@ -26,6 +28,13 @@ public final class ModItems {
     public static final RegistryObject<ItemWandCasting> WAND =
             ITEMS.register("itemwandcasting",
                     () -> new ItemWandCasting(new Item.Properties()));
+    public static final RegistryObject<AlumentumItem> ALUMENTUM =
+            ITEMS.register("itemresource_alumentum",
+                    () -> new AlumentumItem(new Item.Properties()));
+    public static final RegistryObject<BlockItem> NITOR =
+            ITEMS.register("itemresource_nitor",
+                    () -> new BlockItem(
+                            ModBlocks.NITOR.get(), new Item.Properties()));
 
     public static final RegistryObject<PrimalShardItem> AIR_SHARD =
             shard("itemshard_air", Aspect.AIR);

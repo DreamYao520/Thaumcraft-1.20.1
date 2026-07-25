@@ -1,0 +1,6 @@
+{
+  "catalyst":{"item":"minecraft:coal"},
+  "result":{"item":"thaumcraft:itemresource_alumentum","count":2},
+  "aspects":{"potentia":3,"ignis":3,"perditio":3},
+  "research":"ALUMENTUM"
+}

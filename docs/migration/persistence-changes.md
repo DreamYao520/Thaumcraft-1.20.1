@@ -73,5 +73,24 @@ The historical arcane table was metadata 15 of `blockTable`. It is now
 states cannot safely carry unrelated block-entity variants under numeric
 metadata.
 
+The historical research table shared the same `blockTable` metadata family.
+It is now the explicit block `thaumcraft:blocktable_research`. The current
+implementation stores its aspect pools and discoveries in the existing
+player-knowledge capability, so the table itself requires no block entity or
+additional persistent data.
+
 Wands retain `thaumcraft:itemwandcasting`, `rod`, `cap`, and the primal aspect
 tags as NBT keys. Vis continues to be stored in hundredths of a point.
+
+## Crucible and alchemical resources
+
+The old Crucible was a metadata variant of `blockMetalDevice`; it is now the
+explicit block `thaumcraft:blockmetaldevice_crucible` with block entity
+`thaumcraft:tilecrucible`. Its legacy `Heat` and `Aspects` NBT keys are
+retained, while the modern integer `Water` key replaces the removed Forge
+1.12 fluid-tank serialization.
+
+The old `itemResource` metadata values are split into
+`thaumcraft:itemresource_alumentum` and `thaumcraft:itemresource_nitor`.
+Placed Nitor uses `thaumcraft:blockairy_nitor`, split from the historical
+`blockAiry` metadata family.

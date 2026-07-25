@@ -46,6 +46,36 @@
       "category": "ARTIFICE",
       "icon": "thaumcraft:blocktable_arcane",
       "parents": ["WAND"]
+    },
+    {
+      "key": "CRUCIBLE",
+      "category": "ALCHEMY",
+      "icon": "thaumcraft:blockmetaldevice_crucible",
+      "parents": ["ASPECTS"]
+    },
+    {
+      "key": "ALUMENTUM",
+      "category": "ALCHEMY",
+      "icon": "thaumcraft:itemresource_alumentum",
+      "parents": ["CRUCIBLE"]
+    },
+    {
+      "key": "NITOR",
+      "category": "ALCHEMY",
+      "icon": "thaumcraft:itemresource_nitor",
+      "parents": ["CRUCIBLE"]
+    },
+    {
+      "key": "RESEARCH_TABLE",
+      "category": "BASICS",
+      "icon": "thaumcraft:blocktable_research",
+      "parents": ["ASPECTS"]
+    },
+    {
+      "key": "ASPECT_COMBINATION",
+      "category": "BASICS",
+      "icon": "thaumcraft:itemshard_order",
+      "parents": ["RESEARCH_TABLE"]
     }
   ]
 }

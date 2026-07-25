@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "thaumcraft:blocktable_arcane"
+    "thaumcraft:blocktable_arcane",
+    "thaumcraft:blocktable_research"
   ]
 }
