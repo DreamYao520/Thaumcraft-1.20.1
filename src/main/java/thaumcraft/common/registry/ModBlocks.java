@@ -20,6 +20,10 @@ import thaumcraft.common.blocks.BlockFluxGas;
 import thaumcraft.common.blocks.BlockPedestal;
 import thaumcraft.common.blocks.BlockInfusionMatrix;
 import thaumcraft.common.blocks.BlockEssentiaJar;
+import thaumcraft.common.blocks.BlockAlchemyFurnace;
+import thaumcraft.common.blocks.BlockAlembic;
+import thaumcraft.common.blocks.BlockEssentiaValve;
+import thaumcraft.common.blocks.BlockEssentiaBuffer;
 
 public final class ModBlocks {
     public static final DeferredRegister<Block> BLOCKS =
@@ -104,6 +108,29 @@ public final class ModBlocks {
             registerWithItem("blockjar",
                     () -> new BlockEssentiaJar(Block.Properties.of()
                             .strength(1.0F).noOcclusion()));
+    public static final RegistryObject<BlockAlchemyFurnace> ALCHEMY_FURNACE =
+            registerWithItem("blockstone_device_alchemy_furnace",
+                    () -> new BlockAlchemyFurnace(Block.Properties.of()
+                            .strength(3.0F).requiresCorrectToolForDrops()
+                            .lightLevel(state -> state.getValue(
+                                    BlockAlchemyFurnace.LIT) ? 13 : 0)));
+    public static final RegistryObject<BlockAlembic> ALEMBIC =
+            registerWithItem("blockmetaldevice_alembic",
+                    () -> new BlockAlembic(Block.Properties.of()
+                            .strength(2.5F).noOcclusion()
+                            .requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> ESSENTIA_TUBE =
+            registerWithItem("blocktube",
+                    () -> new Block(Block.Properties.of()
+                            .strength(1.0F).noOcclusion()));
+    public static final RegistryObject<BlockEssentiaValve> ESSENTIA_VALVE =
+            registerWithItem("blocktube_valve",
+                    () -> new BlockEssentiaValve(Block.Properties.of()
+                            .strength(1.0F).noOcclusion()));
+    public static final RegistryObject<BlockEssentiaBuffer> ESSENTIA_BUFFER =
+            registerWithItem("blocktube_buffer",
+                    () -> new BlockEssentiaBuffer(Block.Properties.of()
+                            .strength(1.5F).noOcclusion()));
 
     private ModBlocks() {
     }

@@ -38,6 +38,17 @@ public final class BlockEssentiaJar extends BaseEntityBlock {
         ItemStack held = player.getItemInHand(hand);
         if (!(held.getItem() instanceof ItemEssence)) return InteractionResult.PASS;
         if (level.isClientSide) return InteractionResult.SUCCESS;
+        if (player.isShiftKeyDown()) {
+            jar.setFilter(ItemEssence.getAspect(held));
+            player.displayClientMessage(net.minecraft.network.chat.Component.translatable(
+                    ItemEssence.getAspect(held) == null
+                            ? "message.thaumcraft.jar.filter_cleared"
+                            : "message.thaumcraft.jar.filter_set",
+                    ItemEssence.getAspect(held) == null ? ""
+                            : net.minecraft.network.chat.Component.translatable(
+                                    ItemEssence.getAspect(held).getTranslationKey())), true);
+            return InteractionResult.CONSUME;
+        }
         if (ItemEssence.isEmpty(held)) {
             ItemStack filled = jar.extractPhial();
             if (filled.isEmpty()) return InteractionResult.PASS;

@@ -469,6 +469,35 @@
     },
     {
       "items": [
+        "thaumcraft:blockstone_device_alchemy_furnace",
+        "thaumcraft:blockmetaldevice_alembic"
+      ],
+      "aspects": {"metallum": 4, "fabrico": 4, "praecantatio": 4}
+    },
+    {
+      "items": [
+        "thaumcraft:blocktube",
+        "thaumcraft:blocktube_valve",
+        "thaumcraft:blocktube_buffer"
+      ],
+      "aspects": {"metallum": 2, "aqua": 2, "ordo": 2, "vacuos": 1}
+    },
+    {
+      "items": [
+        "thaumcraft:itemswordelemental",
+        "thaumcraft:itempickaxeelemental",
+        "thaumcraft:itemaxeelemental",
+        "thaumcraft:itemshovelelemental",
+        "thaumcraft:itemhoeelemental"
+      ],
+      "aspects": {"instrumentum": 8, "praecantatio": 8, "potentia": 6}
+    },
+    {
+      "items": ["thaumcraft:bootstraveller"],
+      "aspects": {"iter": 8, "volatus": 6, "pannus": 4}
+    },
+    {
+      "items": [
         "thaumcraft:itemringrunic_lesser",
         "thaumcraft:itemringrunic",
         "thaumcraft:itemringrunic_charged",

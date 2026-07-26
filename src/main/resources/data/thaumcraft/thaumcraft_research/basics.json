@@ -120,6 +120,60 @@
       "parents": ["INFUSION"]
     },
     {
+      "key": "DISTILESSENTIA",
+      "category": "ALCHEMY",
+      "icon": "thaumcraft:blockmetaldevice_alembic",
+      "parents": ["NITOR", "ALUMENTUM"]
+    },
+    {
+      "key": "TUBES",
+      "category": "ALCHEMY",
+      "icon": "thaumcraft:blocktube",
+      "parents": ["DISTILESSENTIA"]
+    },
+    {
+      "key": "CENTRIFUGE",
+      "category": "ALCHEMY",
+      "icon": "thaumcraft:blocktube_buffer",
+      "parents": ["TUBES"]
+    },
+    {
+      "key": "ELEMENTALAXE",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:itemaxeelemental",
+      "parents": ["INFUSION", "THAUMIUM"]
+    },
+    {
+      "key": "ELEMENTALPICK",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:itempickaxeelemental",
+      "parents": ["INFUSION", "THAUMIUM"]
+    },
+    {
+      "key": "ELEMENTALSWORD",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:itemswordelemental",
+      "parents": ["INFUSION", "THAUMIUM"]
+    },
+    {
+      "key": "ELEMENTALSHOVEL",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:itemshovelelemental",
+      "parents": ["INFUSION", "THAUMIUM"]
+    },
+    {
+      "key": "ELEMENTALHOE",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:itemhoeelemental",
+      "parents": ["INFUSION", "THAUMIUM"]
+    },
+    {
+      "key": "BOOTSTRAVELLER",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:bootstraveller",
+      "parents": ["INFUSION"]
+    },
+    {
       "key": "RUNICCHARGED",
       "category": "ARTIFICE",
       "icon": "thaumcraft:itemringrunic_charged",

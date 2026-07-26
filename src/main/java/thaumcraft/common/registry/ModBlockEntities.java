@@ -12,6 +12,9 @@ import thaumcraft.common.tiles.TileCrucible;
 import thaumcraft.common.tiles.TilePedestal;
 import thaumcraft.common.tiles.TileInfusionMatrix;
 import thaumcraft.common.tiles.TileEssentiaJar;
+import thaumcraft.common.tiles.TileAlchemyFurnace;
+import thaumcraft.common.tiles.TileAlembic;
+import thaumcraft.common.tiles.TileEssentiaBuffer;
 
 public final class ModBlockEntities {
     public static final DeferredRegister<BlockEntityType<?>> BLOCK_ENTITIES =
@@ -51,6 +54,20 @@ public final class ModBlockEntities {
             ESSENTIA_JAR = BLOCK_ENTITIES.register("tilejarfillable",
                     () -> BlockEntityType.Builder.of(
                             TileEssentiaJar::new, ModBlocks.ESSENTIA_JAR.get())
+                            .build(null));
+    public static final RegistryObject<BlockEntityType<TileAlchemyFurnace>>
+            ALCHEMY_FURNACE = BLOCK_ENTITIES.register("tilealchemyfurnace",
+                    () -> BlockEntityType.Builder.of(
+                            TileAlchemyFurnace::new, ModBlocks.ALCHEMY_FURNACE.get())
+                            .build(null));
+    public static final RegistryObject<BlockEntityType<TileAlembic>> ALEMBIC =
+            BLOCK_ENTITIES.register("tilealembic",
+                    () -> BlockEntityType.Builder.of(
+                            TileAlembic::new, ModBlocks.ALEMBIC.get()).build(null));
+    public static final RegistryObject<BlockEntityType<TileEssentiaBuffer>>
+            ESSENTIA_BUFFER = BLOCK_ENTITIES.register("tiletubebuffer",
+                    () -> BlockEntityType.Builder.of(
+                            TileEssentiaBuffer::new, ModBlocks.ESSENTIA_BUFFER.get())
                             .build(null));
 
     private ModBlockEntities() {

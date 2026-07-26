@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["SCS","SFS","SSS"],"key":{"S":{"item":"minecraft:polished_blackstone_bricks"},"C":{"item":"thaumcraft:blockmetaldevice_crucible"},"F":{"item":"minecraft:furnace"}},"result":{"item":"thaumcraft:blockstone_device_alchemy_furnace"}}

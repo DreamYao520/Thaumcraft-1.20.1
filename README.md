@@ -26,6 +26,9 @@ Available now:
   server-authoritative data-driven Vis recipes
 - a persistent heated Crucible with water handling, item dissolution,
   data-driven catalyst recipes, overflow pollution, and dropped-item input
+- a persistent 50-unit Alchemical Furnace with original fuel/cook cadence,
+  four-high 32-unit Arcane Alembic distillation, bounded essentia tube
+  routing, redstone valves, eight-unit buffers, and filtered warded jars
 - throwable and dispenser-compatible Alumentum explosives that also work as
   furnace fuel, plus placeable Nitor light/heat sources
 - animated Flux Goo and Flux Gas produced by Crucible overflow, with
@@ -46,7 +49,10 @@ Available now:
 - a playable infusion system with the Runic Matrix multiblock, item-rendering
   Arcane Pedestals, 64-unit warded essentia jars, colored phials, staged
   server-side crafting, symmetry stability, accidents, save/restart recovery,
-  and seven data-driven runic-bauble recipes
+  and thirteen data-driven runic/equipment recipes
+- the five elemental tools with high-tier legacy stats and functional magnetic,
+  fiery, sweeping, area-flattening, and area-tilling abilities, plus speed and
+  jump enhancing Boots of the Traveller
 - a craftable Research Table for spending discovered aspect points to synthesize
   all compound aspects through their original component pairs
 - craftable Thaumometer with the original charge time, sounds, block/dropped
@@ -78,10 +84,13 @@ Gameplay loop:
 9. Complete Infusion and Runic Shielding research, then build a Runic Matrix
    two blocks above a central Arcane Pedestal with four infusion pillars on
    the diagonal corners at pedestal height.
-10. Bottle eight-unit essentia batches from a heated Crucible, fill nearby
-    warded jars, arrange exact recipe components symmetrically on outer
+10. Feed items and fuel into an Alchemical Furnace, stack Arcane Alembics
+    above it, then route the separated essentia through tubes, buffers, and
+    redstone valves into filtered warded jars.
+11. Bottle eight-unit essentia batches from alembics or jars, arrange exact
+    recipe components symmetrically on outer
     pedestals, and use a wand on the matrix twice to activate and begin.
-11. Open the Thaumonomicon to review discovered aspects and research.
+12. Open the Thaumonomicon to review discovered aspects and research.
 
 ## Build
 

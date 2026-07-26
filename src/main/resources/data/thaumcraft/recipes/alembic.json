@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["FIG","IBI","I I"],"key":{"F":{"item":"thaumcraft:itemresource_filter"},"I":{"item":"minecraft:iron_ingot"},"G":{"item":"minecraft:gold_ingot"},"B":{"item":"minecraft:bucket"}},"result":{"item":"thaumcraft:blockmetaldevice_alembic"}}

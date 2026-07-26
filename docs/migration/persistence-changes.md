@@ -176,7 +176,23 @@ The warded jar is `thaumcraft:blockjar` with block entity
 `Aspect`/`Amount` NBT shape and 64-unit capacity. Essentia phials preserve the
 same `Aspect` and `Amount` item keys.
 
-Alembics and essentia transport have not yet been migrated. As a documented
-playability bridge, an empty phial can draw eight units of the most abundant
-aspect directly from a heated Crucible. This bridge must be retired when the
-original alchemical furnace, alembic, and tube path is restored.
+The Alchemical Furnace is the explicit block
+`thaumcraft:blockstone_device_alchemy_furnace` with block entity
+`thaumcraft:tilealchemyfurnace`. It retains `BurnTime`, `CurrentBurnTime`,
+`CookTime`, `Vis`, `speedBoost`, `Aspects`, and `Items`. Arcane Alembics use
+`thaumcraft:blockmetaldevice_alembic`/`thaumcraft:tilealembic`, retain
+`aspect`, `amount`, `maxAmount`, and `facing`, and preserve the original
+32-unit single-aspect capacity.
+
+The metadata variants of `blockTube` are explicit blocks:
+
+```text
+thaumcraft:blocktube
+thaumcraft:blocktube_valve
+thaumcraft:blocktube_buffer
+```
+
+Transport is a bounded server-side graph operation that moves one essentia
+unit per cadence. A powered valve closes its graph edge. Buffers retain the
+eight-unit capacity. The earlier direct Crucible-to-phial bridge has been
+removed now that the furnace, alembic, tube, and jar path is playable.

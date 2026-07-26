@@ -19,7 +19,6 @@ import thaumcraft.common.lib.capabilities.PlayerKnowledgeApi;
 import thaumcraft.common.lib.crafting.*;
 import thaumcraft.common.lib.research.*;
 import thaumcraft.common.registry.ModBlockEntities;
-import thaumcraft.common.items.ItemEssence;
 
 public final class TileCrucible extends BlockEntity {
     public static final int CAPACITY = 1000;
@@ -76,21 +75,6 @@ public final class TileCrucible extends BlockEntity {
         return true;
     }
 
-    /**
-     * Transitional 1.20.1 essentia collection path until alembic transport is
-     * migrated: an empty phial draws eight units from a heated crucible.
-     */
-    public ItemStack extractEssentiaPhial() {
-        if (!canProcess()) return ItemStack.EMPTY;
-        for (Aspect aspect : aspects.getAspectsSortedAmount()) {
-            if (aspects.getAmount(aspect) >= ItemEssence.PHIAL_AMOUNT) {
-                aspects.remove(aspect, ItemEssence.PHIAL_AMOUNT);
-                syncLevel();
-                return ItemEssence.create(aspect, ItemEssence.PHIAL_AMOUNT);
-            }
-        }
-        return ItemStack.EMPTY;
-    }
 
     private void craft(CrucibleRecipeDefinition recipe, ItemStack catalyst,
             ServerPlayer player) {

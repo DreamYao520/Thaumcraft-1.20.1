@@ -27,6 +27,8 @@ import thaumcraft.common.items.TaintedResourceItem;
 import thaumcraft.common.items.baubles.RunicBaubleItem;
 import thaumcraft.common.items.baubles.RunicBaubleItem.Upgrade;
 import thaumcraft.common.items.ItemEssence;
+import thaumcraft.common.items.ElementalTools;
+import thaumcraft.common.items.TravellerBootsItem;
 
 public final class ModItems {
     public static final DeferredRegister<Item> ITEMS =
@@ -99,6 +101,18 @@ public final class ModItems {
                             ThaumiumArmorMaterial.INSTANCE,
                             ArmorItem.Type.BOOTS,
                             new Item.Properties().rarity(Rarity.UNCOMMON)));
+    public static final RegistryObject<ElementalTools.Sword> ELEMENTAL_SWORD =
+            ITEMS.register("itemswordelemental", ElementalTools.Sword::new);
+    public static final RegistryObject<ElementalTools.Pickaxe> ELEMENTAL_PICKAXE =
+            ITEMS.register("itempickaxeelemental", ElementalTools.Pickaxe::new);
+    public static final RegistryObject<ElementalTools.Axe> ELEMENTAL_AXE =
+            ITEMS.register("itemaxeelemental", ElementalTools.Axe::new);
+    public static final RegistryObject<ElementalTools.Shovel> ELEMENTAL_SHOVEL =
+            ITEMS.register("itemshovelelemental", ElementalTools.Shovel::new);
+    public static final RegistryObject<ElementalTools.Hoe> ELEMENTAL_HOE =
+            ITEMS.register("itemhoeelemental", ElementalTools.Hoe::new);
+    public static final RegistryObject<TravellerBootsItem> TRAVELLER_BOOTS =
+            ITEMS.register("bootstraveller", TravellerBootsItem::new);
 
     public static final RegistryObject<RunicBaubleItem> RUNIC_RING_LESSER =
             runicBauble(

@@ -10,10 +10,12 @@ import net.minecraft.world.level.block.state.BlockState;
 import thaumcraft.api.aspects.Aspect;
 import thaumcraft.common.items.ItemEssence;
 import thaumcraft.common.registry.ModBlockEntities;
+import thaumcraft.common.lib.essentia.EssentiaStorage;
 
-public final class TileEssentiaJar extends BlockEntity {
+public final class TileEssentiaJar extends BlockEntity implements EssentiaStorage {
     public static final int CAPACITY = 64;
     private Aspect aspect;
+    private Aspect filter;
     private int amount;
 
     public TileEssentiaJar(BlockPos pos, BlockState state) {
@@ -22,14 +24,23 @@ public final class TileEssentiaJar extends BlockEntity {
 
     public Aspect getAspect() { return aspect; }
     public int getAmount() { return amount; }
+    public Aspect getFilter() { return filter; }
+    public void setFilter(Aspect filter) { this.filter = filter; sync(); }
+    @Override public Aspect essentiaType() { return aspect; }
+    @Override public int essentiaAmount() { return amount; }
+    @Override public int essentiaCapacity() { return CAPACITY; }
 
     public boolean insert(Aspect incoming, int quantity) {
         if (incoming == null || quantity <= 0 || amount + quantity > CAPACITY
+                || filter != null && filter != incoming
                 || aspect != null && aspect != incoming) return false;
         aspect = incoming;
         amount += quantity;
         sync();
         return true;
+    }
+    @Override public boolean insertEssentia(Aspect incoming, int quantity) {
+        return insert(incoming, quantity);
     }
 
     public boolean drain(Aspect requested, int quantity) {
@@ -39,6 +50,9 @@ public final class TileEssentiaJar extends BlockEntity {
         if (amount == 0) aspect = null;
         sync();
         return true;
+    }
+    @Override public boolean extractEssentia(Aspect requested, int quantity) {
+        return drain(requested, quantity);
     }
 
     public ItemStack extractPhial() {
@@ -57,11 +71,13 @@ public final class TileEssentiaJar extends BlockEntity {
     @Override protected void saveAdditional(CompoundTag tag) {
         super.saveAdditional(tag);
         if (aspect != null) tag.putString("Aspect", aspect.getTag());
+        if (filter != null) tag.putString("AspectFilter", filter.getTag());
         tag.putInt("Amount", amount);
     }
     @Override public void load(CompoundTag tag) {
         super.load(tag);
         aspect = Aspect.getAspect(tag.getString("Aspect"));
+        filter = Aspect.getAspect(tag.getString("AspectFilter"));
         amount = aspect == null ? 0 : Math.max(0, Math.min(CAPACITY, tag.getInt("Amount")));
     }
     @Override public CompoundTag getUpdateTag() { return saveWithoutMetadata(); }

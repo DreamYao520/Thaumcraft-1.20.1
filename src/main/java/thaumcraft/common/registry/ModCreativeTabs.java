@@ -27,6 +27,11 @@ public final class ModCreativeTabs {
                         output.accept(ModBlocks.INFUSION_MATRIX.get());
                         output.accept(ModBlocks.INFUSION_PILLAR.get());
                         output.accept(ModBlocks.ESSENTIA_JAR.get());
+                        output.accept(ModBlocks.ALCHEMY_FURNACE.get());
+                        output.accept(ModBlocks.ALEMBIC.get());
+                        output.accept(ModBlocks.ESSENTIA_TUBE.get());
+                        output.accept(ModBlocks.ESSENTIA_VALVE.get());
+                        output.accept(ModBlocks.ESSENTIA_BUFFER.get());
                         output.accept(ModItems.ALUMENTUM.get());
                         output.accept(ModItems.NITOR.get());
                         output.accept(ModItems.THAUMIUM_INGOT.get());
@@ -40,6 +45,12 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.THAUMIUM_CHESTPLATE.get());
                         output.accept(ModItems.THAUMIUM_LEGGINGS.get());
                         output.accept(ModItems.THAUMIUM_BOOTS.get());
+                        output.accept(ModItems.ELEMENTAL_SWORD.get());
+                        output.accept(ModItems.ELEMENTAL_PICKAXE.get());
+                        output.accept(ModItems.ELEMENTAL_AXE.get());
+                        output.accept(ModItems.ELEMENTAL_SHOVEL.get());
+                        output.accept(ModItems.ELEMENTAL_HOE.get());
+                        output.accept(ModItems.TRAVELLER_BOOTS.get());
                         output.accept(ModItems.RUNIC_RING_LESSER.get());
                         output.accept(ModItems.RUNIC_RING.get());
                         output.accept(ModItems.RUNIC_RING_CHARGED.get());
