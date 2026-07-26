@@ -1697,5 +1697,9 @@
     "tc.research_name.ENTEROUTER": "Through the Ancient Gate",
     "message.thaumcraft.outer_lands_unavailable": "The Outer Lands cannot be reached",
     "message.thaumcraft.enter_outer_lands": "You step into the Outer Lands",
-    "message.thaumcraft.leave_outer_lands": "You return from the Outer Lands"
+    "message.thaumcraft.leave_outer_lands": "You return from the Outer Lands",
+    "block.thaumcraft.blocktaint": "Fibrous Taint",
+    "block.thaumcraft.blocktaint_soil": "Tainted Soil",
+    "block.thaumcraft.blocktaint_crusted": "Crusted Taint",
+    "block.thaumcraft.blocktaintfibres": "Taint Fibres"
 }

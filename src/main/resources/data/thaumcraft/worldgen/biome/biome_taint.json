@@ -34,7 +34,7 @@
     ],
     [],
     ["minecraft:spring_water", "minecraft:spring_lava"],
-    ["minecraft:patch_dead_bush"],
+    ["minecraft:patch_dead_bush", "thaumcraft:taint_surface"],
     []
   ],
   "has_precipitation": false,

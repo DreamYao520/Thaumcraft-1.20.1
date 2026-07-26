@@ -30,6 +30,9 @@ import thaumcraft.common.blocks.BlockEssentiaValve;
 import thaumcraft.common.blocks.BlockEssentiaBuffer;
 import thaumcraft.common.blocks.MagicalPlantBlock;
 import thaumcraft.common.blocks.BlockEldritchPortal;
+import thaumcraft.common.blocks.BlockTaint;
+import thaumcraft.common.blocks.BlockTaintFibres;
+import thaumcraft.common.blocks.BlockTaint.Kind;
 import thaumcraft.common.world.MagicalTreeGrower;
 
 public final class ModBlocks {
@@ -95,6 +98,29 @@ public final class ModBlocks {
                             .noOcclusion()
                             .randomTicks()
                             .strength(0.0F)));
+    // TC4 blockTaint metadata 0, 1 and 2 are explicit modern registry entries.
+    public static final RegistryObject<BlockTaint> TAINT_FIBROUS =
+            registerWithItem("blocktaint",
+                    () -> new BlockTaint(
+                            Block.Properties.copy(Blocks.MYCELIUM)
+                                    .randomTicks().strength(0.5F),
+                            Kind.FIBROUS));
+    public static final RegistryObject<BlockTaint> TAINT_SOIL =
+            registerWithItem("blocktaint_soil",
+                    () -> new BlockTaint(
+                            Block.Properties.copy(Blocks.DIRT)
+                                    .randomTicks().strength(0.5F),
+                            Kind.SOIL));
+    public static final RegistryObject<BlockTaint> TAINT_CRUSTED =
+            registerWithItem("blocktaint_crusted",
+                    () -> new BlockTaint(
+                            Block.Properties.copy(Blocks.STONE)
+                                    .strength(2.0F), Kind.CRUSTED));
+    public static final RegistryObject<BlockTaintFibres> TAINT_FIBRES =
+            registerWithItem("blocktaintfibres",
+                    () -> new BlockTaintFibres(Block.Properties.of()
+                            .replaceable().noCollission().noOcclusion()
+                            .randomTicks().strength(0.0F)));
     public static final RegistryObject<BlockPedestal> ARCANE_PEDESTAL =
             registerWithItem("blockstone_device_pedestal",
                     () -> new BlockPedestal(Block.Properties.of()

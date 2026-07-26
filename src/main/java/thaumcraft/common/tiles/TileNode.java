@@ -15,11 +15,16 @@ import thaumcraft.common.registry.ModBlockEntities;
 import thaumcraft.common.lib.research.ResearchService;
 import thaumcraft.common.lib.capabilities.PlayerKnowledgeApi;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.server.level.ServerLevel;
+import thaumcraft.api.nodes.NodeType;
+import thaumcraft.common.world.ModBiomes;
+import thaumcraft.common.world.TaintSpread;
 
 public final class TileNode extends BlockEntity {
     private static final int MAX_VIS = 5000;
     private final int[] vis = new int[6];
     private boolean initialized;
+    private NodeType nodeType = NodeType.NORMAL;
 
     public TileNode(BlockPos pos, BlockState state) {
         super(ModBlockEntities.NODE.get(), pos, state);
@@ -32,6 +37,7 @@ public final class TileNode extends BlockEntity {
             for (int index = 0; index < vis.length; index++) {
                 vis[index] = 2500 + level.random.nextInt(2501);
             }
+            nodeType = createRandomType((ServerLevel) level, worldPosition);
             initialized = true;
             setChanged();
         }
@@ -73,14 +79,16 @@ public final class TileNode extends BlockEntity {
 
     public static void serverTick(
             Level level, BlockPos pos, BlockState state, TileNode node) {
-        if (level.getGameTime() % 200 != 0) {
+        if (!(level instanceof ServerLevel serverLevel)) {
             return;
         }
-        boolean changed = false;
-        for (int index = 0; index < node.vis.length; index++) {
-            if (node.vis[index] < MAX_VIS) {
-                node.vis[index]++;
-                changed = true;
+        boolean changed = node.handleNodeBiome(serverLevel);
+        if (level.getGameTime() % 200 == 0) {
+            for (int index = 0; index < node.vis.length; index++) {
+                if (node.vis[index] < MAX_VIS) {
+                    node.vis[index]++;
+                    changed = true;
+                }
             }
         }
         if (changed) {
@@ -92,6 +100,7 @@ public final class TileNode extends BlockEntity {
     protected void saveAdditional(CompoundTag tag) {
         super.saveAdditional(tag);
         tag.putBoolean("initialized", initialized);
+        tag.putByte("type", (byte) nodeType.ordinal());
         for (int index = 0; index < vis.length; index++) {
             tag.putInt(Aspect.getPrimalAspects().get(index).getTag(), vis[index]);
         }
@@ -101,10 +110,93 @@ public final class TileNode extends BlockEntity {
     public void load(CompoundTag tag) {
         super.load(tag);
         initialized = tag.getBoolean("initialized");
+        int type = tag.getByte("type");
+        nodeType = type >= 0 && type < NodeType.values().length
+                ? NodeType.values()[type] : NodeType.NORMAL;
         for (int index = 0; index < vis.length; index++) {
             vis[index] = Math.max(0, Math.min(
                     MAX_VIS,
                     tag.getInt(Aspect.getPrimalAspects().get(index).getTag())));
         }
+    }
+
+    public NodeType getNodeType() {
+        return nodeType;
+    }
+
+    private static NodeType createRandomType(
+            ServerLevel level, BlockPos position) {
+        NodeType type = NodeType.NORMAL;
+        if (level.random.nextInt(18) == 0) {
+            type = switch (level.random.nextInt(10)) {
+                case 0, 1, 2 -> NodeType.DARK;
+                case 3, 4, 5 -> NodeType.UNSTABLE;
+                case 6, 7, 8 -> NodeType.PURE;
+                default -> NodeType.HUNGRY;
+            };
+        }
+        if (type != NodeType.PURE
+                && level.getBiome(position).is(ModBiomes.TAINT)
+                && level.random.nextBoolean()) {
+            type = NodeType.TAINTED;
+        }
+        return type;
+    }
+
+    private boolean handleNodeBiome(ServerLevel level) {
+        long time = level.getGameTime();
+        if (level.dimension() != Level.OVERWORLD) {
+            return false;
+        }
+        if (nodeType == NodeType.TAINTED && time % 50 == 0) {
+            int x = worldPosition.getX()
+                    + level.random.nextInt(8) - level.random.nextInt(8);
+            int z = worldPosition.getZ()
+                    + level.random.nextInt(8) - level.random.nextInt(8);
+            BlockPos target = new BlockPos(x, worldPosition.getY(), z);
+            boolean changed = TaintSpread.setBiome(
+                    level, target, ModBiomes.TAINT);
+            if (level.random.nextBoolean()) {
+                BlockPos fibre = worldPosition.offset(
+                        level.random.nextInt(5) - level.random.nextInt(5),
+                        level.random.nextInt(5) - level.random.nextInt(5),
+                        level.random.nextInt(5) - level.random.nextInt(5));
+                if (level.getBlockState(fibre).canBeReplaced()
+                        && TaintSpread.hasNonTaintSolidSupport(level, fibre)) {
+                    level.setBlock(fibre,
+                            thaumcraft.common.registry.ModBlocks.TAINT_FIBRES
+                                    .get().defaultBlockState(),
+                            3);
+                    changed = true;
+                }
+            }
+            return changed;
+        }
+        if (nodeType != NodeType.PURE
+                && nodeType != NodeType.TAINTED
+                && time % 100 == 0
+                && level.getBiome(worldPosition).is(ModBiomes.TAINT)
+                && level.random.nextInt(500) == 0) {
+            nodeType = NodeType.TAINTED;
+            return true;
+        }
+        if (nodeType == NodeType.DARK && time % 50 == 0) {
+            BlockPos target = worldPosition.offset(
+                    level.random.nextInt(12) - level.random.nextInt(12),
+                    0,
+                    level.random.nextInt(12) - level.random.nextInt(12));
+            return TaintSpread.setBiome(level, target, ModBiomes.EERIE);
+        }
+        if (nodeType == NodeType.PURE && time % 50 == 0) {
+            BlockPos target = worldPosition.offset(
+                    level.random.nextInt(8) - level.random.nextInt(8),
+                    0,
+                    level.random.nextInt(8) - level.random.nextInt(8));
+            if (level.getBiome(target).is(ModBiomes.TAINT)) {
+                return TaintSpread.setBiome(
+                        level, target, ModBiomes.MAGICAL_FOREST);
+            }
+        }
+        return false;
     }
 }

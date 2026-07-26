@@ -1,0 +1,6 @@
+{
+  "feature": "thaumcraft:taint_surface",
+  "placement": [
+    {"type": "minecraft:biome"}
+  ]
+}

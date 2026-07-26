@@ -5,6 +5,8 @@ import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+import net.minecraftforge.fml.ModLoadingContext;
+import net.minecraftforge.fml.config.ModConfig;
 import net.minecraft.core.Position;
 import net.minecraft.core.BlockSource;
 import net.minecraft.core.dispenser.AbstractProjectileDispenseBehavior;
@@ -26,6 +28,7 @@ import thaumcraft.common.registry.ModFeatures;
 import thaumcraft.common.lib.events.RunicShieldEvents;
 import thaumcraft.common.world.MagicalForestRegion;
 import thaumcraft.common.world.TaintRegion;
+import thaumcraft.common.config.ThaumcraftConfig;
 import terrablender.api.Regions;
 
 @Mod(Thaumcraft.MODID)
@@ -35,6 +38,8 @@ public final class Thaumcraft {
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public Thaumcraft(FMLJavaModLoadingContext context) {
+        ModLoadingContext.get().registerConfig(
+                ModConfig.Type.COMMON, ThaumcraftConfig.SPEC);
         IEventBus modEventBus = context.getModEventBus();
 
         ModBlocks.register(modEventBus);
