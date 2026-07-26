@@ -196,3 +196,28 @@ Transport is a bounded server-side graph operation that moves one essentia
 unit per cadence. A powered valve closes its graph edge. Buffers retain the
 eight-unit capacity. The earlier direct Crucible-to-phial bridge has been
 removed now that the furnace, alembic, tube, and jar path is playable.
+
+## Metadata-based magical wood and plants
+
+The historical `blockMagicalLog`, `blockMagicalLeaves`, `blockWoodenDevice`,
+and `blockCustomPlant` families stored unrelated variants in numeric metadata.
+The playable wood and flora variants now have explicit stable identities:
+
+```text
+thaumcraft:blockmagical_log_greatwood
+thaumcraft:blockmagical_log_silverwood
+thaumcraft:blockmagical_leaves_greatwood
+thaumcraft:blockmagical_leaves_silverwood
+thaumcraft:blockwooden_device_greatwood_planks
+thaumcraft:blockwooden_device_silverwood_planks
+thaumcraft:blockcustomplant_greatwood_sapling
+thaumcraft:blockcustomplant_silverwood_sapling
+thaumcraft:blockcustomplant_shimmerleaf
+thaumcraft:blockcustomplant_cinderpearl
+```
+
+These correspond to log metadata 0/1, leaf metadata 0/1, wooden-device
+metadata 6/7, and custom-plant metadata 0/1/2/3 respectively. Tree axis,
+leaf distance/persistence, and sapling growth stage are ordinary modern block
+states. Silverwood knot metadata 2 carried a node block entity and is not
+silently mapped to a normal log; it remains a separate future migration item.

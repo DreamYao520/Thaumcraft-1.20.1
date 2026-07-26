@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_desert",
+  "features": "thaumcraft:cinderpearl_patch",
+  "step": "vegetal_decoration"
+}

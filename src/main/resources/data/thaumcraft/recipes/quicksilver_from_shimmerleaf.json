@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [{"item": "thaumcraft:blockcustomplant_shimmerleaf"}],
+  "result": {"item": "thaumcraft:itemresource_quicksilver"}
+}

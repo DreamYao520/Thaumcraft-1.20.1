@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [{"item": "thaumcraft:blockmagical_log_greatwood"}],
+  "result": {"item": "thaumcraft:blockwooden_device_greatwood_planks", "count": 4}
+}
