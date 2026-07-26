@@ -1669,5 +1669,9 @@
     "tc.research_name.ELEMENTALSWORD": "风雷剑",
     "tc.research_name.ELEMENTALSHOVEL": "地行铲",
     "tc.research_name.ELEMENTALHOE": "生长锄",
-    "tc.research_name.BOOTSTRAVELLER": "旅行者之靴"
+    "tc.research_name.BOOTSTRAVELLER": "旅行者之靴",
+    "block.thaumcraft.blocktaint": "纤维状污秽",
+    "block.thaumcraft.blocktaint_soil": "污秽土壤",
+    "block.thaumcraft.blocktaint_crusted": "结壳污秽",
+    "block.thaumcraft.blocktaintfibres": "污秽纤维"
 }

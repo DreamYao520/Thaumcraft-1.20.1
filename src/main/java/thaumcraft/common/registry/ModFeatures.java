@@ -8,6 +8,7 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.RegistryObject;
 import thaumcraft.common.Thaumcraft;
 import thaumcraft.common.world.OuterLandsMazeFeature;
+import thaumcraft.common.world.TaintSurfaceFeature;
 
 public final class ModFeatures {
     public static final DeferredRegister<Feature<?>> FEATURES =
@@ -17,6 +18,11 @@ public final class ModFeatures {
             OUTER_LANDS_MAZE = FEATURES.register(
                     "outer_lands_maze",
                     () -> new OuterLandsMazeFeature(
+                            NoneFeatureConfiguration.CODEC));
+    public static final RegistryObject<Feature<NoneFeatureConfiguration>>
+            TAINT_SURFACE = FEATURES.register(
+                    "taint_surface",
+                    () -> new TaintSurfaceFeature(
                             NoneFeatureConfiguration.CODEC));
 
     private ModFeatures() {

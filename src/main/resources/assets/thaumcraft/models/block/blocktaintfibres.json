@@ -1,0 +1,20 @@
+{
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "fibre": "thaumcraft:block/taint_over_1",
+    "particle": "thaumcraft:block/taint_fibres"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 2, 16],
+      "faces": {
+        "up": {"texture": "#fibre"},
+        "north": {"texture": "#fibre"},
+        "south": {"texture": "#fibre"},
+        "west": {"texture": "#fibre"},
+        "east": {"texture": "#fibre"}
+      }
+    }
+  ]
+}

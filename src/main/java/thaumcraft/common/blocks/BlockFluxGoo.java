@@ -14,6 +14,9 @@ import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import thaumcraft.common.registry.ModBlocks;
+import thaumcraft.common.config.ThaumcraftConfig;
+import thaumcraft.common.world.ModBiomes;
+import thaumcraft.common.world.TaintSpread;
 
 public final class BlockFluxGoo extends AbstractFluxBlock {
     private static final VoxelShape SHAPE = box(0, 0, 0, 16, 3, 16);
@@ -45,6 +48,14 @@ public final class BlockFluxGoo extends AbstractFluxBlock {
             BlockPos pos, RandomSource random) {
         int concentration = state.getValue(LEVEL);
         BlockPos above = pos.above();
+        if (ThaumcraftConfig.TAINT_FROM_FLUX.get()
+                && concentration >= 6 && level.isEmptyBlock(above)
+                && random.nextInt(50) == 0) {
+            TaintSpread.setBiome(level, pos, ModBiomes.TAINT);
+            level.setBlock(pos,
+                    ModBlocks.TAINT_FIBRES.get().defaultBlockState(), 3);
+            return;
+        }
         if (random.nextInt(30) == 0) {
             if (concentration == 0) {
                 level.removeBlock(pos, false);
