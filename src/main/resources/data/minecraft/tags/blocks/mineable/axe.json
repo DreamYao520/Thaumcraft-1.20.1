@@ -2,6 +2,10 @@
   "replace": false,
   "values": [
     "thaumcraft:blocktable_arcane",
-    "thaumcraft:blocktable_research"
+    "thaumcraft:blocktable_research",
+    "thaumcraft:blockmagical_log_greatwood",
+    "thaumcraft:blockmagical_log_silverwood",
+    "thaumcraft:blockwooden_device_greatwood_planks",
+    "thaumcraft:blockwooden_device_silverwood_planks"
   ]
 }

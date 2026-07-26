@@ -518,6 +518,43 @@
         "thaumcraft:itemgirdlerunic_kinetic"
       ],
       "aspects": {"tutamen": 12, "praecantatio": 10, "potentia": 8}
+    },
+    {
+      "items": ["thaumcraft:blockmagical_log_greatwood"],
+      "aspects": {"arbor": 3, "praecantatio": 1}
+    },
+    {
+      "items": ["thaumcraft:blockmagical_log_silverwood"],
+      "aspects": {"arbor": 3, "praecantatio": 1, "ordo": 1}
+    },
+    {
+      "items": [
+        "thaumcraft:blockwooden_device_greatwood_planks",
+        "thaumcraft:blockwooden_device_silverwood_planks"
+      ],
+      "aspects": {"arbor": 1}
+    },
+    {
+      "items": [
+        "thaumcraft:blockmagical_leaves_greatwood",
+        "thaumcraft:blockmagical_leaves_silverwood"
+      ],
+      "aspects": {"herba": 1}
+    },
+    {
+      "items": [
+        "thaumcraft:blockcustomplant_greatwood_sapling",
+        "thaumcraft:blockcustomplant_silverwood_sapling"
+      ],
+      "aspects": {"herba": 2, "arbor": 1, "praecantatio": 1}
+    },
+    {
+      "items": ["thaumcraft:blockcustomplant_shimmerleaf"],
+      "aspects": {"herba": 2, "permutatio": 2, "praecantatio": 2}
+    },
+    {
+      "items": ["thaumcraft:blockcustomplant_cinderpearl"],
+      "aspects": {"herba": 2, "ignis": 2, "praecantatio": 2}
     }
   ]
 }

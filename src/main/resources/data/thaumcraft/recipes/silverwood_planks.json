@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [{"item": "thaumcraft:blockmagical_log_silverwood"}],
+  "result": {"item": "thaumcraft:blockwooden_device_silverwood_planks", "count": 4}
+}

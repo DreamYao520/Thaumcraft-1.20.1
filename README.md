@@ -19,7 +19,10 @@ Available now:
 - six primal shards and six color-tinted infused ores
 - infused-ore Overworld generation, mining tiers, experience, Fortune, and
   Silk Touch loot
-- data-driven aspect assignments for 153 items and 57 vanilla entity types
+- rare Greatwood and Silverwood generation, growable saplings, glowing magical
+  leaves, forest Shimmerleaf patches, desert Cinderpearl patches, magical
+  planks, legacy plant conversion recipes, and scan aspects for the full set
+- data-driven aspect assignments for 163 items and 57 vanilla entity types
 - iron-capped wooden wands with persistent primal Vis storage
 - regenerating aura-node block entities generated in the Overworld
 - a persistent Arcane Workbench inventory, wand slot, original GUI, and
@@ -90,7 +93,9 @@ Gameplay loop:
 11. Bottle eight-unit essentia batches from alembics or jars, arrange exact
     recipe components symmetrically on outer
     pedestals, and use a wand on the matrix twice to activate and begin.
-12. Open the Thaumonomicon to review discovered aspects and research.
+12. Explore new chunks for Greatwood, Silverwood, Shimmerleaf, and
+    Cinderpearl; grow both magical trees and process their plants and wood.
+13. Open the Thaumonomicon to review discovered aspects and research.
 
 ## Build
 
@@ -112,9 +117,12 @@ Output jars are written to `build/libs/`.
 
 See [docs/migration/1.20.1-roadmap.md](docs/migration/1.20.1-roadmap.md).
 
-Major remaining systems include wand foci and upgrades, the full research tree,
-the remaining historical infusion recipe catalog, golems, Thaumcraft creatures, advanced block
-entities, Outer Lands, and the original rendering and particle systems.
+The current milestone represents roughly 60% of the selected core playable
+loops, not 60% of every historical TC4 registry entry. Major remaining systems
+include wand foci and upgrades, the full research tree, the remaining
+historical recipe catalog, the Magical Forest biome, Silverwood node knots,
+golems, Thaumcraft creatures, advanced block entities, Outer Lands, and the
+original rendering and particle systems.
 
 ## License and attribution
 

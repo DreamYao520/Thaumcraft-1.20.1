@@ -3,6 +3,10 @@ package thaumcraft.common.registry;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.LeavesBlock;
+import net.minecraft.world.level.block.RotatedPillarBlock;
+import net.minecraft.world.level.block.SaplingBlock;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
@@ -24,6 +28,8 @@ import thaumcraft.common.blocks.BlockAlchemyFurnace;
 import thaumcraft.common.blocks.BlockAlembic;
 import thaumcraft.common.blocks.BlockEssentiaValve;
 import thaumcraft.common.blocks.BlockEssentiaBuffer;
+import thaumcraft.common.blocks.MagicalPlantBlock;
+import thaumcraft.common.world.MagicalTreeGrower;
 
 public final class ModBlocks {
     public static final DeferredRegister<Block> BLOCKS =
@@ -131,6 +137,53 @@ public final class ModBlocks {
             registerWithItem("blocktube_buffer",
                     () -> new BlockEssentiaBuffer(Block.Properties.of()
                             .strength(1.5F).noOcclusion()));
+    public static final RegistryObject<RotatedPillarBlock> GREATWOOD_LOG =
+            registerWithItem("blockmagical_log_greatwood",
+                    () -> new RotatedPillarBlock(
+                            Block.Properties.copy(Blocks.OAK_LOG)));
+    public static final RegistryObject<RotatedPillarBlock> SILVERWOOD_LOG =
+            registerWithItem("blockmagical_log_silverwood",
+                    () -> new RotatedPillarBlock(
+                            Block.Properties.copy(Blocks.OAK_LOG)
+                                    .lightLevel(state -> 7)));
+    public static final RegistryObject<Block> GREATWOOD_PLANKS =
+            registerWithItem("blockwooden_device_greatwood_planks",
+                    () -> new Block(Block.Properties.copy(Blocks.OAK_PLANKS)));
+    public static final RegistryObject<Block> SILVERWOOD_PLANKS =
+            registerWithItem("blockwooden_device_silverwood_planks",
+                    () -> new Block(Block.Properties.copy(Blocks.OAK_PLANKS)));
+    public static final RegistryObject<LeavesBlock> GREATWOOD_LEAVES =
+            registerWithItem("blockmagical_leaves_greatwood",
+                    () -> new LeavesBlock(
+                            Block.Properties.copy(Blocks.OAK_LEAVES)));
+    public static final RegistryObject<LeavesBlock> SILVERWOOD_LEAVES =
+            registerWithItem("blockmagical_leaves_silverwood",
+                    () -> new LeavesBlock(
+                            Block.Properties.copy(Blocks.OAK_LEAVES)
+                                    .lightLevel(state -> 7)));
+    public static final RegistryObject<SaplingBlock> GREATWOOD_SAPLING =
+            registerWithItem("blockcustomplant_greatwood_sapling",
+                    () -> new SaplingBlock(
+                            new MagicalTreeGrower(MagicalTreeGrower.GREATWOOD),
+                            Block.Properties.copy(Blocks.OAK_SAPLING)));
+    public static final RegistryObject<SaplingBlock> SILVERWOOD_SAPLING =
+            registerWithItem("blockcustomplant_silverwood_sapling",
+                    () -> new SaplingBlock(
+                            new MagicalTreeGrower(MagicalTreeGrower.SILVERWOOD),
+                            Block.Properties.copy(Blocks.OAK_SAPLING)
+                                    .lightLevel(state -> 8)));
+    public static final RegistryObject<MagicalPlantBlock> SHIMMERLEAF =
+            registerWithItem("blockcustomplant_shimmerleaf",
+                    () -> new MagicalPlantBlock(
+                            MagicalPlantBlock.Kind.SHIMMERLEAF,
+                            Block.Properties.copy(Blocks.DANDELION)
+                                    .lightLevel(state -> 8)));
+    public static final RegistryObject<MagicalPlantBlock> CINDERPEARL =
+            registerWithItem("blockcustomplant_cinderpearl",
+                    () -> new MagicalPlantBlock(
+                            MagicalPlantBlock.Kind.CINDERPEARL,
+                            Block.Properties.copy(Blocks.DEAD_BUSH)
+                                    .lightLevel(state -> 8)));
 
     private ModBlocks() {
     }

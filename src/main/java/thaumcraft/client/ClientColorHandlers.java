@@ -44,6 +44,18 @@ public final class ClientColorHandlers {
                     ModBlocks.FLUX_GAS.get(), RenderType.translucent());
             ItemBlockRenderTypes.setRenderLayer(
                     ModBlocks.ESSENTIA_JAR.get(), RenderType.cutout());
+            ItemBlockRenderTypes.setRenderLayer(
+                    ModBlocks.GREATWOOD_LEAVES.get(), RenderType.cutoutMipped());
+            ItemBlockRenderTypes.setRenderLayer(
+                    ModBlocks.SILVERWOOD_LEAVES.get(), RenderType.cutoutMipped());
+            ItemBlockRenderTypes.setRenderLayer(
+                    ModBlocks.GREATWOOD_SAPLING.get(), RenderType.cutout());
+            ItemBlockRenderTypes.setRenderLayer(
+                    ModBlocks.SILVERWOOD_SAPLING.get(), RenderType.cutout());
+            ItemBlockRenderTypes.setRenderLayer(
+                    ModBlocks.SHIMMERLEAF.get(), RenderType.cutout());
+            ItemBlockRenderTypes.setRenderLayer(
+                    ModBlocks.CINDERPEARL.get(), RenderType.cutout());
             MenuScreens.register(
                     ModMenuTypes.ARCANE_WORKBENCH.get(),
                     ArcaneWorkbenchScreen::new);

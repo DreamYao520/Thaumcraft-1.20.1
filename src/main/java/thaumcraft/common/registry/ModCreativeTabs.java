@@ -94,6 +94,16 @@ public final class ModCreativeTabs {
                         output.accept(ModBlocks.INFUSED_ORE_EARTH.get());
                         output.accept(ModBlocks.INFUSED_ORE_ORDER.get());
                         output.accept(ModBlocks.INFUSED_ORE_ENTROPY.get());
+                        output.accept(ModBlocks.GREATWOOD_LOG.get());
+                        output.accept(ModBlocks.SILVERWOOD_LOG.get());
+                        output.accept(ModBlocks.GREATWOOD_PLANKS.get());
+                        output.accept(ModBlocks.SILVERWOOD_PLANKS.get());
+                        output.accept(ModBlocks.GREATWOOD_LEAVES.get());
+                        output.accept(ModBlocks.SILVERWOOD_LEAVES.get());
+                        output.accept(ModBlocks.GREATWOOD_SAPLING.get());
+                        output.accept(ModBlocks.SILVERWOOD_SAPLING.get());
+                        output.accept(ModBlocks.SHIMMERLEAF.get());
+                        output.accept(ModBlocks.CINDERPEARL.get());
                     })
                     .build());
 

@@ -1675,5 +1675,15 @@
     "tc.research_name.ELEMENTALSWORD": "Sword of the Zephyr",
     "tc.research_name.ELEMENTALSHOVEL": "Shovel of the Earthmover",
     "tc.research_name.ELEMENTALHOE": "Hoe of Growth",
-    "tc.research_name.BOOTSTRAVELLER": "Boots of the Traveller"
+    "tc.research_name.BOOTSTRAVELLER": "Boots of the Traveller",
+    "block.thaumcraft.blockmagical_log_greatwood": "Greatwood Log",
+    "block.thaumcraft.blockmagical_log_silverwood": "Silverwood Log",
+    "block.thaumcraft.blockwooden_device_greatwood_planks": "Greatwood Planks",
+    "block.thaumcraft.blockwooden_device_silverwood_planks": "Silverwood Planks",
+    "block.thaumcraft.blockmagical_leaves_greatwood": "Greatwood Leaves",
+    "block.thaumcraft.blockmagical_leaves_silverwood": "Silverwood Leaves",
+    "block.thaumcraft.blockcustomplant_greatwood_sapling": "Greatwood Sapling",
+    "block.thaumcraft.blockcustomplant_silverwood_sapling": "Silverwood Sapling",
+    "block.thaumcraft.blockcustomplant_shimmerleaf": "Shimmerleaf",
+    "block.thaumcraft.blockcustomplant_cinderpearl": "Cinderpearl"
 }

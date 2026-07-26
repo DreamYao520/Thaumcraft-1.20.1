@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_forest",
+  "features": "thaumcraft:shimmerleaf_patch",
+  "step": "vegetal_decoration"
+}
