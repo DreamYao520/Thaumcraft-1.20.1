@@ -11,6 +11,10 @@ public final class ModTiers {
             3, 500, 7.0F, 2.5F, 18,
             BlockTags.NEEDS_DIAMOND_TOOL,
             () -> Ingredient.of(ModItems.THAUMIUM_INGOT.get()));
+    public static final Tier ELEMENTAL = new ForgeTier(
+            4, 1561, 10.0F, 4.0F, 22,
+            BlockTags.NEEDS_DIAMOND_TOOL,
+            () -> Ingredient.of(ModItems.THAUMIUM_INGOT.get()));
 
     private ModTiers() {
     }

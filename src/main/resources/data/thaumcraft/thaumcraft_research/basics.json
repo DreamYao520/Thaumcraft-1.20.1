@@ -106,6 +106,96 @@
       "category": "ALCHEMY",
       "icon": "minecraft:cracked_stone_bricks",
       "parents": ["ALCHEMICALDUPLICATION"]
+    },
+    {
+      "key": "INFUSION",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:blockstone_device_matrix",
+      "parents": ["ARCANE_WORKBENCH", "ASPECTS"]
+    },
+    {
+      "key": "RUNICARMOR",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:itemringrunic",
+      "parents": ["INFUSION"]
+    },
+    {
+      "key": "DISTILESSENTIA",
+      "category": "ALCHEMY",
+      "icon": "thaumcraft:blockmetaldevice_alembic",
+      "parents": ["NITOR", "ALUMENTUM"]
+    },
+    {
+      "key": "TUBES",
+      "category": "ALCHEMY",
+      "icon": "thaumcraft:blocktube",
+      "parents": ["DISTILESSENTIA"]
+    },
+    {
+      "key": "CENTRIFUGE",
+      "category": "ALCHEMY",
+      "icon": "thaumcraft:blocktube_buffer",
+      "parents": ["TUBES"]
+    },
+    {
+      "key": "ELEMENTALAXE",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:itemaxeelemental",
+      "parents": ["INFUSION", "THAUMIUM"]
+    },
+    {
+      "key": "ELEMENTALPICK",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:itempickaxeelemental",
+      "parents": ["INFUSION", "THAUMIUM"]
+    },
+    {
+      "key": "ELEMENTALSWORD",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:itemswordelemental",
+      "parents": ["INFUSION", "THAUMIUM"]
+    },
+    {
+      "key": "ELEMENTALSHOVEL",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:itemshovelelemental",
+      "parents": ["INFUSION", "THAUMIUM"]
+    },
+    {
+      "key": "ELEMENTALHOE",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:itemhoeelemental",
+      "parents": ["INFUSION", "THAUMIUM"]
+    },
+    {
+      "key": "BOOTSTRAVELLER",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:bootstraveller",
+      "parents": ["INFUSION"]
+    },
+    {
+      "key": "RUNICCHARGED",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:itemringrunic_charged",
+      "parents": ["RUNICARMOR"]
+    },
+    {
+      "key": "RUNICHEALING",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:itemringrunic_regen",
+      "parents": ["RUNICARMOR"]
+    },
+    {
+      "key": "RUNICEMERGENCY",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:itemamuletrunic_emergency",
+      "parents": ["RUNICARMOR"]
+    },
+    {
+      "key": "RUNICKINETIC",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:itemgirdlerunic_kinetic",
+      "parents": ["RUNICARMOR"]
     }
   ]
 }

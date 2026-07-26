@@ -1,0 +1,1 @@
+{"research":"ELEMENTALHOE","instability":1,"input":{"item":"thaumcraft:itemhoethaumium"},"components":[{"item":"thaumcraft:itemshard_order"},{"item":"thaumcraft:itemshard_entropy"},{"item":"minecraft:diamond"},{"item":"minecraft:oak_log"}],"aspects":{"meto":8,"herba":8,"terra":8},"result":{"item":"thaumcraft:itemhoeelemental"}}

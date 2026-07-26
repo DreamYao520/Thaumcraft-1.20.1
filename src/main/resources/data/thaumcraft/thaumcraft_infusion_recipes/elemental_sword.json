@@ -1,0 +1,1 @@
+{"research":"ELEMENTALSWORD","instability":1,"input":{"item":"thaumcraft:itemswordthaumium"},"components":[{"item":"thaumcraft:itemshard_air"},{"item":"thaumcraft:itemshard_air"},{"item":"minecraft:diamond"},{"item":"minecraft:oak_log"}],"aspects":{"aer":8,"motus":8,"potentia":8},"result":{"item":"thaumcraft:itemswordelemental"}}

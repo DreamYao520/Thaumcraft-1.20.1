@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["PVP","T T","PTP"],"key":{"P":{"item":"thaumcraft:itemessence"},"V":{"item":"thaumcraft:blocktube_valve"},"T":{"item":"thaumcraft:blocktube"}},"result":{"item":"thaumcraft:blocktube_buffer"}}

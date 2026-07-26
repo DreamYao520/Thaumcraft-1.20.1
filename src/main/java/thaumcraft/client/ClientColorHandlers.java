@@ -20,6 +20,8 @@ import thaumcraft.common.items.PrimalShardItem;
 import thaumcraft.common.registry.ModBlocks;
 import thaumcraft.common.registry.ModItems;
 import thaumcraft.common.registry.ModEntities;
+import thaumcraft.common.items.ItemEssence;
+import thaumcraft.client.renderers.TilePedestalRenderer;
 
 @Mod.EventBusSubscriber(
         modid = Thaumcraft.MODID,
@@ -40,6 +42,8 @@ public final class ClientColorHandlers {
                     ModBlocks.FLUX_GOO.get(), RenderType.translucent());
             ItemBlockRenderTypes.setRenderLayer(
                     ModBlocks.FLUX_GAS.get(), RenderType.translucent());
+            ItemBlockRenderTypes.setRenderLayer(
+                    ModBlocks.ESSENTIA_JAR.get(), RenderType.cutout());
             MenuScreens.register(
                     ModMenuTypes.ARCANE_WORKBENCH.get(),
                     ArcaneWorkbenchScreen::new);
@@ -54,6 +58,9 @@ public final class ClientColorHandlers {
             EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(
                 ModEntities.ALUMENTUM.get(), ThrownItemRenderer::new);
+        event.registerBlockEntityRenderer(
+                thaumcraft.common.registry.ModBlockEntities.PEDESTAL.get(),
+                TilePedestalRenderer::new);
     }
 
     @SubscribeEvent
@@ -99,5 +106,12 @@ public final class ClientColorHandlers {
                 ModBlocks.INFUSED_ORE_EARTH.get(),
                 ModBlocks.INFUSED_ORE_ORDER.get(),
                 ModBlocks.INFUSED_ORE_ENTROPY.get());
+        event.register(
+                (stack, tintIndex) -> {
+                    if (tintIndex == 0) return 0xFFFFFF;
+                    var aspect = ItemEssence.getAspect(stack);
+                    return aspect == null ? 0xFFFFFF : aspect.getColor();
+                },
+                ModItems.ESSENTIA_PHIAL.get());
     }
 }

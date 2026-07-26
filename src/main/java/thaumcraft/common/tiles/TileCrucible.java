@@ -75,6 +75,7 @@ public final class TileCrucible extends BlockEntity {
         return true;
     }
 
+
     private void craft(CrucibleRecipeDefinition recipe, ItemStack catalyst,
             ServerPlayer player) {
         catalyst.shrink(1);

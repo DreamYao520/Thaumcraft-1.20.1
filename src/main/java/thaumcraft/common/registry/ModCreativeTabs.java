@@ -23,6 +23,15 @@ public final class ModCreativeTabs {
                         output.accept(ModBlocks.ARCANE_WORKBENCH.get());
                         output.accept(ModBlocks.CRUCIBLE.get());
                         output.accept(ModBlocks.RESEARCH_TABLE.get());
+                        output.accept(ModBlocks.ARCANE_PEDESTAL.get());
+                        output.accept(ModBlocks.INFUSION_MATRIX.get());
+                        output.accept(ModBlocks.INFUSION_PILLAR.get());
+                        output.accept(ModBlocks.ESSENTIA_JAR.get());
+                        output.accept(ModBlocks.ALCHEMY_FURNACE.get());
+                        output.accept(ModBlocks.ALEMBIC.get());
+                        output.accept(ModBlocks.ESSENTIA_TUBE.get());
+                        output.accept(ModBlocks.ESSENTIA_VALVE.get());
+                        output.accept(ModBlocks.ESSENTIA_BUFFER.get());
                         output.accept(ModItems.ALUMENTUM.get());
                         output.accept(ModItems.NITOR.get());
                         output.accept(ModItems.THAUMIUM_INGOT.get());
@@ -36,6 +45,12 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.THAUMIUM_CHESTPLATE.get());
                         output.accept(ModItems.THAUMIUM_LEGGINGS.get());
                         output.accept(ModItems.THAUMIUM_BOOTS.get());
+                        output.accept(ModItems.ELEMENTAL_SWORD.get());
+                        output.accept(ModItems.ELEMENTAL_PICKAXE.get());
+                        output.accept(ModItems.ELEMENTAL_AXE.get());
+                        output.accept(ModItems.ELEMENTAL_SHOVEL.get());
+                        output.accept(ModItems.ELEMENTAL_HOE.get());
+                        output.accept(ModItems.TRAVELLER_BOOTS.get());
                         output.accept(ModItems.RUNIC_RING_LESSER.get());
                         output.accept(ModItems.RUNIC_RING.get());
                         output.accept(ModItems.RUNIC_RING_CHARGED.get());
@@ -58,6 +73,15 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.VOID_INGOT.get());
                         output.accept(ModItems.VOID_SEED.get());
                         output.accept(ModItems.GOLD_COIN.get());
+                        output.accept(ModItems.PRIMORDIAL_PEARL.get());
+                        output.accept(ModItems.INKWELL.get());
+                        output.accept(ModItems.BLANK_RING.get());
+                        output.accept(ModItems.BLANK_AMULET.get());
+                        output.accept(ModItems.BLANK_GIRDLE.get());
+                        output.accept(ModItems.ESSENTIA_PHIAL.get());
+                        for (var aspect : thaumcraft.api.aspects.Aspect.values()) {
+                            output.accept(thaumcraft.common.items.ItemEssence.create(aspect, 8));
+                        }
                         output.accept(ModItems.AIR_SHARD.get());
                         output.accept(ModItems.FIRE_SHARD.get());
                         output.accept(ModItems.WATER_SHARD.get());

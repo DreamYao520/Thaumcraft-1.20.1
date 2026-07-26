@@ -26,6 +26,9 @@ Available now:
   server-authoritative data-driven Vis recipes
 - a persistent heated Crucible with water handling, item dissolution,
   data-driven catalyst recipes, overflow pollution, and dropped-item input
+- a persistent 50-unit Alchemical Furnace with original fuel/cook cadence,
+  four-high 32-unit Arcane Alembic distillation, bounded essentia tube
+  routing, redstone valves, eight-unit buffers, and filtered warded jars
 - throwable and dispenser-compatible Alumentum explosives that also work as
   furnace fuel, plus placeable Nitor light/heat sources
 - animated Flux Goo and Flux Gas produced by Crucible overflow, with
@@ -43,6 +46,13 @@ Available now:
 - eight Curios-backed runic ring, amulet, and girdle variants with persistent
   shielding, wand-powered Vis recharge, damage absorption, a HUD readout, and
   charged, revitalizing, kinetic, and emergency upgrade behavior
+- a playable infusion system with the Runic Matrix multiblock, item-rendering
+  Arcane Pedestals, 64-unit warded essentia jars, colored phials, staged
+  server-side crafting, symmetry stability, accidents, save/restart recovery,
+  and thirteen data-driven runic/equipment recipes
+- the five elemental tools with high-tier legacy stats and functional magnetic,
+  fiery, sweeping, area-flattening, and area-tilling abilities, plus speed and
+  jump enhancing Boots of the Traveller
 - a craftable Research Table for spending discovered aspect points to synthesize
   all compound aspects through their original component pairs
 - craftable Thaumometer with the original charge time, sounds, block/dropped
@@ -71,11 +81,16 @@ Gameplay loop:
 7. Use the Research Table to combine known aspect points into compound aspects.
 8. Throw Alumentum as an explosive, and manage excess Crucible aspects before
    they escape as Flux.
-9. Open the Thaumonomicon to review discovered aspects and research.
-
-Runic baubles currently appear in the creative inventory and can be equipped
-through Curios. Their original survival recipes depend on infusion crafting, so
-they deliberately remain uncraftable until that system is restored.
+9. Complete Infusion and Runic Shielding research, then build a Runic Matrix
+   two blocks above a central Arcane Pedestal with four infusion pillars on
+   the diagonal corners at pedestal height.
+10. Feed items and fuel into an Alchemical Furnace, stack Arcane Alembics
+    above it, then route the separated essentia through tubes, buffers, and
+    redstone valves into filtered warded jars.
+11. Bottle eight-unit essentia batches from alembics or jars, arrange exact
+    recipe components symmetrically on outer
+    pedestals, and use a wand on the matrix twice to activate and begin.
+12. Open the Thaumonomicon to review discovered aspects and research.
 
 ## Build
 
@@ -98,7 +113,7 @@ Output jars are written to `build/libs/`.
 See [docs/migration/1.20.1-roadmap.md](docs/migration/1.20.1-roadmap.md).
 
 Major remaining systems include wand foci and upgrades, the full research tree,
-infusion crafting, golems, Thaumcraft creatures, advanced block
+the remaining historical infusion recipe catalog, golems, Thaumcraft creatures, advanced block
 entities, Outer Lands, and the original rendering and particle systems.
 
 ## License and attribution

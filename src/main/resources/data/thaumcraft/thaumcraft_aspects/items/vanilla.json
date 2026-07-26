@@ -440,6 +440,63 @@
       "aspects": {"lucrum": 1}
     },
     {
+      "items": ["thaumcraft:itemresource_primordialpearl"],
+      "aspects": {"praecantatio": 16, "auram": 16, "vacuos": 8}
+    },
+    {
+      "items": ["thaumcraft:iteminkwell"],
+      "aspects": {"cognitio": 4, "aqua": 1, "volatus": 1}
+    },
+    {
+      "items": [
+        "thaumcraft:itembaubleblanks_ring",
+        "thaumcraft:itembaubleblanks_amulet",
+        "thaumcraft:itembaubleblanks_girdle"
+      ],
+      "aspects": {"metallum": 3, "lucrum": 2, "fabrico": 1}
+    },
+    {
+      "items": [
+        "thaumcraft:blockstone_device_pedestal",
+        "thaumcraft:blockstone_device_pillar",
+        "thaumcraft:blockstone_device_matrix"
+      ],
+      "aspects": {"terra": 4, "praecantatio": 4, "machina": 2}
+    },
+    {
+      "items": ["thaumcraft:blockjar", "thaumcraft:itemessence"],
+      "aspects": {"vitreus": 4, "vacuos": 2}
+    },
+    {
+      "items": [
+        "thaumcraft:blockstone_device_alchemy_furnace",
+        "thaumcraft:blockmetaldevice_alembic"
+      ],
+      "aspects": {"metallum": 4, "fabrico": 4, "praecantatio": 4}
+    },
+    {
+      "items": [
+        "thaumcraft:blocktube",
+        "thaumcraft:blocktube_valve",
+        "thaumcraft:blocktube_buffer"
+      ],
+      "aspects": {"metallum": 2, "aqua": 2, "ordo": 2, "vacuos": 1}
+    },
+    {
+      "items": [
+        "thaumcraft:itemswordelemental",
+        "thaumcraft:itempickaxeelemental",
+        "thaumcraft:itemaxeelemental",
+        "thaumcraft:itemshovelelemental",
+        "thaumcraft:itemhoeelemental"
+      ],
+      "aspects": {"instrumentum": 8, "praecantatio": 8, "potentia": 6}
+    },
+    {
+      "items": ["thaumcraft:bootstraveller"],
+      "aspects": {"iter": 8, "volatus": 6, "pannus": 4}
+    },
+    {
       "items": [
         "thaumcraft:itemringrunic_lesser",
         "thaumcraft:itemringrunic",

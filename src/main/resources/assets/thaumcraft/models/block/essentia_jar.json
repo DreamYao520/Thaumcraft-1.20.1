@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/cube_bottom_top","render_type":"cutout","textures":{"top":"thaumcraft:block/jar_top","side":"thaumcraft:block/jar_side","bottom":"thaumcraft:block/jar_bottom"}}

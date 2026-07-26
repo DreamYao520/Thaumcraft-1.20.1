@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["AFO","FNF","WFE"],"key":{"A":{"item":"thaumcraft:itemshard_air"},"F":{"item":"thaumcraft:itemshard_fire"},"O":{"item":"thaumcraft:itemshard_order"},"W":{"item":"thaumcraft:itemshard_water"},"E":{"item":"thaumcraft:itemshard_earth"},"N":{"item":"minecraft:nether_star"}},"result":{"item":"thaumcraft:itemresource_primordialpearl"}}

@@ -154,3 +154,45 @@ authoritative current charge. A modern `runicChargeMax` key is synchronized to
 clients for the HUD but is recalculated from equipped items and is not trusted
 as gameplay input. Recharge and upgrade cooldown timestamps use namespaced
 player persistent-data keys.
+
+## Infusion devices and essentia
+
+The historical `blockStoneDevice` metadata values are explicit modern blocks:
+
+```text
+thaumcraft:blockstone_device_pedestal
+thaumcraft:blockstone_device_matrix
+thaumcraft:blockstone_device_pillar
+```
+
+Their block entities retain the recognizable `tilepedestal` and
+`tileinfusionmatrix` identities. A matrix saves its recipe resource location,
+remaining aspect list, selected pedestal positions, component index,
+instability, progress, and initiating player UUID. This allows an active craft
+to resume after a save/restart without duplicating already consumed inputs.
+
+The warded jar is `thaumcraft:blockjar` with block entity
+`thaumcraft:tilejarfillable`. It preserves the legacy single-aspect
+`Aspect`/`Amount` NBT shape and 64-unit capacity. Essentia phials preserve the
+same `Aspect` and `Amount` item keys.
+
+The Alchemical Furnace is the explicit block
+`thaumcraft:blockstone_device_alchemy_furnace` with block entity
+`thaumcraft:tilealchemyfurnace`. It retains `BurnTime`, `CurrentBurnTime`,
+`CookTime`, `Vis`, `speedBoost`, `Aspects`, and `Items`. Arcane Alembics use
+`thaumcraft:blockmetaldevice_alembic`/`thaumcraft:tilealembic`, retain
+`aspect`, `amount`, `maxAmount`, and `facing`, and preserve the original
+32-unit single-aspect capacity.
+
+The metadata variants of `blockTube` are explicit blocks:
+
+```text
+thaumcraft:blocktube
+thaumcraft:blocktube_valve
+thaumcraft:blocktube_buffer
+```
+
+Transport is a bounded server-side graph operation that moves one essentia
+unit per cadence. A powered valve closes its graph edge. Buffers retain the
+eight-unit capacity. The earlier direct Crucible-to-phial bridge has been
+removed now that the furnace, alembic, tube, and jar path is playable.

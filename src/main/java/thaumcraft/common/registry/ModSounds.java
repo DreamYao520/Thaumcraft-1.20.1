@@ -22,6 +22,14 @@ public final class ModSounds {
             sound("runicshieldeffect");
     public static final RegistryObject<SoundEvent> RUNIC_SHIELD_CHARGE =
             sound("runicshieldcharge");
+    public static final RegistryObject<SoundEvent> INFUSER =
+            sound("infuser");
+    public static final RegistryObject<SoundEvent> INFUSER_START =
+            sound("infuserstart");
+    public static final RegistryObject<SoundEvent> CRAFT_START =
+            sound("craftstart");
+    public static final RegistryObject<SoundEvent> CRAFT_FAIL =
+            sound("craftfail");
 
     private ModSounds() {
     }
