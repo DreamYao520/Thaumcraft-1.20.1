@@ -22,7 +22,11 @@ import thaumcraft.common.registry.ModSounds;
 import thaumcraft.common.registry.ModBlockEntities;
 import thaumcraft.common.registry.ModMenuTypes;
 import thaumcraft.common.registry.ModEntities;
+import thaumcraft.common.registry.ModFeatures;
 import thaumcraft.common.lib.events.RunicShieldEvents;
+import thaumcraft.common.world.MagicalForestRegion;
+import thaumcraft.common.world.TaintRegion;
+import terrablender.api.Regions;
 
 @Mod(Thaumcraft.MODID)
 public final class Thaumcraft {
@@ -39,6 +43,7 @@ public final class Thaumcraft {
         ModMenuTypes.register(modEventBus);
         ModEntities.register(modEventBus);
         ModSounds.register(modEventBus);
+        ModFeatures.register(modEventBus);
         ModCreativeTabs.register(modEventBus);
         modEventBus.addListener(this::commonSetup);
     }
@@ -47,6 +52,14 @@ public final class Thaumcraft {
         event.enqueueWork(() -> {
             ThaumcraftNetwork.registerPackets();
             RunicShieldEvents.registerCurios();
+            Regions.register(new MagicalForestRegion(
+                    new net.minecraft.resources.ResourceLocation(
+                            MODID, "magical_forest"),
+                    5));
+            Regions.register(new TaintRegion(
+                    new net.minecraft.resources.ResourceLocation(
+                            MODID, "taint"),
+                    2));
             DispenserBlock.registerBehavior(
                     ModItems.ALUMENTUM.get(),
                     new AbstractProjectileDispenseBehavior() {

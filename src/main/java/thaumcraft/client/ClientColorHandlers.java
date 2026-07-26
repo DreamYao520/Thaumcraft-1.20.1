@@ -56,6 +56,8 @@ public final class ClientColorHandlers {
                     ModBlocks.SHIMMERLEAF.get(), RenderType.cutout());
             ItemBlockRenderTypes.setRenderLayer(
                     ModBlocks.CINDERPEARL.get(), RenderType.cutout());
+            ItemBlockRenderTypes.setRenderLayer(
+                    ModBlocks.ELDRITCH_PORTAL.get(), RenderType.translucent());
             MenuScreens.register(
                     ModMenuTypes.ARCANE_WORKBENCH.get(),
                     ArcaneWorkbenchScreen::new);

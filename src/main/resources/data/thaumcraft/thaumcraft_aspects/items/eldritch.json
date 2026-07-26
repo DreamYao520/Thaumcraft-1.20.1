@@ -1,0 +1,16 @@
+{
+  "entries": [
+    {
+      "items": ["thaumcraft:blockeldritch_deco"],
+      "aspects": {"alienis": 8, "terra": 4, "tenebrae": 4}
+    },
+    {
+      "items": ["thaumcraft:blockeldritch_glyphed"],
+      "aspects": {"alienis": 10, "praecantatio": 6, "tenebrae": 6}
+    },
+    {
+      "items": ["thaumcraft:blockportaleldritch"],
+      "aspects": {"alienis": 16, "iter": 16, "vacuos": 12}
+    }
+  ]
+}

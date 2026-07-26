@@ -1,0 +1,22 @@
+{
+  "research": "OUTERLANDS",
+  "instability": 8,
+  "input": {"item": "minecraft:crying_obsidian"},
+  "components": [
+    {"item": "minecraft:obsidian"},
+    {"item": "thaumcraft:itemresource_voidseed"},
+    {"item": "minecraft:ender_eye"},
+    {"item": "thaumcraft:itemresource_primordialpearl"},
+    {"item": "minecraft:obsidian"},
+    {"item": "thaumcraft:itemresource_voidseed"},
+    {"item": "minecraft:ender_eye"},
+    {"item": "thaumcraft:itemresource_voidingot"}
+  ],
+  "aspects": {
+    "alienis": 48,
+    "iter": 64,
+    "praecantatio": 64,
+    "vacuos": 64
+  },
+  "result": {"item": "thaumcraft:blockportaleldritch"}
+}

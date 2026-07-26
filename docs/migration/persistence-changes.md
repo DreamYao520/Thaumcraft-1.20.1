@@ -221,3 +221,39 @@ metadata 6/7, and custom-plant metadata 0/1/2/3 respectively. Tree axis,
 leaf distance/persistence, and sapling growth stage are ordinary modern block
 states. Silverwood knot metadata 2 carried a node block entity and is not
 silently mapped to a normal log; it remains a separate future migration item.
+
+Until Pech trading is restored, matching Greatwood and Silverwood leaves have a
+5% independent sapling drop. This is an explicit temporary survival bridge:
+the historical leaf-self drop is retained and sapling growth still uses the
+shared configured tree feature.
+
+## Biomes, Eldritch blocks, and the Outer Lands
+
+The four historical biome registry paths are retained as data-driven biome
+keys:
+
+```text
+thaumcraft:biome_magical_forest
+thaumcraft:biome_taint
+thaumcraft:biome_eerie
+thaumcraft:biome_eldritch
+```
+
+The historical numeric dimension id `-42` cannot be represented in the modern
+registry model. Its stable replacement is the resource key
+`thaumcraft:outer_lands`; saves are stored under
+`dimensions/thaumcraft/outer_lands`. Portal return positions are stored on the
+player under `ThaumcraftOuterReturnPos`.
+
+The historical metadata-based `blockEldritch` family is split into explicit
+identities used by the current maze baseline:
+
+```text
+thaumcraft:blockeldritch_deco
+thaumcraft:blockeldritch_glyphed
+thaumcraft:blockportaleldritch
+```
+
+The portal is currently infusion-crafted after `OUTERLANDS` research. This is
+a documented progression bridge until the original obelisk, eldritch eye,
+keystone locks, and opening ritual are ported.

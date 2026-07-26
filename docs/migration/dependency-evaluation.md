@@ -5,6 +5,24 @@ infrastructure, without outsourcing Thaumcraft's defining gameplay.
 
 ## Adopted
 
+### TerraBlender 3.0.1.10
+
+Status: required dependency and active Overworld biome integration.
+
+Forge biome modifiers are retained for adding features to existing biomes, but
+they do not insert new biomes into Minecraft's multi-noise Overworld source.
+TerraBlender supplies that narrow integration layer. Thaumcraft still owns all
+biome definitions, generation features, spawn lists, colors, and weights.
+
+Implemented regions:
+
+- Magical Forest, weight 5, on humid inland temperate parameters;
+- Tainted Land, weight 2, on drier low-weirdness inland parameters.
+
+Eerie remains registered without a natural region because TC4 created it
+through aura-node effects rather than ordinary climate generation. Eldritch is
+reserved for the Outer Lands.
+
 ### Curios API 5.14.1
 
 Status: required dependency and active integration.
@@ -67,8 +85,6 @@ when porting golems, bosses, and animated equipment.
 - Architectury: the target is Forge-only; a cross-loader layer would add
   indirection without saving current work.
 - Cloth Config: ForgeConfigSpec is sufficient for the server/common settings.
-- TerraBlender: Forge biome modifiers and data packs should be attempted before
-  adding a world-generation dependency.
 - Legacy bundled CodeChicken helpers: the old rendering pipeline is not a
   compatible shortcut on 1.20.1 and should not be carried forward wholesale.
 

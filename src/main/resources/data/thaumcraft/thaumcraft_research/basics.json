@@ -196,6 +196,18 @@
       "category": "ARTIFICE",
       "icon": "thaumcraft:itemgirdlerunic_kinetic",
       "parents": ["RUNICARMOR"]
+    },
+    {
+      "key": "OUTERLANDS",
+      "category": "ELDRITCH",
+      "icon": "thaumcraft:blockportaleldritch",
+      "parents": ["INFUSION"]
+    },
+    {
+      "key": "ENTEROUTER",
+      "category": "ELDRITCH",
+      "icon": "thaumcraft:blockeldritch_glyphed",
+      "parents": ["OUTERLANDS"]
     }
   ]
 }
