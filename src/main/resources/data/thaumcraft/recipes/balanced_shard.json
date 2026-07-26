@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {"item": "thaumcraft:itemshard_air"},
+    {"item": "thaumcraft:itemshard_fire"},
+    {"item": "thaumcraft:itemshard_water"},
+    {"item": "thaumcraft:itemshard_earth"},
+    {"item": "thaumcraft:itemshard_order"},
+    {"item": "thaumcraft:itemshard_entropy"}
+  ],
+  "result": {"item": "thaumcraft:itemshard_balance"}
+}

@@ -1,0 +1,9 @@
+{
+  "grid": [
+    {"item":"thaumcraft:itemshard_water"},{"item":"minecraft:quartz"},{"item":"thaumcraft:itemshard_water"},
+    {"item":"minecraft:quartz"},{"item":"minecraft:diamond"},{"item":"minecraft:quartz"},
+    {"item":"thaumcraft:itemshard_water"},{"item":"minecraft:quartz"},{"item":"thaumcraft:itemshard_water"}
+  ],
+  "result":{"item":"thaumcraft:focusfrost"},
+  "vis":{"aqua":10,"ordo":10,"perditio":10}
+}

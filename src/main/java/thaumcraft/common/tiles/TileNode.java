@@ -77,6 +77,17 @@ public final class TileNode extends BlockEntity {
         }
     }
 
+    public int drainVis(Aspect aspect, int requested) {
+        int index = Aspect.getPrimalAspects().indexOf(aspect);
+        if (index < 0 || requested <= 0) return 0;
+        int drained = Math.min(requested, vis[index]);
+        if (drained > 0) {
+            vis[index] -= drained;
+            setChanged();
+        }
+        return drained;
+    }
+
     public static void serverTick(
             Level level, BlockPos pos, BlockState state, TileNode node) {
         if (!(level instanceof ServerLevel serverLevel)) {

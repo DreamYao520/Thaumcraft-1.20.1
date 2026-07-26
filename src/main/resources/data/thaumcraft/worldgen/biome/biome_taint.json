@@ -45,9 +45,13 @@
     "creature": [],
     "misc": [],
     "monster": [
-      {"type": "minecraft:spider", "maxCount": 4, "minCount": 2, "weight": 80},
-      {"type": "minecraft:zombie", "maxCount": 4, "minCount": 2, "weight": 80},
-      {"type": "minecraft:slime", "maxCount": 4, "minCount": 1, "weight": 100},
+      {"type": "thaumcraft:taintspider", "maxCount": 4, "minCount": 1, "weight": 80},
+      {"type": "thaumcraft:taintedcreeper", "maxCount": 2, "minCount": 1, "weight": 45},
+      {"type": "thaumcraft:thaumslime", "maxCount": 3, "minCount": 1, "weight": 70},
+      {"type": "thaumcraft:taintedcow", "maxCount": 3, "minCount": 1, "weight": 20},
+      {"type": "thaumcraft:taintedpig", "maxCount": 3, "minCount": 1, "weight": 20},
+      {"type": "thaumcraft:taintedsheep", "maxCount": 3, "minCount": 1, "weight": 20},
+      {"type": "thaumcraft:taintedchicken", "maxCount": 4, "minCount": 1, "weight": 20},
       {"type": "minecraft:enderman", "maxCount": 4, "minCount": 1, "weight": 20},
       {"type": "minecraft:witch", "maxCount": 1, "minCount": 1, "weight": 20}
     ],

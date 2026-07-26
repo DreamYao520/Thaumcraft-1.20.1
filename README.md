@@ -22,8 +22,12 @@ Available now:
 - rare Greatwood and Silverwood generation, growable saplings, glowing magical
   leaves, forest Shimmerleaf patches, desert Cinderpearl patches, magical
   planks, legacy plant conversion recipes, and scan aspects for the full set
-- data-driven aspect assignments for 163 items and 57 vanilla entity types
+- data-driven aspect assignments for 215 items and 66 entity types
 - iron-capped wooden wands with persistent primal Vis storage
+- eight installable Vis-powered wand foci: Fire, Frost, Shock, Excavation,
+  Equal Trade, Warding, Portable Hole, and Primal
+- persistent player-owned warded blocks, timed/restoring portable holes,
+  a primal projectile, and an eighteen-slot Focus Pouch
 - regenerating aura-node block entities generated in the Overworld
 - a persistent Arcane Workbench inventory, wand slot, original GUI, and
   server-authoritative data-driven Vis recipes
@@ -56,6 +60,10 @@ Available now:
 - the five elemental tools with high-tier legacy stats and functional magnetic,
   fiery, sweeping, area-flattening, and area-tilling abilities, plus speed and
   jump enhancing Boots of the Traveller
+- the complete self-repairing Void Metal tool and armour sets, including their
+  original Wither-on-hit behavior and a survival-accessible Void Seed/metal loop
+- Curios-backed Vis Amulets that drain nearby nodes and charge held wands, plus
+  wearable Goggles of Revealing
 - a craftable Research Table for spending discovered aspect points to synthesize
   all compound aspects through their original component pairs
 - craftable Thaumometer with the original charge time, sounds, block/dropped
@@ -67,6 +75,10 @@ Available now:
   66 sound events, and 22 converted language packs
 - naturally generated Magical Forest and Tainted Land biomes, with the Eerie
   biome registered for later aura-node conversion
+- Wisp, Thaumic Slime, Taint Spider, Tainted Creeper, four tainted farm
+  animals, biome spawning, drops, and Flux Goo slime generation
+- all eight basic golem materials with legacy stats, ownership persistence,
+  following, item gathering, defence, dismantling, recipes, and original art
 - the Outer Lands dimension with an Eldritch biome, persistent maze-like
   corridors, an animated portal, and return travel
 
@@ -125,11 +137,12 @@ Output jars are written to `build/libs/`.
 
 See [docs/migration/1.20.1-roadmap.md](docs/migration/1.20.1-roadmap.md).
 
-The current milestone represents roughly 60% of the selected core playable
-loops, not 60% of every historical TC4 registry entry. Major remaining systems
-include wand foci and upgrades, the full research tree, the remaining
-historical recipe catalog, Silverwood node knots, golems, Thaumcraft creatures,
-the full Outer Lands dungeon/guardian progression, advanced block entities,
+The current estimate is roughly 52% of whole-mod functional coverage and 76%
+of the selected core playable loops. This is not a claim that 52% of every
+historical registry entry is present. Major remaining systems include focus
+upgrades and the focal manipulator, the full research tree and recipe catalog,
+Silverwood node knots, golem cores/markers/upgrades, remaining creatures and
+bosses, the full Outer Lands dungeon/guardian progression, advanced devices,
 and the original rendering and particle systems.
 
 ## License and attribution

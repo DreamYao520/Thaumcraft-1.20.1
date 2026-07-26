@@ -29,6 +29,15 @@ import thaumcraft.common.items.baubles.RunicBaubleItem.Upgrade;
 import thaumcraft.common.items.ItemEssence;
 import thaumcraft.common.items.ElementalTools;
 import thaumcraft.common.items.TravellerBootsItem;
+import thaumcraft.common.items.wands.ItemFocus;
+import thaumcraft.common.items.wands.ItemFocus.Kind;
+import thaumcraft.common.items.ItemWispEssence;
+import thaumcraft.common.items.VoidEquipment;
+import thaumcraft.common.items.wands.ItemFocusPouch;
+import thaumcraft.common.items.baubles.VisAmuletItem;
+import thaumcraft.common.items.GogglesItem;
+import thaumcraft.common.items.golems.GolemMaterial;
+import thaumcraft.common.items.golems.ItemGolemPlacer;
 
 public final class ModItems {
     public static final DeferredRegister<Item> ITEMS =
@@ -44,6 +53,44 @@ public final class ModItems {
     public static final RegistryObject<ItemWandCasting> WAND =
             ITEMS.register("itemwandcasting",
                     () -> new ItemWandCasting(new Item.Properties()));
+    public static final RegistryObject<ItemFocus> FOCUS_FIRE =
+            focus("focusfire", Kind.FIRE);
+    public static final RegistryObject<ItemFocus> FOCUS_FROST =
+            focus("focusfrost", Kind.FROST);
+    public static final RegistryObject<ItemFocus> FOCUS_SHOCK =
+            focus("focusshock", Kind.SHOCK);
+    public static final RegistryObject<ItemFocus> FOCUS_EXCAVATION =
+            focus("focusexcavation", Kind.EXCAVATION);
+    public static final RegistryObject<ItemFocus> FOCUS_TRADE =
+            focus("focustrade", Kind.TRADE);
+    public static final RegistryObject<ItemFocus> FOCUS_WARDING =
+            focus("focuswarding", Kind.WARDING);
+    public static final RegistryObject<ItemFocus> FOCUS_PORTABLE_HOLE =
+            focus("focusportablehole", Kind.PORTABLE_HOLE);
+    public static final RegistryObject<ItemFocus> FOCUS_PRIMAL =
+            focus("focusprimal", Kind.PRIMAL);
+    public static final RegistryObject<ItemFocusPouch> FOCUS_POUCH =
+            ITEMS.register("itemfocuspouch", ItemFocusPouch::new);
+    public static final RegistryObject<VisAmuletItem> VIS_AMULET =
+            ITEMS.register("itemamuletvis", VisAmuletItem::new);
+    public static final RegistryObject<GogglesItem> GOGGLES =
+            ITEMS.register("itemgoggles", GogglesItem::new);
+    public static final RegistryObject<ItemGolemPlacer> GOLEM_STRAW =
+            golem("itemgolemplacer", GolemMaterial.STRAW);
+    public static final RegistryObject<ItemGolemPlacer> GOLEM_WOOD =
+            golem("itemgolemplacer_wood", GolemMaterial.WOOD);
+    public static final RegistryObject<ItemGolemPlacer> GOLEM_TALLOW =
+            golem("itemgolemplacer_tallow", GolemMaterial.TALLOW);
+    public static final RegistryObject<ItemGolemPlacer> GOLEM_CLAY =
+            golem("itemgolemplacer_clay", GolemMaterial.CLAY);
+    public static final RegistryObject<ItemGolemPlacer> GOLEM_FLESH =
+            golem("itemgolemplacer_flesh", GolemMaterial.FLESH);
+    public static final RegistryObject<ItemGolemPlacer> GOLEM_STONE =
+            golem("itemgolemplacer_stone", GolemMaterial.STONE);
+    public static final RegistryObject<ItemGolemPlacer> GOLEM_IRON =
+            golem("itemgolemplacer_iron", GolemMaterial.IRON);
+    public static final RegistryObject<ItemGolemPlacer> GOLEM_THAUMIUM =
+            golem("itemgolemplacer_thaumium", GolemMaterial.THAUMIUM);
     public static final RegistryObject<AlumentumItem> ALUMENTUM =
             ITEMS.register("itemresource_alumentum",
                     () -> new AlumentumItem(new Item.Properties()));
@@ -169,8 +216,35 @@ public final class ModItems {
             resource("itemresource_dust");
     public static final RegistryObject<Item> PRIMAL_CHARM =
             resource("itemresource_charm");
+    public static final RegistryObject<Item> BALANCED_SHARD =
+            resource("itemshard_balance");
+    public static final RegistryObject<ItemWispEssence> WISP_ESSENCE =
+            ITEMS.register("itemwispessence", ItemWispEssence::new);
     public static final RegistryObject<Item> VOID_INGOT =
             resource("itemresource_voidingot");
+    public static final RegistryObject<VoidEquipment.Sword> VOID_SWORD =
+            ITEMS.register("itemswordvoid", VoidEquipment.Sword::new);
+    public static final RegistryObject<VoidEquipment.Pickaxe> VOID_PICKAXE =
+            ITEMS.register("itempickvoid", VoidEquipment.Pickaxe::new);
+    public static final RegistryObject<VoidEquipment.Axe> VOID_AXE =
+            ITEMS.register("itemaxevoid", VoidEquipment.Axe::new);
+    public static final RegistryObject<VoidEquipment.Shovel> VOID_SHOVEL =
+            ITEMS.register("itemshovelvoid", VoidEquipment.Shovel::new);
+    public static final RegistryObject<VoidEquipment.Hoe> VOID_HOE =
+            ITEMS.register("itemhoevoid", VoidEquipment.Hoe::new);
+    public static final RegistryObject<VoidEquipment.Armor> VOID_HELMET =
+            ITEMS.register("itemhelmetvoid",
+                    () -> new VoidEquipment.Armor(ArmorItem.Type.HELMET));
+    public static final RegistryObject<VoidEquipment.Armor> VOID_CHESTPLATE =
+            ITEMS.register("itemchestplatevoid",
+                    () -> new VoidEquipment.Armor(
+                            ArmorItem.Type.CHESTPLATE));
+    public static final RegistryObject<VoidEquipment.Armor> VOID_LEGGINGS =
+            ITEMS.register("itemleggingsvoid",
+                    () -> new VoidEquipment.Armor(ArmorItem.Type.LEGGINGS));
+    public static final RegistryObject<VoidEquipment.Armor> VOID_BOOTS =
+            ITEMS.register("itembootsvoid",
+                    () -> new VoidEquipment.Armor(ArmorItem.Type.BOOTS));
     public static final RegistryObject<Item> VOID_SEED =
             resource("itemresource_voidseed");
     public static final RegistryObject<Item> GOLD_COIN =
@@ -235,6 +309,31 @@ public final class ModItems {
     private static RegistryObject<Item> taintedResource(String name) {
         return ITEMS.register(
                 name, () -> new TaintedResourceItem(new Item.Properties()));
+    }
+
+    private static RegistryObject<ItemFocus> focus(
+            String name, Kind kind) {
+        return ITEMS.register(name, () -> new ItemFocus(kind));
+    }
+
+    private static RegistryObject<ItemGolemPlacer> golem(
+            String name, GolemMaterial material) {
+        return ITEMS.register(
+                name, () -> new ItemGolemPlacer(material));
+    }
+
+    public static RegistryObject<ItemGolemPlacer> golemPlacer(
+            GolemMaterial material) {
+        return switch (material) {
+            case STRAW -> GOLEM_STRAW;
+            case WOOD -> GOLEM_WOOD;
+            case TALLOW -> GOLEM_TALLOW;
+            case CLAY -> GOLEM_CLAY;
+            case FLESH -> GOLEM_FLESH;
+            case STONE -> GOLEM_STONE;
+            case IRON -> GOLEM_IRON;
+            case THAUMIUM -> GOLEM_THAUMIUM;
+        };
     }
 
     private static RegistryObject<RunicBaubleItem> runicBauble(

@@ -1,0 +1,9 @@
+{
+  "grid": [
+    {"item":"thaumcraft:itemshard_earth"},{"item":"minecraft:quartz"},{"item":"thaumcraft:itemshard_earth"},
+    {"item":"minecraft:quartz"},{"item":"minecraft:emerald"},{"item":"minecraft:quartz"},
+    {"item":"thaumcraft:itemshard_earth"},{"item":"minecraft:quartz"},{"item":"thaumcraft:itemshard_earth"}
+  ],
+  "result":{"item":"thaumcraft:focusexcavation"},
+  "vis":{"terra":20,"perditio":5,"ordo":5}
+}

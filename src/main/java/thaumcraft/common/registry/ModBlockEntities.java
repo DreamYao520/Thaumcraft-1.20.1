@@ -15,6 +15,7 @@ import thaumcraft.common.tiles.TileEssentiaJar;
 import thaumcraft.common.tiles.TileAlchemyFurnace;
 import thaumcraft.common.tiles.TileAlembic;
 import thaumcraft.common.tiles.TileEssentiaBuffer;
+import thaumcraft.common.tiles.TilePortableHole;
 
 public final class ModBlockEntities {
     public static final DeferredRegister<BlockEntityType<?>> BLOCK_ENTITIES =
@@ -69,6 +70,11 @@ public final class ModBlockEntities {
                     () -> BlockEntityType.Builder.of(
                             TileEssentiaBuffer::new, ModBlocks.ESSENTIA_BUFFER.get())
                             .build(null));
+    public static final RegistryObject<BlockEntityType<TilePortableHole>>
+            PORTABLE_HOLE = BLOCK_ENTITIES.register("tilehole",
+                    () -> BlockEntityType.Builder.of(
+                            TilePortableHole::new,
+                            ModBlocks.PORTABLE_HOLE.get()).build(null));
 
     private ModBlockEntities() {
     }

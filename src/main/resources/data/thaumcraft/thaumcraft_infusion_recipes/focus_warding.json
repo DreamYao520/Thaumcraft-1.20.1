@@ -1,0 +1,13 @@
+{
+  "research":"FOCUSWARDING",
+  "instability":4,
+  "input":{"item":"minecraft:nether_star"},
+  "components":[
+    {"item":"thaumcraft:itemresource_quicksilver"},{"item":"thaumcraft:itemshard_earth"},
+    {"item":"minecraft:quartz"},{"item":"thaumcraft:itemshard_order"},
+    {"item":"thaumcraft:itemresource_quicksilver"},{"item":"thaumcraft:itemshard_earth"},
+    {"item":"minecraft:quartz"},{"item":"thaumcraft:itemshard_order"}
+  ],
+  "aspects":{"terra":25,"tutamen":25,"ordo":25,"cognitio":10},
+  "result":{"item":"thaumcraft:focuswarding"}
+}

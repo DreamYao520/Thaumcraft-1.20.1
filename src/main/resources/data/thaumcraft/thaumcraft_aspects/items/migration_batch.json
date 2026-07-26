@@ -1,0 +1,39 @@
+{
+  "entries": [
+    {"items":["thaumcraft:focusfire"],"aspects":{"ignis":8,"praecantatio":4}},
+    {"items":["thaumcraft:focusfrost"],"aspects":{"gelum":8,"praecantatio":4}},
+    {"items":["thaumcraft:focusshock"],"aspects":{"aer":8,"potentia":5,"praecantatio":4}},
+    {"items":["thaumcraft:focusexcavation"],"aspects":{"perfodio":8,"praecantatio":4}},
+    {"items":["thaumcraft:focustrade"],"aspects":{"permutatio":8,"praecantatio":4}},
+    {"items":["thaumcraft:focuswarding"],"aspects":{"tutamen":8,"praecantatio":4}},
+    {"items":["thaumcraft:focusportablehole"],"aspects":{"vacuos":8,"iter":5,"praecantatio":4}},
+    {"items":["thaumcraft:focusprimal"],"aspects":{"auram":10,"praecantatio":10}},
+    {"items":["thaumcraft:itemfocuspouch"],"aspects":{"pannus":4,"vacuos":6}},
+    {"items":["thaumcraft:itemamuletvis"],"aspects":{"auram":12,"praecantatio":8}},
+    {"items":["thaumcraft:itemgoggles"],"aspects":{"sensus":8,"praecantatio":5}},
+    {
+      "items":[
+        "thaumcraft:itemswordvoid","thaumcraft:itempickvoid",
+        "thaumcraft:itemaxevoid","thaumcraft:itemshovelvoid",
+        "thaumcraft:itemhoevoid"
+      ],
+      "aspects":{"metallum":8,"vacuos":3,"instrumentum":5}
+    },
+    {
+      "items":[
+        "thaumcraft:itemhelmetvoid","thaumcraft:itemchestplatevoid",
+        "thaumcraft:itemleggingsvoid","thaumcraft:itembootsvoid"
+      ],
+      "aspects":{"metallum":10,"vacuos":3,"tutamen":6}
+    },
+    {
+      "items":[
+        "thaumcraft:itemgolemplacer","thaumcraft:itemgolemplacer_wood",
+        "thaumcraft:itemgolemplacer_tallow","thaumcraft:itemgolemplacer_clay",
+        "thaumcraft:itemgolemplacer_flesh","thaumcraft:itemgolemplacer_stone",
+        "thaumcraft:itemgolemplacer_iron","thaumcraft:itemgolemplacer_thaumium"
+      ],
+      "aspects":{"humanus":4,"motus":4,"spiritus":4}
+    }
+  ]
+}

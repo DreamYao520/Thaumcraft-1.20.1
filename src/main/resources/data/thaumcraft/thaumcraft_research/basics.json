@@ -208,6 +208,126 @@
       "category": "ELDRITCH",
       "icon": "thaumcraft:blockeldritch_glyphed",
       "parents": ["OUTERLANDS"]
+    },
+    {
+      "key": "FOCUSFIRE",
+      "category": "THAUMATURGY",
+      "icon": "thaumcraft:focusfire",
+      "parents": ["WAND", "ARCANE_WORKBENCH"]
+    },
+    {
+      "key": "FOCUSFROST",
+      "category": "THAUMATURGY",
+      "icon": "thaumcraft:focusfrost",
+      "parents": ["FOCUSFIRE"]
+    },
+    {
+      "key": "FOCUSSHOCK",
+      "category": "THAUMATURGY",
+      "icon": "thaumcraft:focusshock",
+      "parents": ["FOCUSFIRE"]
+    },
+    {
+      "key": "FOCUSEXCAVATION",
+      "category": "THAUMATURGY",
+      "icon": "thaumcraft:focusexcavation",
+      "parents": ["WAND", "ARCANE_WORKBENCH"]
+    },
+    {
+      "key": "FOCUSTRADE",
+      "category": "THAUMATURGY",
+      "icon": "thaumcraft:focustrade",
+      "parents": ["FOCUSEXCAVATION"]
+    },
+    {
+      "key": "FOCUSWARDING",
+      "category": "THAUMATURGY",
+      "icon": "thaumcraft:focuswarding",
+      "parents": ["FOCUSEXCAVATION", "INFUSION"]
+    },
+    {
+      "key": "FOCUSPORTABLEHOLE",
+      "category": "THAUMATURGY",
+      "icon": "thaumcraft:focusportablehole",
+      "parents": ["FOCUSTRADE", "INFUSION"]
+    },
+    {
+      "key": "FOCUSPRIMAL",
+      "category": "ELDRITCH",
+      "icon": "thaumcraft:focusprimal",
+      "parents": ["OUTERLANDS", "FOCUSSHOCK"]
+    },
+    {
+      "key": "FOCUSPOUCH",
+      "category": "THAUMATURGY",
+      "icon": "thaumcraft:itemfocuspouch",
+      "parents": ["FOCUSFIRE", "FOCUSEXCAVATION"]
+    },
+    {
+      "key": "VOIDMETAL",
+      "category": "ELDRITCH",
+      "icon": "thaumcraft:itemresource_voidingot",
+      "parents": ["OUTERLANDS"]
+    },
+    {
+      "key": "VISAMULET",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:itemamuletvis",
+      "parents": ["INFUSION", "AURA_NODES"]
+    },
+    {
+      "key": "GOGGLES",
+      "category": "ARTIFICE",
+      "icon": "thaumcraft:itemgoggles",
+      "parents": ["THAUMOMETER", "ARCANE_WORKBENCH"]
+    },
+    {
+      "key": "GOLEMSTRAW",
+      "category": "GOLEMANCY",
+      "icon": "thaumcraft:itemgolemplacer",
+      "parents": ["CRUCIBLE"]
+    },
+    {
+      "key": "GOLEMWOOD",
+      "category": "GOLEMANCY",
+      "icon": "thaumcraft:itemgolemplacer_wood",
+      "parents": ["GOLEMSTRAW"]
+    },
+    {
+      "key": "GOLEMTALLOW",
+      "category": "GOLEMANCY",
+      "icon": "thaumcraft:itemgolemplacer_tallow",
+      "parents": ["GOLEMWOOD"]
+    },
+    {
+      "key": "GOLEMCLAY",
+      "category": "GOLEMANCY",
+      "icon": "thaumcraft:itemgolemplacer_clay",
+      "parents": ["GOLEMWOOD"]
+    },
+    {
+      "key": "GOLEMFLESH",
+      "category": "GOLEMANCY",
+      "icon": "thaumcraft:itemgolemplacer_flesh",
+      "parents": ["GOLEMTALLOW"]
+    },
+    {
+      "key": "GOLEMSTONE",
+      "category": "GOLEMANCY",
+      "icon": "thaumcraft:itemgolemplacer_stone",
+      "parents": ["GOLEMCLAY"]
+    },
+    {
+      "key": "GOLEMIRON",
+      "category": "GOLEMANCY",
+      "icon": "thaumcraft:itemgolemplacer_iron",
+      "parents": ["GOLEMSTONE"]
+    },
+    {
+      "key": "GOLEMTHAUMIUM",
+      "category": "GOLEMANCY",
+      "icon": "thaumcraft:itemgolemplacer_thaumium",
+      "parents": ["GOLEMIRON", "THAUMIUM"]
     }
   ]
 }
