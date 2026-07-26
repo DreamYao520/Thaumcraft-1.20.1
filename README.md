@@ -65,6 +65,10 @@ Available now:
   research progress
 - the authorized legacy visual/audio baseline: 990 textures, 111 sound files,
   66 sound events, and 22 converted language packs
+- naturally generated Magical Forest and Tainted Land biomes, with the Eerie
+  biome registered for later aura-node conversion
+- the Outer Lands dimension with an Eldritch biome, persistent maze-like
+  corridors, an animated portal, and return travel
 
 The migrated asset bank preserves original art and audio needed by later
 systems. An asset being present does not mean its associated block, creature,
@@ -94,8 +98,12 @@ Gameplay loop:
     recipe components symmetrically on outer
     pedestals, and use a wand on the matrix twice to activate and begin.
 12. Explore new chunks for Greatwood, Silverwood, Shimmerleaf, and
-    Cinderpearl; grow both magical trees and process their plants and wood.
-13. Open the Thaumonomicon to review discovered aspects and research.
+    Cinderpearl. Magical Forests contain denser Greatwood and Silverwood
+    growth; both leaf types can yield their matching sapling.
+13. Complete Outer Lands research after Infusion, infuse an Eldritch Portal,
+    place it, and walk through it to explore the persistent maze dimension.
+    Walk through the arrival portal to return to the saved Overworld position.
+14. Open the Thaumonomicon to review discovered aspects and research.
 
 ## Build
 
@@ -120,9 +128,9 @@ See [docs/migration/1.20.1-roadmap.md](docs/migration/1.20.1-roadmap.md).
 The current milestone represents roughly 60% of the selected core playable
 loops, not 60% of every historical TC4 registry entry. Major remaining systems
 include wand foci and upgrades, the full research tree, the remaining
-historical recipe catalog, the Magical Forest biome, Silverwood node knots,
-golems, Thaumcraft creatures, advanced block entities, Outer Lands, and the
-original rendering and particle systems.
+historical recipe catalog, Silverwood node knots, golems, Thaumcraft creatures,
+the full Outer Lands dungeon/guardian progression, advanced block entities,
+and the original rendering and particle systems.
 
 ## License and attribution
 

@@ -104,6 +104,9 @@ public final class ModCreativeTabs {
                         output.accept(ModBlocks.SILVERWOOD_SAPLING.get());
                         output.accept(ModBlocks.SHIMMERLEAF.get());
                         output.accept(ModBlocks.CINDERPEARL.get());
+                        output.accept(ModBlocks.ELDRITCH_STONE.get());
+                        output.accept(ModBlocks.ELDRITCH_GLYPH.get());
+                        output.accept(ModBlocks.ELDRITCH_PORTAL.get());
                     })
                     .build());
 

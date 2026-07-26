@@ -1685,5 +1685,17 @@
     "block.thaumcraft.blockcustomplant_greatwood_sapling": "Greatwood Sapling",
     "block.thaumcraft.blockcustomplant_silverwood_sapling": "Silverwood Sapling",
     "block.thaumcraft.blockcustomplant_shimmerleaf": "Shimmerleaf",
-    "block.thaumcraft.blockcustomplant_cinderpearl": "Cinderpearl"
+    "block.thaumcraft.blockcustomplant_cinderpearl": "Cinderpearl",
+    "block.thaumcraft.blockeldritch_deco": "Eldritch Stone",
+    "block.thaumcraft.blockeldritch_glyphed": "Glyphed Stone",
+    "block.thaumcraft.blockportaleldritch": "Eldritch Portal",
+    "biome.thaumcraft.biome_magical_forest": "Magical Forest",
+    "biome.thaumcraft.biome_taint": "Tainted Land",
+    "biome.thaumcraft.biome_eerie": "Eerie",
+    "biome.thaumcraft.biome_eldritch": "Eldritch",
+    "tc.research_name.OUTERLANDS": "The Outer Lands",
+    "tc.research_name.ENTEROUTER": "Through the Ancient Gate",
+    "message.thaumcraft.outer_lands_unavailable": "The Outer Lands cannot be reached",
+    "message.thaumcraft.enter_outer_lands": "You step into the Outer Lands",
+    "message.thaumcraft.leave_outer_lands": "You return from the Outer Lands"
 }

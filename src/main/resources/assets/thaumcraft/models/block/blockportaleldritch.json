@@ -1,0 +1,5 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "render_type": "translucent",
+  "textures": {"all": "thaumcraft:block/eldritch_portal"}
+}

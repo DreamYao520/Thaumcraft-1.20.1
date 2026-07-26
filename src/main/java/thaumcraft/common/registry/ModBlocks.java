@@ -29,6 +29,7 @@ import thaumcraft.common.blocks.BlockAlembic;
 import thaumcraft.common.blocks.BlockEssentiaValve;
 import thaumcraft.common.blocks.BlockEssentiaBuffer;
 import thaumcraft.common.blocks.MagicalPlantBlock;
+import thaumcraft.common.blocks.BlockEldritchPortal;
 import thaumcraft.common.world.MagicalTreeGrower;
 
 public final class ModBlocks {
@@ -184,6 +185,23 @@ public final class ModBlocks {
                             MagicalPlantBlock.Kind.CINDERPEARL,
                             Block.Properties.copy(Blocks.DEAD_BUSH)
                                     .lightLevel(state -> 8)));
+    public static final RegistryObject<Block> ELDRITCH_STONE =
+            registerWithItem("blockeldritch_deco",
+                    () -> new Block(Block.Properties.copy(Blocks.DEEPSLATE_TILES)
+                            .strength(15.0F, 1200.0F)
+                            .lightLevel(state -> 5)));
+    public static final RegistryObject<Block> ELDRITCH_GLYPH =
+            registerWithItem("blockeldritch_glyphed",
+                    () -> new Block(Block.Properties.copy(Blocks.DEEPSLATE_TILES)
+                            .strength(2.0F, 30.0F)
+                            .lightLevel(state -> 12)));
+    public static final RegistryObject<BlockEldritchPortal> ELDRITCH_PORTAL =
+            registerWithItem("blockportaleldritch",
+                    () -> new BlockEldritchPortal(Block.Properties.of()
+                            .noCollission()
+                            .noOcclusion()
+                            .lightLevel(state -> 15)
+                            .strength(-1.0F, 3600000.0F)));
 
     private ModBlocks() {
     }

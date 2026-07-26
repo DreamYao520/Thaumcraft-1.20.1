@@ -1,1 +1,18 @@
-{"type":"minecraft:block","pools":[{"rolls":1,"entries":[{"type":"minecraft:item","name":"thaumcraft:blockmagical_leaves_silverwood"}],"conditions":[{"condition":"minecraft:survives_explosion"}]}]}
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [{"type": "minecraft:item", "name": "thaumcraft:blockmagical_leaves_silverwood"}],
+      "conditions": [{"condition": "minecraft:survives_explosion"}]
+    },
+    {
+      "rolls": 1,
+      "entries": [{"type": "minecraft:item", "name": "thaumcraft:blockcustomplant_silverwood_sapling"}],
+      "conditions": [
+        {"condition": "minecraft:survives_explosion"},
+        {"condition": "minecraft:random_chance", "chance": 0.05}
+      ]
+    }
+  ]
+}

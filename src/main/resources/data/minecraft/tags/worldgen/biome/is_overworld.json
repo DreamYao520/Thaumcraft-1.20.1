@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "thaumcraft:biome_magical_forest",
+    "thaumcraft:biome_taint",
+    "thaumcraft:biome_eerie"
+  ]
+}
