@@ -17,6 +17,8 @@ import thaumcraft.common.registry.ModBlocks;
 import thaumcraft.common.config.ThaumcraftConfig;
 import thaumcraft.common.world.ModBiomes;
 import thaumcraft.common.world.TaintSpread;
+import thaumcraft.common.entities.monster.EntityThaumicSlime;
+import thaumcraft.common.registry.ModEntities;
 
 public final class BlockFluxGoo extends AbstractFluxBlock {
     private static final VoxelShape SHAPE = box(0, 0, 0, 16, 3, 16);
@@ -48,15 +50,23 @@ public final class BlockFluxGoo extends AbstractFluxBlock {
             BlockPos pos, RandomSource random) {
         int concentration = state.getValue(LEVEL);
         BlockPos above = pos.above();
-        if (ThaumcraftConfig.TAINT_FROM_FLUX.get()
-                && concentration >= 6 && level.isEmptyBlock(above)
-                && random.nextInt(50) == 0) {
-            TaintSpread.setBiome(level, pos, ModBiomes.TAINT);
-            level.setBlock(pos,
-                    ModBlocks.TAINT_FIBRES.get().defaultBlockState(), 3);
-            return;
-        }
-        if (random.nextInt(30) == 0) {
+        if (concentration >= 2 && concentration < 6
+                && level.isEmptyBlock(above)
+                && random.nextInt(25) == 0) {
+            level.removeBlock(pos, false);
+            spawnThaumicSlime(level, pos, 1);
+        } else if (concentration >= 6 && level.isEmptyBlock(above)) {
+            if (random.nextInt(25) == 0) {
+                level.removeBlock(pos, false);
+                spawnThaumicSlime(level, pos, 2);
+            } else if (ThaumcraftConfig.TAINT_FROM_FLUX.get()
+                    && random.nextInt(50) == 0) {
+                TaintSpread.setBiome(level, pos, ModBiomes.TAINT);
+                level.setBlock(pos,
+                        ModBlocks.TAINT_FIBRES.get()
+                                .defaultBlockState(), 3);
+            }
+        } else if (random.nextInt(30) == 0) {
             if (concentration == 0) {
                 level.removeBlock(pos, false);
             } else {
@@ -68,5 +78,24 @@ public final class BlockFluxGoo extends AbstractFluxBlock {
                 }
             }
         }
+    }
+
+    private static void spawnThaumicSlime(
+            ServerLevel level, BlockPos pos, int size) {
+        EntityThaumicSlime slime =
+                ModEntities.THAUMIC_SLIME.get().create(level);
+        if (slime == null) {
+            return;
+        }
+        slime.setSize(size, true);
+        slime.moveTo(
+                pos.getX() + 0.5D, pos.getY(),
+                pos.getZ() + 0.5D, 0.0F, 0.0F);
+        level.addFreshEntity(slime);
+        level.playSound(
+                null, pos,
+                net.minecraft.sounds.SoundEvents.SLIME_SQUISH,
+                net.minecraft.sounds.SoundSource.HOSTILE,
+                1.0F, 1.0F);
     }
 }

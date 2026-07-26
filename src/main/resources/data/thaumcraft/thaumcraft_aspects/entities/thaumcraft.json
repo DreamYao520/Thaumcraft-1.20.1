@@ -1,0 +1,13 @@
+{
+  "entries": [
+    {"entity":"thaumcraft:wisp","aspects":{"auram":6,"volatus":3}},
+    {"entity":"thaumcraft:thaumslime","aspects":{"limus":4,"praecantatio":3}},
+    {"entity":"thaumcraft:taintspider","aspects":{"vitium":5,"bestia":3}},
+    {"entity":"thaumcraft:taintedcreeper","aspects":{"vitium":5,"ignis":2}},
+    {"entity":"thaumcraft:taintedcow","aspects":{"vitium":5,"bestia":3}},
+    {"entity":"thaumcraft:taintedpig","aspects":{"vitium":5,"bestia":2}},
+    {"entity":"thaumcraft:taintedsheep","aspects":{"vitium":5,"bestia":2}},
+    {"entity":"thaumcraft:taintedchicken","aspects":{"vitium":5,"bestia":2,"volatus":1}},
+    {"entity":"thaumcraft:golem","aspects":{"humanus":4,"motus":4,"spiritus":4}}
+  ]
+}

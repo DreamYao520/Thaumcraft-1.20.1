@@ -33,6 +33,7 @@ import thaumcraft.common.blocks.BlockEldritchPortal;
 import thaumcraft.common.blocks.BlockTaint;
 import thaumcraft.common.blocks.BlockTaintFibres;
 import thaumcraft.common.blocks.BlockTaint.Kind;
+import thaumcraft.common.blocks.BlockPortableHole;
 import thaumcraft.common.world.MagicalTreeGrower;
 
 public final class ModBlocks {
@@ -98,6 +99,11 @@ public final class ModBlocks {
                             .noOcclusion()
                             .randomTicks()
                             .strength(0.0F)));
+    public static final RegistryObject<BlockPortableHole> PORTABLE_HOLE =
+            BLOCKS.register("blockhole",
+                    () -> new BlockPortableHole(Block.Properties.of()
+                            .noCollission().noOcclusion()
+                            .strength(-1.0F, 3600000.0F)));
     // TC4 blockTaint metadata 0, 1 and 2 are explicit modern registry entries.
     public static final RegistryObject<BlockTaint> TAINT_FIBROUS =
             registerWithItem("blocktaint",

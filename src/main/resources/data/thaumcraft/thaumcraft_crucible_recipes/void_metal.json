@@ -1,0 +1,6 @@
+{
+  "catalyst": {"item": "thaumcraft:itemresource_voidseed"},
+  "result": {"item": "thaumcraft:itemresource_voidingot", "count": 1},
+  "aspects": {"metallum": 8},
+  "research": "VOIDMETAL"
+}

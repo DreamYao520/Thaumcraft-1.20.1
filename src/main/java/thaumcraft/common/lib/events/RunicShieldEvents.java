@@ -143,6 +143,8 @@ public final class RunicShieldEvents {
                 thaumcraft.common.registry.ModItems.getRunicBaubles()) {
             CuriosApi.registerCurio(item, item);
         }
+        var amulet = thaumcraft.common.registry.ModItems.VIS_AMULET.get();
+        CuriosApi.registerCurio(amulet, amulet);
     }
 
     private static ShieldEquipment inspect(Player player) {

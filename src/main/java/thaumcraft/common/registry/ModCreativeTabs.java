@@ -20,6 +20,23 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.THAUMONOMICON.get());
                         output.accept(ModItems.THAUMOMETER.get());
                         output.accept(ModItems.WAND.get());
+                        output.accept(ModItems.FOCUS_FIRE.get());
+                        output.accept(ModItems.FOCUS_FROST.get());
+                        output.accept(ModItems.FOCUS_SHOCK.get());
+                        output.accept(ModItems.FOCUS_EXCAVATION.get());
+                        output.accept(ModItems.FOCUS_TRADE.get());
+                        output.accept(ModItems.FOCUS_WARDING.get());
+                        output.accept(ModItems.FOCUS_PORTABLE_HOLE.get());
+                        output.accept(ModItems.FOCUS_PRIMAL.get());
+                        output.accept(ModItems.FOCUS_POUCH.get());
+                        output.accept(ModItems.VIS_AMULET.get());
+                        output.accept(ModItems.GOGGLES.get());
+                        for (var material :
+                                thaumcraft.common.items.golems.GolemMaterial
+                                        .values()) {
+                            output.accept(
+                                    ModItems.golemPlacer(material).get());
+                        }
                         output.accept(ModBlocks.ARCANE_WORKBENCH.get());
                         output.accept(ModBlocks.CRUCIBLE.get());
                         output.accept(ModBlocks.RESEARCH_TABLE.get());
@@ -70,7 +87,18 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.JAR_LABEL.get());
                         output.accept(ModItems.SALIS_MUNDUS.get());
                         output.accept(ModItems.PRIMAL_CHARM.get());
+                        output.accept(ModItems.BALANCED_SHARD.get());
+                        output.accept(ModItems.WISP_ESSENCE.get());
                         output.accept(ModItems.VOID_INGOT.get());
+                        output.accept(ModItems.VOID_SWORD.get());
+                        output.accept(ModItems.VOID_PICKAXE.get());
+                        output.accept(ModItems.VOID_AXE.get());
+                        output.accept(ModItems.VOID_SHOVEL.get());
+                        output.accept(ModItems.VOID_HOE.get());
+                        output.accept(ModItems.VOID_HELMET.get());
+                        output.accept(ModItems.VOID_CHESTPLATE.get());
+                        output.accept(ModItems.VOID_LEGGINGS.get());
+                        output.accept(ModItems.VOID_BOOTS.get());
                         output.accept(ModItems.VOID_SEED.get());
                         output.accept(ModItems.GOLD_COIN.get());
                         output.accept(ModItems.PRIMORDIAL_PEARL.get());

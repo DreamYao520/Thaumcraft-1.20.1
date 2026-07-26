@@ -1,0 +1,9 @@
+{
+  "grid": [
+    {"item":"minecraft:leather"},{"item":"minecraft:gold_ingot"},{"item":"minecraft:leather"},
+    {"item":"minecraft:leather"},null,{"item":"minecraft:leather"},
+    {"item":"thaumcraft:itemthaumometer"},{"item":"minecraft:gold_ingot"},{"item":"thaumcraft:itemthaumometer"}
+  ],
+  "vis": {"aer": 5, "ignis": 5, "aqua": 5, "terra": 5, "perditio": 3, "ordo": 3},
+  "result": {"item": "thaumcraft:itemgoggles"}
+}

@@ -257,3 +257,37 @@ thaumcraft:blockportaleldritch
 The portal is currently infusion-crafted after `OUTERLANDS` research. This is
 a documented progression bridge until the original obelisk, eldritch eye,
 keystone locks, and opening ritual are ported.
+
+## Wand foci, warding, and golems
+
+Wands retain the historical compound item key `focus`; installed focus stacks
+therefore survive item save/load without a parallel capability. The Equal
+Trade selection uses a stable block registry string in `tradeBlock`. Focus
+Pouches preserve the legacy `Inventory` list and per-entry `Slot` byte for all
+eighteen slots.
+
+Warded positions live in per-dimension SavedData named
+`thaumcraft_warded_blocks`. Entries contain a packed block position and owner
+UUID. Portable holes use the explicit non-obtainable block `blockhole` and
+block entity `tilehole`; their saved `original` block state and `countdown`
+replace the removed 1.7 block metadata restoration path.
+
+The golem entity retains `thaumcraft:golem`, `GolemType`, and `Owner`. Owner
+names are upgraded to UUIDs. Historical golem material metadata can no longer
+be represented safely on one modern item, so the straw placer retains the
+canonical `thaumcraft:itemgolemplacer` identity and the other seven material
+variants use explicit suffixes:
+
+```text
+thaumcraft:itemgolemplacer_wood
+thaumcraft:itemgolemplacer_tallow
+thaumcraft:itemgolemplacer_clay
+thaumcraft:itemgolemplacer_flesh
+thaumcraft:itemgolemplacer_stone
+thaumcraft:itemgolemplacer_iron
+thaumcraft:itemgolemplacer_thaumium
+```
+
+This is an intentional item identity split. Golem cores, upgrades, decoration,
+markers, carried fluids/essentia, and the internal inventory NBT are not
+claimed compatible until those mechanics are ported.

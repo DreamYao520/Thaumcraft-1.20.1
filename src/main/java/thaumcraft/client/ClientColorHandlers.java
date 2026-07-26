@@ -22,6 +22,9 @@ import thaumcraft.common.registry.ModItems;
 import thaumcraft.common.registry.ModEntities;
 import thaumcraft.common.items.ItemEssence;
 import thaumcraft.client.renderers.TilePedestalRenderer;
+import thaumcraft.client.renderers.entity.TaintedMobRenderers;
+import thaumcraft.common.items.ItemWispEssence;
+import thaumcraft.client.renderers.entity.ThaumcraftGolemRenderer;
 
 @Mod.EventBusSubscriber(
         modid = Thaumcraft.MODID,
@@ -72,6 +75,34 @@ public final class ClientColorHandlers {
             EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(
                 ModEntities.ALUMENTUM.get(), ThrownItemRenderer::new);
+        event.registerEntityRenderer(
+                ModEntities.PRIMAL_ORB.get(), ThrownItemRenderer::new);
+        event.registerEntityRenderer(
+                ModEntities.WISP.get(), ThrownItemRenderer::new);
+        event.registerEntityRenderer(
+                ModEntities.THAUMIC_SLIME.get(),
+                TaintedMobRenderers.ThaumicSlime::new);
+        event.registerEntityRenderer(
+                ModEntities.TAINT_SPIDER.get(),
+                TaintedMobRenderers.TaintSpider::new);
+        event.registerEntityRenderer(
+                ModEntities.TAINTED_CREEPER.get(),
+                TaintedMobRenderers.TaintedCreeper::new);
+        event.registerEntityRenderer(
+                ModEntities.TAINTED_COW.get(),
+                TaintedMobRenderers.TaintedCow::new);
+        event.registerEntityRenderer(
+                ModEntities.TAINTED_PIG.get(),
+                TaintedMobRenderers.TaintedPig::new);
+        event.registerEntityRenderer(
+                ModEntities.TAINTED_SHEEP.get(),
+                TaintedMobRenderers.TaintedSheep::new);
+        event.registerEntityRenderer(
+                ModEntities.TAINTED_CHICKEN.get(),
+                TaintedMobRenderers.TaintedChicken::new);
+        event.registerEntityRenderer(
+                ModEntities.GOLEM.get(),
+                ThaumcraftGolemRenderer::new);
         event.registerBlockEntityRenderer(
                 thaumcraft.common.registry.ModBlockEntities.PEDESTAL.get(),
                 TilePedestalRenderer::new);
@@ -127,5 +158,11 @@ public final class ClientColorHandlers {
                     return aspect == null ? 0xFFFFFF : aspect.getColor();
                 },
                 ModItems.ESSENTIA_PHIAL.get());
+        event.register(
+                (stack, tintIndex) -> {
+                    var aspect = ItemWispEssence.getAspect(stack);
+                    return aspect == null ? 0xFFFFFF : aspect.getColor();
+                },
+                ModItems.WISP_ESSENCE.get());
     }
 }

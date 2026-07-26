@@ -1,0 +1,9 @@
+{
+  "grid": [
+    {"item":"thaumcraft:itemshard_air"},{"item":"minecraft:quartz"},{"item":"thaumcraft:itemshard_air"},
+    {"item":"minecraft:quartz"},{"item":"minecraft:potato"},{"item":"minecraft:quartz"},
+    {"item":"thaumcraft:itemshard_air"},{"item":"minecraft:quartz"},{"item":"thaumcraft:itemshard_air"}
+  ],
+  "result":{"item":"thaumcraft:focusshock"},
+  "vis":{"aer":10,"ordo":10,"perditio":10}
+}

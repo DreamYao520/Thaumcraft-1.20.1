@@ -1,0 +1,9 @@
+{
+  "grid": [
+    {"item":"minecraft:diamond"},{"item":"minecraft:quartz"},{"item":"minecraft:diamond"},
+    {"item":"minecraft:quartz"},{"item":"thaumcraft:itemresource_charm"},{"item":"minecraft:quartz"},
+    {"item":"minecraft:diamond"},{"item":"minecraft:quartz"},{"item":"minecraft:diamond"}
+  ],
+  "result":{"item":"thaumcraft:focusprimal"},
+  "vis":{"aer":25,"ignis":25,"aqua":25,"terra":25,"ordo":25,"perditio":25}
+}

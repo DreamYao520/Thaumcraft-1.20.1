@@ -1,0 +1,9 @@
+{
+  "grid": [
+    {"item":"thaumcraft:itemshard_fire"},{"item":"minecraft:quartz"},{"item":"thaumcraft:itemshard_fire"},
+    {"item":"minecraft:quartz"},{"item":"minecraft:fire_charge"},{"item":"minecraft:quartz"},
+    {"item":"thaumcraft:itemshard_fire"},{"item":"minecraft:quartz"},{"item":"thaumcraft:itemshard_fire"}
+  ],
+  "result":{"item":"thaumcraft:focusfire"},
+  "vis":{"ignis":20,"perditio":10}
+}

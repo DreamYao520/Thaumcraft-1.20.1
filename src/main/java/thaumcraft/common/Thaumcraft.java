@@ -29,6 +29,7 @@ import thaumcraft.common.lib.events.RunicShieldEvents;
 import thaumcraft.common.world.MagicalForestRegion;
 import thaumcraft.common.world.TaintRegion;
 import thaumcraft.common.config.ThaumcraftConfig;
+import thaumcraft.common.registry.ModEntityAttributes;
 import terrablender.api.Regions;
 
 @Mod(Thaumcraft.MODID)
@@ -56,6 +57,7 @@ public final class Thaumcraft {
     private void commonSetup(FMLCommonSetupEvent event) {
         event.enqueueWork(() -> {
             ThaumcraftNetwork.registerPackets();
+            ModEntityAttributes.registerSpawnPlacements();
             RunicShieldEvents.registerCurios();
             Regions.register(new MagicalForestRegion(
                     new net.minecraft.resources.ResourceLocation(

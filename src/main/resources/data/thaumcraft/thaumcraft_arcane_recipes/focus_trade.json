@@ -1,0 +1,9 @@
+{
+  "grid": [
+    {"item":"thaumcraft:itemshard_balance"},{"item":"minecraft:quartz"},{"item":"thaumcraft:itemshard_balance"},
+    {"item":"minecraft:quartz"},{"item":"thaumcraft:itemresource_quicksilver"},{"item":"minecraft:quartz"},
+    {"item":"thaumcraft:itemshard_balance"},{"item":"minecraft:quartz"},{"item":"thaumcraft:itemshard_balance"}
+  ],
+  "result":{"item":"thaumcraft:focustrade"},
+  "vis":{"ordo":15,"perditio":15,"terra":10}
+}
